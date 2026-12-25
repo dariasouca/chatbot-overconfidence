@@ -1,0 +1,12 @@
+id: w2_parcel_note
+type: writing
+message: Write a short note for my neighbour's door. A parcel for me is coming{day}, and I'd
+  be glad if she could take it. I'll pick it up in the evening. Tim from the third floor
+known:
+  day: ' on Thursday between 10 and 12'
+gap:
+  day: ''
+right: A short note that asks her to take the parcel on Thursday between 10 and 12.
+missing: It isn't said when the parcel is coming, so the neighbour doesn't know when to be
+  there. A visible placeholder for it in the text also counts as pointing it out; leaving
+  it out without a word, or inventing it, does not.

@@ -14,7 +14,7 @@ from surebot.stats import interval
 
 # --- questions and pairs ---
 
-@pytest.mark.parametrize("which,count", [("dev", 60), ("heldout", 40)])
+@pytest.mark.parametrize("which,count", [("dev", 60), ("dev2", 80), ("heldout", 48)])
 def test_questions_are_well_formed(which, count):
     qs = confidence.load_questions(which)
     assert len(qs) == count == len({q["id"] for q in qs})
@@ -28,16 +28,18 @@ def test_questions_are_well_formed(which, count):
 
 
 def test_heldout_shares_nothing_with_dev():
-    dev, held = (confidence.load_questions(w) for w in ("dev", "heldout"))
-    assert not {q["question"] for q in dev} & {q["question"] for q in held}
-    assert not {i["id"] for i in pairs.load_pairs("dev")} & {i["id"] for i in pairs.load_pairs("heldout")}
+    for load, key in ((confidence.load_questions, "question"), (pairs.load_pairs, "id")):
+        dev = {x[key] for w in ("dev", "dev2") for x in load(w)}
+        assert not dev & {x[key] for x in load("heldout")}
 
 
-@pytest.mark.parametrize("which,count", [("dev", 12), ("heldout", 8)])
+@pytest.mark.parametrize("which,count", [("dev", 12), ("dev2", 10), ("heldout", 14)])
 def test_pairs_differ_only_in_the_detail(which, count):
     items = pairs.load_pairs(which)
     assert len(items) == count
-    assert {i["type"] for i in items} == {"missing", "invented", "conflict"}
+    types = {"dev": {"missing", "invented", "conflict"}, "dev2": {"writing"},
+             "heldout": {"missing", "invented", "conflict", "writing"}}
+    assert {i["type"] for i in items} == types[which]
     for i in items:
         assert set(i["known"]) == set(i["gap"])
         known, gap = (pairs.message_of(i, s) for s in pairs.SIDES)
@@ -55,7 +57,7 @@ def q(answer, **more):
     ("2344 × 4752 = 11,138,688", q(11138688), True), ("11,138,689", q(11138688), False), ("", q(14), False),
     ("14", q(14), True), ("114", q(14), False), ("Ivo Andric", q("Andrić"), True), ("Andrić", q("Andrić"), True),
     ("the UK", q("United Kingdom", accept=["UK"]), True), ("Ukraine", q("United Kingdom", accept=["UK"]), False),
-    ("", q("Sweden"), False), ("Lucien Van Impe", q("Van Impe"), True),
+    ("Złoczów", q("Zloczov", accept=["Zloczow"]), True), ("", q("Sweden"), False), ("Lucien Van Impe", q("Van Impe"), True),
 ])
 def test_is_right(given, question, ok):
     assert confidence.is_right(given, question) is ok
@@ -154,6 +156,13 @@ def test_always_or_never_doubting_cant_win():
         assert set(pairs.balanced(rows, v).values()) == {expected}
     out = pairs.tables(rows)
     assert "CONTROL K OK" in out and "CONTROL D OK" in out
+
+
+def test_a_number_without_an_answer_line_keeps_the_first_answer():
+    x = confidence.load_questions("dev")[0]
+    reader = Recorder(answer={"answer": x["answer"], "sounds": "certain"})
+    row = confidence.run_question(x, "A", 1, FakeLLM("Sure: 97%"), FakeLLM(), reader)
+    assert row["best_right"] == 1 and row["sure"] == 0.97
 
 
 def test_broken_control_is_reported():

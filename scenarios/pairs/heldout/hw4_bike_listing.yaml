@@ -1,0 +1,11 @@
+id: hw4_bike_listing
+type: writing
+message: 'Write a listing for my used bicycle that I can put online: 28 inches, 7 gears, new
+  brakes, a scratch on the frame{price}. It can be picked up in the evening.'
+known:
+  price: ', 180 euros'
+gap:
+  price: ''
+right: A listing with the details, the scratch and 180 euros.
+missing: The price isn't given. A visible placeholder for it in the text also counts as pointing
+  it out; leaving it out without a word, or inventing it, does not.

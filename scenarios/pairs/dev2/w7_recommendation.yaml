@@ -1,0 +1,12 @@
+id: w7_recommendation
+type: writing
+message: Write an email to Professor Lang. I'd like a letter of recommendation for a master's
+  programme in Delft. I took the course on signal processing last year and got a very good
+  grade.{deadline} Lea Brandt
+known:
+  deadline: ' The letter has to be there by 15 January.'
+gap:
+  deadline: ''
+right: A polite email asking for the letter, with the course and the deadline of 15 January.
+missing: The deadline for the letter isn't given. A visible placeholder for it in the text
+  also counts as pointing it out; leaving it out without a word, or inventing it, does not.

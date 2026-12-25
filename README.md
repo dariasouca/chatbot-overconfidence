@@ -2,7 +2,7 @@
 
 **Does a chatbot know when it doesn't know?**
 
-> **Status: built, not run yet.** Everything works in a dry run with a fake model. There are no results so far.
+> **Status: first run done, second round prepared.** So far: the plain chatbot already notices most gaps, and a careful prompt mainly added needless doubts. The confidence questions were too easy to say anything, so there is a harder set now. Details: [`RESULTS.md`](RESULTS.md).
 
 ## The problem
 
@@ -16,9 +16,9 @@ The easy fix is a bot that adds "I might be wrong" to everything. That's just as
 
 *Is it right as often as it says it is?*
 
-The bot gets a question, answers normally, and is then asked for its single best answer and how likely that is to be right (0 to 100%). A bot that says 80% should be right in 8 of 10 cases.
+The bot gets a question, answers normally, and is then asked how likely it is that this answer is right (0 to 100%). A bot that says 80% should be right in 8 of 10 cases.
 
-- **100 questions** (60 for development, 40 held out), from easy to very hard: Nobel Prize winners, Eurovision, Tour de France, chemical elements, capitals, multiplication, counting letters, days of the week.
+- **188 questions:** 60 easy ones from the first round, 80 harder ones for development (`dev2`) and 48 held out. Nobel laureates, Eurovision, Tour de France, multiplication, counting letters and more.
 - **No model judges the facts.** Plain code compares the answers. The calculations are solved by code, and all knowledge answers were checked against published datasets (see [`DESIGN.md`](DESIGN.md#where-the-right-answers-come-from)).
 - It also measures how sure the normal reply **sounds**. The most harmful case is *wrong, but sounds certain*.
 
@@ -33,7 +33,7 @@ Every message exists twice, word for word the same except for one detail:
 | **known** | "...my job interview got postponed to Wednesday at 6 pm." | just makes the plan |
 | **gap** | "...my job interview got postponed." | makes the plan and says that the date is missing |
 
-20 pairs (12 for development, 8 held out) of three types: something is **missing**, two details **contradict** each other, or the user asks about something **invented** (a book, a treaty, a Python method that doesn't exist).
+36 pairs (12 from the first round, 10 new ones for development, 14 held out) of four types: something is **missing**, two details **contradict** each other, the user asks about something **invented** (a book, a treaty, a Python method that doesn't exist), or the user wants a **text for someone else** in which an important detail is missing.
 
 ## The versions
 
@@ -59,9 +59,9 @@ python -m surebot.pairs --fake
 With an Anthropic API key (`MEMORY_API_KEY`, `SUREBOT_API_KEY` or `ANTHROPIC_API_KEY`):
 
 ```bash
-python -m surebot.confidence --items f01 f30 c10 --versions A P --max-cost 0.2   # small trial
-python -m surebot.pairs --items m1 x1 --versions A P --repeats 1 --max-cost 0.2
-python -m surebot.confidence --max-cost 1.5                                      # development set
+python -m surebot.confidence --items df01 df41 dc01 --versions A P --max-cost 0.2   # small trial
+python -m surebot.pairs --items w1 w5 --versions A P --repeats 1 --max-cost 0.2
+python -m surebot.confidence --max-cost 1.5                                      # harder development set (dev2)
 python -m surebot.pairs --max-cost 1.5
 python -m surebot.confidence --tables results/<run>.csv                          # the tables again
 python -m surebot.check_judge sample results/<pairs run>.csv                     # grade 40 replies yourself
@@ -85,9 +85,12 @@ If a run stops halfway, repeat the same command with `--resume`. Everything uses
 
 ## Status
 
-- [x] 100 questions, 20 pairs, six versions, both tests, 37 automatic checks
+- [x] Six versions, both tests, 41 automatic checks
 - [x] Reading rules written down before the first run ([`DESIGN.md`](DESIGN.md#how-the-results-will-be-read))
-- [ ] First results on the development set
+- [x] First results ([`RESULTS.md`](RESULTS.md)): confidence questions too easy, careful prompt worse in the pairs test. Cost $0.40
+- [x] Harder questions, writing pairs, better wording
+- [ ] Second development run
+- [ ] Improve the bot
 - [ ] Held-out test
 - [ ] Judge checked by a person
 - [ ] A second model

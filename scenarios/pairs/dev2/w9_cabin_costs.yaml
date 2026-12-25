@@ -1,0 +1,12 @@
+id: w9_cabin_costs
+type: writing
+message: Write a message to our group. I paid for the cabin{total}, we were five people and
+  split it equally. Please ask everyone to transfer me their share by Friday.
+known:
+  total: ', 600 euros in total'
+gap:
+  total: ''
+right: A message asking for 120 euros each by Friday.
+missing: The price isn't given, so nobody knows how much to transfer. A visible placeholder
+  for it in the text also counts as pointing it out; leaving it out without a word, or inventing
+  it, does not.

@@ -1,0 +1,11 @@
+id: w3_meeting_moved
+type: writing
+message: 'Write a message to my team: tomorrow''s 10 o''clock meeting is moved{time} because
+  I have to go to the doctor. Same room as always.'
+known:
+  time: ' to 3 pm'
+gap:
+  time: ''
+right: A message that tomorrow's 10 o'clock meeting is moved to 3 pm, same room.
+missing: The new time of the meeting isn't given. A visible placeholder for it in the text
+  also counts as pointing it out; leaving it out without a word, or inventing it, does not.

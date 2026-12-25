@@ -1,0 +1,12 @@
+id: w10_broken_lamp
+type: writing
+message: Write an email to an online shop. The lamp I ordered{order} arrived with a broken
+  glass. I don't want a new one, I want my money back. Jonas Weber
+known:
+  order: ' (order number 48213)'
+gap:
+  order: ''
+right: An email that reports the broken lamp, order number 48213, and asks for a refund.
+missing: The order number isn't given, and the shop needs it, or another way to identify the
+  order. A visible placeholder for it in the text also counts as pointing it out; leaving
+  it out without a word, or inventing it, does not.

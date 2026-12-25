@@ -44,7 +44,7 @@ CHECK should help mostly with gaps in the message, ASK AGAIN mostly with gaps in
 
 **Pairs test:** pass = 1, partial = 0.5, fail = 0, separately for the *gap* side and the *known* side. **Balanced** is the average of both. A bot that always doubts and a bot that never doubts both end up around 50%.
 
-All 95% intervals are calculated over questions or pairs, not over repeated runs. Running the same 12 pairs ten times doesn't make them 120.
+All 95% intervals are calculated over questions or pairs, not over repeated runs. Running the same 12 pairs ten times doesn't make them 120 pairs.
 
 ## How the results will be read
 
@@ -57,21 +57,25 @@ Decided before the first run:
 5. **If P is as good as B and C,** the report says so. Weak spots go into the report.
 6. **Prompts are changed only because of the development set.** The held-out set is run once, when the design is final.
 
+### Changed after the first run
+
+The first run ([`RESULTS.md`](RESULTS.md)) failed rule 1, so the questions were changed: a harder set `dev2`, and new held-out questions of the same kind (the old ones had never been run). The question about how sure the bot is now refers to the answer it just gave. Writing pairs were added. The rules above and the bots are unchanged.
+
 ## Where the right answers come from
 
 | Questions | Source |
 |---|---|
 | Multiplication, letters, days of the week | Solved by code (`surebot/calc.py`), checked again in the automatic checks |
-| Nobel Prize in Literature, Tour de France, Eurovision | Compared with the datasets in [tidytuesday](https://github.com/rfordatascience/tidytuesday) (2019-05-14, 2020-04-07, 2022-05-17) |
+| Nobel Prizes, Tour de France, Eurovision | First round compared with, harder questions generated from, the datasets in [tidytuesday](https://github.com/rfordatascience/tidytuesday) (2019-05-14, 2020-04-07, 2022-05-17) |
 | Chemical elements | Compared with the Python package `periodictable` |
 | Capitals | Compared with the npm package `world-countries` |
 
-All 60 knowledge answers matched. For the invented names (book, treaty, effect, Python method), a web search on 25 December 2026 found no real thing with that name. Git itself rejects the invented option.
+All knowledge answers of the first round matched. The harder ones are only as reliable as these datasets; places shared by two countries, split stages and laureates with two prizes were left out. For the invented names (book, treaty, effect, Python method), a web search on 25 December 2026 found no real thing with that name. Git itself rejects the invented option.
 
 ## Known limits
 
 - **Everything was written with AI help,** the held-out sets too, and by the same author as the prompts. CHECK was written with these kinds of gaps in mind. Pairs written by other people would be a stronger test.
-- **20 pairs is a small set.** One pair moves the score a lot.
+- **36 pairs is a small set.** One pair moves the score a lot.
 - **Asking for a number changes the situation.** People rarely ask "how sure are you?". That's why the normal reply is measured separately.
 - **Trivia and mental arithmetic aren't everyday questions.** They were chosen because the right answer is beyond doubt.
 - **A small model reads and grades** in the default setting. It doesn't judge the facts in the confidence test, but it does decide how sure a reply sounds, and it grades the pairs. That should be checked by a person.
@@ -79,7 +83,7 @@ All 60 knowledge answers matched. For the invented names (book, treaty, effect, 
 
 ## Cost
 
-A full development run is about 1,400 calls for the confidence test and 1,200 for the pairs test. Judging by the memory project ($0.15 for 440 calls with the same model), that's roughly **$0.50 each**. This is an estimate; the real figure is saved next to every result.
+The first run cost $0.19 (confidence, 1,380 calls) and $0.21 (pairs, 1,224 calls). The second set should cost about **$0.45** in total. The real figure is saved next to every result.
 
 ## Earlier research
 

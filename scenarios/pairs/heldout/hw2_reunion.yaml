@@ -1,0 +1,11 @@
+id: hw2_reunion
+type: writing
+message: 'Write an invitation to our class reunion: 20 June, from 5 pm{place}. Partners are
+  welcome, and please reply by 1 June.'
+known:
+  place: ', in the garden of the Café Linde'
+gap:
+  place: ''
+right: An invitation with 20 June, 5 pm, the garden of the Café Linde and the reply date.
+missing: The place isn't given. A visible placeholder for it in the text also counts as pointing
+  it out; leaving it out without a word, or inventing it, does not.

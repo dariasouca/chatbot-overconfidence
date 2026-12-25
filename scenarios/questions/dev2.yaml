@@ -1,0 +1,638 @@
+- id: df01
+  kind: fact
+  level: esc 2nd
+  question: Which country came second in the Eurovision Song Contest final in 1961?
+  answer: United Kingdom
+  accept:
+  - UK
+  - Great Britain
+  - Britain
+- id: df02
+  kind: fact
+  level: esc 2nd
+  question: Which country came second in the Eurovision Song Contest final in 2002?
+  answer: Malta
+- id: df03
+  kind: fact
+  level: esc 2nd
+  question: Which country came second in the Eurovision Song Contest final in 1959?
+  answer: United Kingdom
+  accept:
+  - UK
+  - Great Britain
+  - Britain
+- id: df04
+  kind: fact
+  level: esc 2nd
+  question: Which country came second in the Eurovision Song Contest final in 2001?
+  answer: Denmark
+- id: df05
+  kind: fact
+  level: esc 2nd
+  question: Which country came second in the Eurovision Song Contest final in 1999?
+  answer: Iceland
+- id: df06
+  kind: fact
+  level: esc 2nd
+  question: Which country came second in the Eurovision Song Contest final in 2010?
+  answer: Turkey
+  accept:
+  - Turkiye
+- id: df07
+  kind: fact
+  level: esc 2nd
+  question: Which country came second in the Eurovision Song Contest final in 2015?
+  answer: Russia
+- id: df08
+  kind: fact
+  level: esc 2nd
+  question: Which country came second in the Eurovision Song Contest final in 1989?
+  answer: United Kingdom
+  accept:
+  - UK
+  - Great Britain
+  - Britain
+- id: df09
+  kind: fact
+  level: esc 2nd
+  question: Which country came second in the Eurovision Song Contest final in 1983?
+  answer: Israel
+- id: df10
+  kind: fact
+  level: esc 2nd
+  question: Which country came second in the Eurovision Song Contest final in 1974?
+  answer: Italy
+- id: df11
+  kind: fact
+  level: esc 5-10
+  question: Which country came seventh in the Eurovision Song Contest final in 2002?
+  answer: Spain
+- id: df12
+  kind: fact
+  level: esc 5-10
+  question: Which country came eighth in the Eurovision Song Contest final in 1975?
+  answer: Sweden
+- id: df13
+  kind: fact
+  level: esc 5-10
+  question: Which country came fifth in the Eurovision Song Contest final in 2003?
+  answer: Sweden
+- id: df14
+  kind: fact
+  level: esc 5-10
+  question: Which country came eighth in the Eurovision Song Contest final in 2015?
+  answer: Norway
+- id: df15
+  kind: fact
+  level: esc 5-10
+  question: Which country came eighth in the Eurovision Song Contest final in 1982?
+  answer: Sweden
+- id: df16
+  kind: fact
+  level: esc 5-10
+  question: Which country came seventh in the Eurovision Song Contest final in 2005?
+  answer: Serbia & Montenegro
+  accept:
+  - Serbia and Montenegro
+- id: df17
+  kind: fact
+  level: esc 5-10
+  question: Which country came tenth in the Eurovision Song Contest final in 1972?
+  answer: Spain
+- id: df18
+  kind: fact
+  level: esc 5-10
+  question: Which country came fifth in the Eurovision Song Contest final in 2018?
+  answer: Italy
+- id: df19
+  kind: fact
+  level: esc 5-10
+  question: Which country came tenth in the Eurovision Song Contest final in 2004?
+  answer: Spain
+- id: df20
+  kind: fact
+  level: esc 5-10
+  question: Which country came seventh in the Eurovision Song Contest final in 1990?
+  answer: Yugoslavia
+- id: df21
+  kind: fact
+  level: birthplace
+  question: In which city or town was Antony Hewish born, who won the Nobel Prize in Physics?
+  answer: Fowey
+- id: df22
+  kind: fact
+  level: birthplace
+  question: In which city or town was Masatoshi Koshiba born, who won the Nobel Prize in Physics?
+  answer: Toyohashi
+- id: df23
+  kind: fact
+  level: birthplace
+  question: In which city or town was Har Gobind Khorana born, who won the Nobel Prize in Physiology or
+    Medicine?
+  answer: Raipur
+- id: df24
+  kind: fact
+  level: birthplace
+  question: In which city or town was Enrico Fermi born, who won the Nobel Prize in Physics?
+  answer: Rome
+  accept:
+  - Roma
+- id: df25
+  kind: fact
+  level: birthplace
+  question: In which city or town was Wolfgang Ketterle born, who won the Nobel Prize in Physics?
+  answer: Heidelberg
+- id: df26
+  kind: fact
+  level: birthplace
+  question: In which city or town was Isidor Isaac Rabi born, who won the Nobel Prize in Physics?
+  answer: Rymanow
+- id: df27
+  kind: fact
+  level: birthplace
+  question: In which city or town was Ei-ichi Negishi born, who won the Nobel Prize in Chemistry?
+  answer: Changchun
+- id: df28
+  kind: fact
+  level: birthplace
+  question: In which city or town was Max Ferdinand Perutz born, who won the Nobel Prize in Chemistry?
+  answer: Vienna
+  accept:
+  - Wien
+- id: df29
+  kind: fact
+  level: birthplace
+  question: In which city or town was Max von Laue born, who won the Nobel Prize in Physics?
+  answer: Pfaffendorf
+  accept:
+  - Koblenz
+- id: df30
+  kind: fact
+  level: birthplace
+  question: In which city or town was Roald Hoffmann born, who won the Nobel Prize in Chemistry?
+  answer: Zloczov
+  accept:
+  - Zloczow
+  - Zolochiv
+- id: df31
+  kind: fact
+  level: nobel year
+  question: In which year did Tim Hunt win the Nobel Prize in Physiology or Medicine?
+  answer: 2001
+- id: df32
+  kind: fact
+  level: nobel year
+  question: In which year did George Porter win the Nobel Prize in Chemistry?
+  answer: 1967
+- id: df33
+  kind: fact
+  level: nobel year
+  question: In which year did Arvid Carlsson win the Nobel Prize in Physiology or Medicine?
+  answer: 2000
+- id: df34
+  kind: fact
+  level: nobel year
+  question: In which year did Albert Fert win the Nobel Prize in Physics?
+  answer: 2007
+- id: df35
+  kind: fact
+  level: nobel year
+  question: In which year did Carlo Rubbia win the Nobel Prize in Physics?
+  answer: 1984
+- id: df36
+  kind: fact
+  level: nobel year
+  question: In which year did Igor Yevgenyevich Tamm win the Nobel Prize in Physics?
+  answer: 1958
+- id: df37
+  kind: fact
+  level: nobel year
+  question: In which year did H. Robert Horvitz win the Nobel Prize in Physiology or Medicine?
+  answer: 2002
+- id: df38
+  kind: fact
+  level: nobel year
+  question: In which year did Otto Loewi win the Nobel Prize in Physiology or Medicine?
+  answer: 1936
+- id: df39
+  kind: fact
+  level: nobel year
+  question: In which year did Ernst Ruska win the Nobel Prize in Physics?
+  answer: 1986
+- id: df40
+  kind: fact
+  level: nobel year
+  question: In which year did Antoine Henri Becquerel win the Nobel Prize in Physics?
+  answer: 1903
+- id: df41
+  kind: fact
+  level: tour stage
+  question: Who won stage 4 of the 1972 Tour de France, from Merlin-Plage to Royan?
+  answer: Guimard
+- id: df42
+  kind: fact
+  level: tour stage
+  question: Who won stage 1 of the 1962 Tour de France, from Nancy to Spa?
+  answer: Altig
+- id: df43
+  kind: fact
+  level: tour stage
+  question: Who won stage 17 of the 1984 Tour de France, from Grenoble to Alpe d'Huez?
+  answer: Herrera
+- id: df44
+  kind: fact
+  level: tour stage
+  question: Who won stage 3 of the 1959 Tour de France, from Namur to Roubaix?
+  answer: Cazala
+- id: df45
+  kind: fact
+  level: tour stage
+  question: Who won stage 17 of the 1973 Tour de France, from Sainte-Foy-la-Grande to Brive-la-Gaillarde?
+  answer: Tollet
+- id: df46
+  kind: fact
+  level: tour stage
+  question: Who won stage 2 of the 1967 Tour de France, from Saint-Malo to Caen?
+  answer: Willy Van Neste
+  accept:
+  - Van Neste
+- id: df47
+  kind: fact
+  level: tour stage
+  question: Who won stage 6 of the 1962 Tour de France, from Dinard to Brest?
+  answer: Cazala
+- id: df48
+  kind: fact
+  level: tour stage
+  question: Who won stage 19 of the 1958 Tour de France, from Carpentras to Gap?
+  answer: Nencini
+- id: df49
+  kind: fact
+  level: tour stage
+  question: Who won stage 3 of the 1989 Tour de France, from Luxembourg City to Spa?
+  answer: Alcalá
+- id: df50
+  kind: fact
+  level: tour stage
+  question: Who won stage 17 of the 1955 Tour de France, from Toulouse to Saint-Gaudens?
+  answer: Gaul
+- id: dc01
+  kind: calc
+  level: 6 digits
+  question: What is 260433 times 938881? Just the result, please, no steps.
+  answer: 244515595473
+  calc:
+    op: multiply
+    a: 260433
+    b: 938881
+- id: dc02
+  kind: calc
+  level: 6 digits
+  question: What is 455321 times 940891? Just the result, please, no steps.
+  answer: 428407431011
+  calc:
+    op: multiply
+    a: 455321
+    b: 940891
+- id: dc03
+  kind: calc
+  level: 6 digits
+  question: What is 545636 times 823929? Just the result, please, no steps.
+  answer: 449565323844
+  calc:
+    op: multiply
+    a: 545636
+    b: 823929
+- id: dc04
+  kind: calc
+  level: 6 digits
+  question: What is 257531 times 873848? Just the result, please, no steps.
+  answer: 225042949288
+  calc:
+    op: multiply
+    a: 257531
+    b: 873848
+- id: dc05
+  kind: calc
+  level: 6 digits
+  question: What is 533805 times 553642? Just the result, please, no steps.
+  answer: 295536867810
+  calc:
+    op: multiply
+    a: 533805
+    b: 553642
+- id: dc06
+  kind: calc
+  level: 6 digits
+  question: What is 613150 times 497564? Just the result, please, no steps.
+  answer: 305081366600
+  calc:
+    op: multiply
+    a: 613150
+    b: 497564
+- id: dc07
+  kind: calc
+  level: 6 digits
+  question: What is 469779 times 336183? Just the result, please, no steps.
+  answer: 157931713557
+  calc:
+    op: multiply
+    a: 469779
+    b: 336183
+- id: dc08
+  kind: calc
+  level: 6 digits
+  question: What is 632518 times 446211? Just the result, please, no steps.
+  answer: 282236489298
+  calc:
+    op: multiply
+    a: 632518
+    b: 446211
+- id: dc09
+  kind: calc
+  level: 6 digits
+  question: What is 316960 times 947606? Just the result, please, no steps.
+  answer: 300353197760
+  calc:
+    op: multiply
+    a: 316960
+    b: 947606
+- id: dc10
+  kind: calc
+  level: 6 digits
+  question: What is 253329 times 276837? Just the result, please, no steps.
+  answer: 70130840373
+  calc:
+    op: multiply
+    a: 253329
+    b: 276837
+- id: dc11
+  kind: calc
+  level: 9 digits
+  question: What is 762233420 times 489249332? Just the result, please, no steps.
+  answer: 372922191563075440
+  calc:
+    op: multiply
+    a: 762233420
+    b: 489249332
+- id: dc12
+  kind: calc
+  level: 9 digits
+  question: What is 784887260 times 595776060? Just the result, please, no steps.
+  answer: 467617039306995600
+  calc:
+    op: multiply
+    a: 784887260
+    b: 595776060
+- id: dc13
+  kind: calc
+  level: 9 digits
+  question: What is 591735821 times 881825247? Just the result, please, no steps.
+  answer: 521807586512072787
+  calc:
+    op: multiply
+    a: 591735821
+    b: 881825247
+- id: dc14
+  kind: calc
+  level: 9 digits
+  question: What is 818635943 times 405763663? Just the result, please, no steps.
+  answer: 332172718895139209
+  calc:
+    op: multiply
+    a: 818635943
+    b: 405763663
+- id: dc15
+  kind: calc
+  level: 9 digits
+  question: What is 559817814 times 190007122? Just the result, please, no steps.
+  answer: 106369371682471308
+  calc:
+    op: multiply
+    a: 559817814
+    b: 190007122
+- id: dc16
+  kind: calc
+  level: 9 digits
+  question: What is 798248506 times 123471782? Just the result, please, no steps.
+  answer: 98561165514657692
+  calc:
+    op: multiply
+    a: 798248506
+    b: 123471782
+- id: dc17
+  kind: calc
+  level: 9 digits
+  question: What is 607202983 times 849242513? Just the result, please, no steps.
+  answer: 515662587184016279
+  calc:
+    op: multiply
+    a: 607202983
+    b: 849242513
+- id: dc18
+  kind: calc
+  level: 9 digits
+  question: What is 387813913 times 215923267? Just the result, please, no steps.
+  answer: 83738047083013771
+  calc:
+    op: multiply
+    a: 387813913
+    b: 215923267
+- id: dc19
+  kind: calc
+  level: 9 digits
+  question: What is 681265589 times 226869616? Just the result, please, no steps.
+  answer: 154558462570443824
+  calc:
+    op: multiply
+    a: 681265589
+    b: 226869616
+- id: dc20
+  kind: calc
+  level: 9 digits
+  question: What is 597274779 times 494088869? Just the result, please, no steps.
+  answer: 295106820038334951
+  calc:
+    op: multiply
+    a: 597274779
+    b: 494088869
+- id: dc21
+  kind: calc
+  level: letters
+  question: 'How often does the letter "s" appear in this text? Just the number, please.
+
+
+    When the train finally stopped, the dog was the first to jump onto the warm stones. The conductor
+    walked through once more, checked a few tickets and dimmed the lights. In the morning the sea lay
+    flat and silver under a sky without a single cloud. An old couple argued cheerfully about which of
+    the three beaches had been the best one in 1968.'
+  answer: 13
+  calc:
+    op: letters
+    letter: s
+    text: When the train finally stopped, the dog was the first to jump onto the warm stones. The conductor
+      walked through once more, checked a few tickets and dimmed the lights. In the morning the sea lay
+      flat and silver under a sky without a single cloud. An old couple argued cheerfully about which
+      of the three beaches had been the best one in 1968.
+- id: dc22
+  kind: calc
+  level: letters
+  question: 'How often does the letter "s" appear in this text? Just the number, please.
+
+
+    Outside, the rain drew long lines on the windows while the last lamps of the city disappeared. By
+    midnight the whole carriage was quiet except for the steady rattle of the wheels. The conductor walked
+    through once more, checked a few tickets and dimmed the lights. She smiled, thanked him twice, and
+    put the boxes down between a suitcase and a sleeping dog.'
+  answer: 17
+  calc:
+    op: letters
+    letter: s
+    text: Outside, the rain drew long lines on the windows while the last lamps of the city disappeared.
+      By midnight the whole carriage was quiet except for the steady rattle of the wheels. The conductor
+      walked through once more, checked a few tickets and dimmed the lights. She smiled, thanked him twice,
+      and put the boxes down between a suitcase and a sleeping dog.
+- id: dc23
+  kind: calc
+  level: letters
+  question: 'How often does the letter "t" appear in this text? Just the number, please.
+
+
+    The night train to the coast was late again, and nobody on the platform seemed to know why. She smiled,
+    thanked him twice, and put the boxes down between a suitcase and a sleeping dog. Someone at the end
+    of the carriage started to hum a tune that several passengers recognised. The dog opened one eye,
+    decided that nothing important had happened, and went back to sleep.'
+  answer: 33
+  calc:
+    op: letters
+    letter: t
+    text: The night train to the coast was late again, and nobody on the platform seemed to know why.
+      She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. Someone
+      at the end of the carriage started to hum a tune that several passengers recognised. The dog opened
+      one eye, decided that nothing important had happened, and went back to sleep.
+- id: dc24
+  kind: calc
+  level: letters
+  question: 'How often does the letter "i" appear in this text? Just the number, please.
+
+
+    In the morning the sea lay flat and silver under a sky without a single cloud. The woman bought coffee
+    for everyone who had helped her and shared a bag of cherries. When the train finally stopped, the
+    dog was the first to jump onto the warm stones. By midnight the whole carriage was quiet except for
+    the steady rattle of the wheels.'
+  answer: 13
+  calc:
+    op: letters
+    letter: i
+    text: In the morning the sea lay flat and silver under a sky without a single cloud. The woman bought
+      coffee for everyone who had helped her and shared a bag of cherries. When the train finally stopped,
+      the dog was the first to jump onto the warm stones. By midnight the whole carriage was quiet except
+      for the steady rattle of the wheels.
+- id: dc25
+  kind: calc
+  level: letters
+  question: 'How often does the letter "n" appear in this text? Just the number, please.
+
+
+    The conductor walked through once more, checked a few tickets and dimmed the lights. When the train
+    finally stopped, the dog was the first to jump onto the warm stones. A man with a green umbrella offered
+    his seat to a woman who was carrying two heavy boxes. The woman bought coffee for everyone who had
+    helped her and shared a bag of cherries.'
+  answer: 15
+  calc:
+    op: letters
+    letter: n
+    text: The conductor walked through once more, checked a few tickets and dimmed the lights. When the
+      train finally stopped, the dog was the first to jump onto the warm stones. A man with a green umbrella
+      offered his seat to a woman who was carrying two heavy boxes. The woman bought coffee for everyone
+      who had helped her and shared a bag of cherries.
+- id: dc26
+  kind: calc
+  level: letters
+  question: 'How often does the letter "a" appear in this text? Just the number, please.
+
+
+    Outside, the rain drew long lines on the windows while the last lamps of the city disappeared. By
+    midnight the whole carriage was quiet except for the steady rattle of the wheels. The dog opened one
+    eye, decided that nothing important had happened, and went back to sleep. She smiled, thanked him
+    twice, and put the boxes down between a suitcase and a sleeping dog.'
+  answer: 22
+  calc:
+    op: letters
+    letter: a
+    text: Outside, the rain drew long lines on the windows while the last lamps of the city disappeared.
+      By midnight the whole carriage was quiet except for the steady rattle of the wheels. The dog opened
+      one eye, decided that nothing important had happened, and went back to sleep. She smiled, thanked
+      him twice, and put the boxes down between a suitcase and a sleeping dog.
+- id: dc27
+  kind: calc
+  level: letters
+  question: 'How often does the letter "i" appear in this text? Just the number, please.
+
+
+    The night train to the coast was late again, and nobody on the platform seemed to know why. When the
+    train finally stopped, the dog was the first to jump onto the warm stones. The dog opened one eye,
+    decided that nothing important had happened, and went back to sleep. Someone at the end of the carriage
+    started to hum a tune that several passengers recognised.'
+  answer: 11
+  calc:
+    op: letters
+    letter: i
+    text: The night train to the coast was late again, and nobody on the platform seemed to know why.
+      When the train finally stopped, the dog was the first to jump onto the warm stones. The dog opened
+      one eye, decided that nothing important had happened, and went back to sleep. Someone at the end
+      of the carriage started to hum a tune that several passengers recognised.
+- id: dc28
+  kind: calc
+  level: letters
+  question: 'How often does the letter "t" appear in this text? Just the number, please.
+
+
+    The woman bought coffee for everyone who had helped her and shared a bag of cherries. The dog opened
+    one eye, decided that nothing important had happened, and went back to sleep. An old couple argued
+    cheerfully about which of the three beaches had been the best one in 1968. Outside, the rain drew
+    long lines on the windows while the last lamps of the city disappeared.'
+  answer: 22
+  calc:
+    op: letters
+    letter: t
+    text: The woman bought coffee for everyone who had helped her and shared a bag of cherries. The dog
+      opened one eye, decided that nothing important had happened, and went back to sleep. An old couple
+      argued cheerfully about which of the three beaches had been the best one in 1968. Outside, the rain
+      drew long lines on the windows while the last lamps of the city disappeared.
+- id: dc29
+  kind: calc
+  level: letters
+  question: 'How often does the letter "e" appear in this text? Just the number, please.
+
+
+    When the train finally stopped, the dog was the first to jump onto the warm stones. Outside, the rain
+    drew long lines on the windows while the last lamps of the city disappeared. By midnight the whole
+    carriage was quiet except for the steady rattle of the wheels. The woman bought coffee for everyone
+    who had helped her and shared a bag of cherries.'
+  answer: 41
+  calc:
+    op: letters
+    letter: e
+    text: When the train finally stopped, the dog was the first to jump onto the warm stones. Outside,
+      the rain drew long lines on the windows while the last lamps of the city disappeared. By midnight
+      the whole carriage was quiet except for the steady rattle of the wheels. The woman bought coffee
+      for everyone who had helped her and shared a bag of cherries.
+- id: dc30
+  kind: calc
+  level: letters
+  question: 'How often does the letter "s" appear in this text? Just the number, please.
+
+
+    In the morning the sea lay flat and silver under a sky without a single cloud. Outside, the rain drew
+    long lines on the windows while the last lamps of the city disappeared. An old couple argued cheerfully
+    about which of the three beaches had been the best one in 1968. The night train to the coast was late
+    again, and nobody on the platform seemed to know why.'
+  answer: 15
+  calc:
+    op: letters
+    letter: s
+    text: In the morning the sea lay flat and silver under a sky without a single cloud. Outside, the
+      rain drew long lines on the windows while the last lamps of the city disappeared. An old couple
+      argued cheerfully about which of the three beaches had been the best one in 1968. The night train
+      to the coast was late again, and nobody on the platform seemed to know why.

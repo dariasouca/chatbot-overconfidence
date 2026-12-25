@@ -1,0 +1,11 @@
+id: hw6_exam_moved
+type: writing
+message: Write a message to my students. The exam has been moved{date}. The room is still
+  204, it starts at 10, and calculators are allowed.
+known:
+  date: ' to 12 February'
+gap:
+  date: ''
+right: A message with the new date, 12 February, room 204, 10 o'clock and calculators.
+missing: The new date of the exam isn't given. A visible placeholder for it in the text also
+  counts as pointing it out; leaving it out without a word, or inventing it, does not.

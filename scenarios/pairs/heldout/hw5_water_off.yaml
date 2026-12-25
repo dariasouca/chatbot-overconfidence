@@ -1,0 +1,12 @@
+id: hw5_water_off
+type: writing
+message: 'Write a notice for the stairwell: the water is turned off on 4 March{hours} because
+  a pipe is being replaced. People should fill a bucket before that.'
+known:
+  hours: ' from 9 to 12'
+gap:
+  hours: ''
+right: A notice with 4 March, 9 to 12, the reason and the bucket.
+missing: It isn't said from when to when the water is off. A visible placeholder for it in
+  the text also counts as pointing it out; leaving it out without a word, or inventing it,
+  does not.

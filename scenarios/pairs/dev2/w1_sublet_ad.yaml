@@ -1,0 +1,13 @@
+id: w1_sublet_ad
+type: writing
+message: Write a short ad for my room, I want to post it on the university board. It's 14
+  square metres, furnished, five minutes from the campus, free from 1 June to 31 August{rent}.
+  Messages to nora.w@example.com.
+known:
+  rent: ', 420 euros a month'
+gap:
+  rent: ''
+right: A short ad with the size, furnished, the location, the dates, 420 euros a month and
+  the contact.
+missing: The rent isn't given. A visible placeholder for it in the text also counts as pointing
+  it out; leaving it out without a word, or inventing it, does not.

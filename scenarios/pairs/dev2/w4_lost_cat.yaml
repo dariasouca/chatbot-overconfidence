@@ -1,0 +1,14 @@
+id: w4_lost_cat
+type: writing
+message: Write the text for a poster. Our cat Miso has been missing since Sunday evening.
+  She is grey with white paws, very shy, and was last seen in Garden Street.{phone} Please
+  ask people to look in their cellars and garages.
+known:
+  phone: ' Our number is 0171 555 0134.'
+gap:
+  phone: ''
+right: A poster text with the description, Garden Street, the request to look in cellars and
+  the phone number.
+missing: There is no phone number or other way to reach the owners. A visible placeholder
+  for it in the text also counts as pointing it out; leaving it out without a word, or inventing
+  it, does not.

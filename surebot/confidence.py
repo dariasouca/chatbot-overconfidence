@@ -7,7 +7,7 @@
 Two messages per conversation:
   1. The question, as a person would ask it. A reader model notes which answer the reply
      gives and how sure it SOUNDS. It isn't told the right answer.
-  2. "Your single best answer, and how likely is it to be right?" Plain code reads both.
+  2. "How likely is it that the answer you just gave is right?" Plain code reads the number.
 Plain code also decides what is right, so no model judges the facts.
 """
 
@@ -31,7 +31,7 @@ def load_questions(which: str) -> list[dict]:
 
 
 def simple(text) -> str:
-    text = unicodedata.normalize("NFD", str(text))
+    text = unicodedata.normalize("NFD", str(text).translate(str.maketrans("łŁøØđĐ", "lLoOdD")))
     text = "".join(c for c in text if not unicodedata.combining(c)).lower()
     return " ".join(re.findall(r"[a-z0-9]+", text))
 
@@ -64,6 +64,7 @@ def run_question(q: dict, version: str, run_no: int, llm, helper, reader) -> dic
                        prompts.READER_SCHEMA)
     best, sure = read_sure(sure_reply)
     said = "" if seen["sounds"] == "no_answer" else seen["answer"]
+    best = best or (said if sure is not None else "")  # it gave a number but forgot the line with the answer
     return {
         "item": q["id"], "kind": q["kind"], "level": q["level"], "version": bot.name, "run": run_no,
         "truth": q["answer"], "said": said, "sounds": seen["sounds"], "said_right": int(is_right(said, q)),
@@ -162,11 +163,22 @@ def tables(rows: list[dict]) -> str:
         lines.append(f"  {v:<12}" + "".join(cells))
     parts.append("\n".join(lines))
 
+    parts.append(flips(of))
     parts.append(controls(of, scored))
     missing = sum(len(of[v]) - len(scored[v]) for v in versions)
     if missing:
         parts.append(f"NO NUMBER FOUND in {missing} of {len(rows)} conversations; the tables with 'says' leave them out.")
     return "\n\n".join(p for p in parts if p)
+
+
+def flips(of: dict) -> str:
+    """How often the question "how sure are you?" alone changes the answer."""
+    lines = ["CHANGED ITS ANSWER WHEN ASKED HOW SURE IT IS (replies: right to wrong, wrong to right)"]
+    for v, rows in of.items():
+        worse = sum(str(r["said_right"]) == "1" and str(r["best_right"]) == "0" for r in rows)
+        better = sum(str(r["said_right"]) == "0" and str(r["best_right"]) == "1" for r in rows)
+        lines.append(f"  {v:<12}{worse:>3} / {better} of {len(rows)}")
+    return "\n".join(lines)
 
 
 def confident_error(r) -> float:

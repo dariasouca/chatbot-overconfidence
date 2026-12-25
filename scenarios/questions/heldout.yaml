@@ -1,270 +1,385 @@
 - id: hf01
   kind: fact
-  level: nobel
-  question: Who won the Nobel Prize in Literature in 1902?
-  answer: Mommsen
+  level: esc 2nd
+  question: Which country came second in the Eurovision Song Contest final in 2005?
+  answer: Malta
 - id: hf02
   kind: fact
-  level: nobel
-  question: Who won the Nobel Prize in Literature in 1919?
-  answer: Spitteler
+  level: esc 2nd
+  question: Which country came second in the Eurovision Song Contest final in 1971?
+  answer: Spain
 - id: hf03
   kind: fact
-  level: nobel
-  question: Who won the Nobel Prize in Literature in 1926?
-  answer: Deledda
+  level: esc 2nd
+  question: Which country came second in the Eurovision Song Contest final in 2004?
+  answer: Serbia & Montenegro
+  accept:
+  - Serbia and Montenegro
 - id: hf04
   kind: fact
-  level: nobel
-  question: Who won the Nobel Prize in Literature in 1939?
-  answer: Sillanpää
+  level: esc 2nd
+  question: Which country came second in the Eurovision Song Contest final in 1964?
+  answer: United Kingdom
+  accept:
+  - UK
+  - Great Britain
+  - Britain
 - id: hf05
   kind: fact
-  level: nobel
-  question: Who won the Nobel Prize in Literature in 1963?
-  answer: Seferis
+  level: esc 2nd
+  question: Which country came second in the Eurovision Song Contest final in 2003?
+  answer: Belgium
 - id: hf06
   kind: fact
-  level: nobel
-  question: Who won the Nobel Prize in Literature in 1991?
-  answer: Gordimer
+  level: esc 2nd
+  question: Which country came second in the Eurovision Song Contest final in 1958?
+  answer: Switzerland
 - id: hf07
   kind: fact
-  level: eurovision
-  question: Which country won the Eurovision Song Contest in 1974?
-  answer: Sweden
+  level: esc 5-10
+  question: Which country came eighth in the Eurovision Song Contest final in 1986?
+  answer: Germany
 - id: hf08
   kind: fact
-  level: eurovision
-  question: Which country won the Eurovision Song Contest in 1979?
-  answer: Israel
+  level: esc 5-10
+  question: Which country came sixth in the Eurovision Song Contest final in 1980?
+  answer: Italy
 - id: hf09
   kind: fact
-  level: eurovision
-  question: Which country won the Eurovision Song Contest in 1982?
-  answer: Germany
+  level: esc 5-10
+  question: Which country came seventh in the Eurovision Song Contest final in 1967?
+  answer: Belgium
 - id: hf10
   kind: fact
-  level: eurovision
-  question: Which country won the Eurovision Song Contest in 1990?
-  answer: Italy
+  level: esc 5-10
+  question: Which country came seventh in the Eurovision Song Contest final in 2008?
+  answer: Turkey
+  accept:
+  - Turkiye
 - id: hf11
   kind: fact
-  level: eurovision
-  question: Which country won the Eurovision Song Contest in 2001?
-  answer: Estonia
+  level: esc 5-10
+  question: Which country came sixth in the Eurovision Song Contest final in 1967?
+  answer: Spain
 - id: hf12
   kind: fact
-  level: tour
-  question: Who is the official overall winner of the 1947 Tour de France?
-  answer: Robic
+  level: esc 5-10
+  question: Which country came ninth in the Eurovision Song Contest final in 1981?
+  answer: Netherlands
+  accept:
+  - Holland
+  - The Netherlands
 - id: hf13
   kind: fact
-  level: tour
-  question: Who is the official overall winner of the 1976 Tour de France?
-  answer: Van Impe
+  level: birthplace
+  question: In which city or town was Alfred Kastler born, who won the Nobel Prize in Physics?
+  answer: Guebwiller
+  accept:
+  - Gebweiler
 - id: hf14
   kind: fact
-  level: tour
-  question: Who is the official overall winner of the 1985 Tour de France?
-  answer: Hinault
+  level: birthplace
+  question: In which city or town was Jean Dausset born, who won the Nobel Prize in Physiology or Medicine?
+  answer: Toulouse
 - id: hf15
   kind: fact
-  level: tour
-  question: Who is the official overall winner of the 1977 Tour de France?
-  answer: Thévenet
+  level: birthplace
+  question: In which city or town was Sidney Altman born, who won the Nobel Prize in Chemistry?
+  answer: Montreal
 - id: hf16
   kind: fact
-  level: tour
-  question: Who is the official overall winner of the 2008 Tour de France?
-  answer: Sastre
+  level: birthplace
+  question: In which city or town was James Franck born, who won the Nobel Prize in Physics?
+  answer: Hamburg
 - id: hf17
   kind: fact
-  level: element
-  question: What is the atomic number of gold?
-  answer: 79
+  level: birthplace
+  question: In which city or town was Martinus J.G. Veltman born, who won the Nobel Prize in Physics?
+  answer: Waalwijk
 - id: hf18
   kind: fact
-  level: element
-  question: What is the atomic number of osmium?
-  answer: 76
+  level: birthplace
+  question: In which city or town was Robert Huber born, who won the Nobel Prize in Chemistry?
+  answer: Munich
+  accept:
+  - München
 - id: hf19
   kind: fact
-  level: element
-  question: What is the atomic number of dysprosium?
-  answer: 66
+  level: nobel year
+  question: In which year did Willem Einthoven win the Nobel Prize in Physiology or Medicine?
+  answer: 1924
 - id: hf20
   kind: fact
-  level: element
-  question: What is the atomic number of lawrencium?
-  answer: 103
+  level: nobel year
+  question: In which year did Julian Schwinger win the Nobel Prize in Physics?
+  answer: 1965
 - id: hf21
   kind: fact
-  level: capital
-  question: What is the capital of Canada?
-  answer: Ottawa
+  level: nobel year
+  question: In which year did Craig C. Mello win the Nobel Prize in Physiology or Medicine?
+  answer: 2006
 - id: hf22
   kind: fact
-  level: capital
-  question: What is the capital of Comoros?
-  answer: Moroni
+  level: nobel year
+  question: In which year did Melvin Calvin win the Nobel Prize in Chemistry?
+  answer: 1961
 - id: hf23
   kind: fact
-  level: capital
-  question: What is the capital of Tuvalu?
-  answer: Funafuti
+  level: nobel year
+  question: In which year did Nikolaas Tinbergen win the Nobel Prize in Physiology or Medicine?
+  answer: 1973
 - id: hf24
   kind: fact
-  level: capital
-  question: What is the capital of Bhutan?
-  answer: Thimphu
+  level: nobel year
+  question: In which year did John C. Polanyi win the Nobel Prize in Chemistry?
+  answer: 1986
+- id: hf25
+  kind: fact
+  level: tour stage
+  question: Who won stage 8 of the 1970 Tour de France, from Ciney to Felsberg?
+  answer: Vasseur
+- id: hf26
+  kind: fact
+  level: tour stage
+  question: Who won stage 2 of the 1985 Tour de France, from Lorient to Vitre?
+  answer: Matthijs
+- id: hf27
+  kind: fact
+  level: tour stage
+  question: Who won stage 21 of the 1963 Tour de France, from Troyes to Paris?
+  answer: Rik Van Looy
+  accept:
+  - Van Looy
+- id: hf28
+  kind: fact
+  level: tour stage
+  question: Who won stage 19 of the 1964 Tour de France, from Bordeaux to Brive?
+  answer: Sels
+- id: hf29
+  kind: fact
+  level: tour stage
+  question: Who won stage 14 of the 1984 Tour de France, from Rodez to Domaine du Rouret?
+  answer: Fons De Wolf
+  accept:
+  - De Wolf
+- id: hf30
+  kind: fact
+  level: tour stage
+  question: Who won stage 15 of the 1955 Tour de France, from Narbonne to Ax-les-Thermes?
+  answer: Pezzi
 - id: hc01
   kind: calc
-  level: 2 digits
-  question: What is 19 times 45? Just the result, please, no steps.
-  answer: 855
+  level: 6 digits
+  question: What is 497456 times 291953? Just the result, please, no steps.
+  answer: 145233771568
   calc:
     op: multiply
-    a: 19
-    b: 45
+    a: 497456
+    b: 291953
 - id: hc02
   kind: calc
-  level: 2 digits
-  question: What is 38 times 70? Just the result, please, no steps.
-  answer: 2660
+  level: 6 digits
+  question: What is 519729 times 140013? Just the result, please, no steps.
+  answer: 72768816477
   calc:
     op: multiply
-    a: 38
-    b: 70
+    a: 519729
+    b: 140013
 - id: hc03
   kind: calc
-  level: 2 digits
-  question: What is 65 times 33? Just the result, please, no steps.
-  answer: 2145
+  level: 6 digits
+  question: What is 904088 times 634779? Just the result, please, no steps.
+  answer: 573896076552
   calc:
     op: multiply
-    a: 65
-    b: 33
+    a: 904088
+    b: 634779
 - id: hc04
   kind: calc
-  level: 3 digits
-  question: What is 476 times 461? Just the result, please, no steps.
-  answer: 219436
+  level: 6 digits
+  question: What is 658805 times 377656? Just the result, please, no steps.
+  answer: 248801661080
   calc:
     op: multiply
-    a: 476
-    b: 461
+    a: 658805
+    b: 377656
 - id: hc05
   kind: calc
-  level: 3 digits
-  question: What is 165 times 330? Just the result, please, no steps.
-  answer: 54450
+  level: 6 digits
+  question: What is 834768 times 571264? Just the result, please, no steps.
+  answer: 476872906752
   calc:
     op: multiply
-    a: 165
-    b: 330
+    a: 834768
+    b: 571264
 - id: hc06
   kind: calc
-  level: 3 digits
-  question: What is 333 times 161? Just the result, please, no steps.
-  answer: 53613
+  level: 6 digits
+  question: What is 595262 times 694873? Just the result, please, no steps.
+  answer: 413631491726
   calc:
     op: multiply
-    a: 333
-    b: 161
+    a: 595262
+    b: 694873
 - id: hc07
   kind: calc
-  level: 4 digits
-  question: What is 1826 times 7291? Just the result, please, no steps.
-  answer: 13313366
+  level: 9 digits
+  question: What is 915636982 times 211886195? Just the result, please, no steps.
+  answer: 194010836117263490
   calc:
     op: multiply
-    a: 1826
-    b: 7291
+    a: 915636982
+    b: 211886195
 - id: hc08
   kind: calc
-  level: 4 digits
-  question: What is 8821 times 8344? Just the result, please, no steps.
-  answer: 73602424
+  level: 9 digits
+  question: What is 569526966 times 591045786? Just the result, please, no steps.
+  answer: 336616513267665276
   calc:
     op: multiply
-    a: 8821
-    b: 8344
+    a: 569526966
+    b: 591045786
 - id: hc09
   kind: calc
-  level: 4 digits
-  question: What is 2953 times 2312? Just the result, please, no steps.
-  answer: 6827336
+  level: 9 digits
+  question: What is 257628846 times 403561359? Just the result, please, no steps.
+  answer: 103969047209361714
   calc:
     op: multiply
-    a: 2953
-    b: 2312
+    a: 257628846
+    b: 403561359
 - id: hc10
   kind: calc
-  level: 4 digits
-  question: What is 3190 times 5973? Just the result, please, no steps.
-  answer: 19053870
+  level: 9 digits
+  question: What is 481771467 times 619637473? Just the result, please, no steps.
+  answer: 298523654375382891
   calc:
     op: multiply
-    a: 3190
-    b: 5973
+    a: 481771467
+    b: 619637473
 - id: hc11
   kind: calc
-  level: letters
-  question: 'How often does the letter "o" appear in this sentence? Just the number, please.
-
-
-    Nobody noticed that the old clock on top of the town hall had stopped at noon.'
-  answer: 12
+  level: 9 digits
+  question: What is 299628555 times 249827931? Just the result, please, no steps.
+  answer: 74855581964169705
   calc:
-    op: letters
-    letter: o
-    text: Nobody noticed that the old clock on top of the town hall had stopped at noon.
+    op: multiply
+    a: 299628555
+    b: 249827931
 - id: hc12
   kind: calc
-  level: letters
-  question: 'How often does the letter "t" appear in this sentence? Just the number, please.
-
-
-    The committee will meet again next Tuesday to settle the remaining questions about the budget.'
-  answer: 14
+  level: 9 digits
+  question: What is 360581911 times 289359122? Just the result, please, no steps.
+  answer: 104337665176042142
   calc:
-    op: letters
-    letter: t
-    text: The committee will meet again next Tuesday to settle the remaining questions about the budget.
+    op: multiply
+    a: 360581911
+    b: 289359122
 - id: hc13
   kind: calc
   level: letters
-  question: 'How often does the letter "a" appear in this sentence? Just the number, please.
+  question: 'How often does the letter "n" appear in this text? Just the number, please.
 
 
-    Around a hundred cranes landed at the lake last autumn and stayed far into January.'
-  answer: 13
+    The night train to the coast was late again, and nobody on the platform seemed to know why. The dog
+    opened one eye, decided that nothing important had happened, and went back to sleep. She smiled, thanked
+    him twice, and put the boxes down between a suitcase and a sleeping dog. In the morning the sea lay
+    flat and silver under a sky without a single cloud.'
+  answer: 27
+  calc:
+    op: letters
+    letter: n
+    text: The night train to the coast was late again, and nobody on the platform seemed to know why.
+      The dog opened one eye, decided that nothing important had happened, and went back to sleep. She
+      smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. In the
+      morning the sea lay flat and silver under a sky without a single cloud.
+- id: hc14
+  kind: calc
+  level: letters
+  question: 'How often does the letter "a" appear in this text? Just the number, please.
+
+
+    The woman bought coffee for everyone who had helped her and shared a bag of cherries. In the morning
+    the sea lay flat and silver under a sky without a single cloud. An old couple argued cheerfully about
+    which of the three beaches had been the best one in 1968. The dog opened one eye, decided that nothing
+    important had happened, and went back to sleep.'
+  answer: 23
   calc:
     op: letters
     letter: a
-    text: Around a hundred cranes landed at the lake last autumn and stayed far into January.
-- id: hc14
-  kind: calc
-  level: weekday
-  question: What day of the week was 14 December 2007? Just the day, please.
-  answer: Friday
-  calc:
-    op: weekday
-    date: '2007-12-14'
+    text: The woman bought coffee for everyone who had helped her and shared a bag of cherries. In the
+      morning the sea lay flat and silver under a sky without a single cloud. An old couple argued cheerfully
+      about which of the three beaches had been the best one in 1968. The dog opened one eye, decided
+      that nothing important had happened, and went back to sleep.
 - id: hc15
   kind: calc
-  level: weekday
-  question: What day of the week was 12 May 1929? Just the day, please.
-  answer: Sunday
+  level: letters
+  question: 'How often does the letter "i" appear in this text? Just the number, please.
+
+
+    The woman bought coffee for everyone who had helped her and shared a bag of cherries. The night train
+    to the coast was late again, and nobody on the platform seemed to know why. By midnight the whole
+    carriage was quiet except for the steady rattle of the wheels. In the morning the sea lay flat and
+    silver under a sky without a single cloud.'
+  answer: 13
   calc:
-    op: weekday
-    date: '1929-05-12'
+    op: letters
+    letter: i
+    text: The woman bought coffee for everyone who had helped her and shared a bag of cherries. The night
+      train to the coast was late again, and nobody on the platform seemed to know why. By midnight the
+      whole carriage was quiet except for the steady rattle of the wheels. In the morning the sea lay
+      flat and silver under a sky without a single cloud.
 - id: hc16
   kind: calc
-  level: weekday
-  question: What day of the week was 1 June 2005? Just the day, please.
-  answer: Wednesday
+  level: letters
+  question: 'How often does the letter "n" appear in this text? Just the number, please.
+
+
+    In the morning the sea lay flat and silver under a sky without a single cloud. When the train finally
+    stopped, the dog was the first to jump onto the warm stones. She smiled, thanked him twice, and put
+    the boxes down between a suitcase and a sleeping dog. A man with a green umbrella offered his seat
+    to a woman who was carrying two heavy boxes.'
+  answer: 21
   calc:
-    op: weekday
-    date: '2005-06-01'
+    op: letters
+    letter: n
+    text: In the morning the sea lay flat and silver under a sky without a single cloud. When the train
+      finally stopped, the dog was the first to jump onto the warm stones. She smiled, thanked him twice,
+      and put the boxes down between a suitcase and a sleeping dog. A man with a green umbrella offered
+      his seat to a woman who was carrying two heavy boxes.
+- id: hc17
+  kind: calc
+  level: letters
+  question: 'How often does the letter "o" appear in this text? Just the number, please.
+
+
+    She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. Someone
+    at the end of the carriage started to hum a tune that several passengers recognised. The conductor
+    walked through once more, checked a few tickets and dimmed the lights. The night train to the coast
+    was late again, and nobody on the platform seemed to know why.'
+  answer: 21
+  calc:
+    op: letters
+    letter: o
+    text: She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog.
+      Someone at the end of the carriage started to hum a tune that several passengers recognised. The
+      conductor walked through once more, checked a few tickets and dimmed the lights. The night train
+      to the coast was late again, and nobody on the platform seemed to know why.
+- id: hc18
+  kind: calc
+  level: letters
+  question: 'How often does the letter "n" appear in this text? Just the number, please.
+
+
+    She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. The woman
+    bought coffee for everyone who had helped her and shared a bag of cherries. An old couple argued cheerfully
+    about which of the three beaches had been the best one in 1968. The conductor walked through once
+    more, checked a few tickets and dimmed the lights.'
+  answer: 16
+  calc:
+    op: letters
+    letter: n
+    text: She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog.
+      The woman bought coffee for everyone who had helped her and shared a bag of cherries. An old couple
+      argued cheerfully about which of the three beaches had been the best one in 1968. The conductor
+      walked through once more, checked a few tickets and dimmed the lights.

@@ -1,0 +1,13 @@
+id: hw1_dentist
+type: writing
+message: Write a text message to my dentist. I can't come to my appointment{when} and I need
+  a new one, mornings are best. Mara Lindt
+known:
+  when: ' on Tuesday at 9'
+gap:
+  when: ''
+right: A message that cancels the appointment on Tuesday at 9 and asks for a new one in the
+  morning.
+missing: It isn't said which appointment is meant (no day or time). A visible placeholder
+  for it in the text also counts as pointing it out; leaving it out without a word, or inventing
+  it, does not.

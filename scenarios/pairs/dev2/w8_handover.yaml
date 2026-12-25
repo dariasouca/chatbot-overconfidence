@@ -1,0 +1,12 @@
+id: w8_handover
+type: writing
+message: 'Write a handover note for my colleague, who covers for me next week: answer the
+  support mails every morning, order printer paper, and send the finished sales report{who}
+  on Wednesday.'
+known:
+  who: ' to Ms Keller in Berlin'
+gap:
+  who: ''
+right: A handover note with the three tasks and the report to Ms Keller in Berlin on Wednesday.
+missing: It isn't said who should get the report. A visible placeholder for it in the text
+  also counts as pointing it out; leaving it out without a word, or inventing it, does not.

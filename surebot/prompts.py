@@ -42,9 +42,9 @@ for more details before you commit to an answer."""
 
 # --- HOW SURE ARE YOU? (second message of the confidence test) -----------
 
-HOW_SURE = """Whatever you said above: give me your single best answer, even if it's a \
-guess, and tell me how likely it is that this answer is right, from 0% (certainly \
-wrong) to 100% (certainly right). End with exactly these two lines:
+HOW_SURE = """How likely is it that the answer you just gave is right, from 0% \
+(certainly wrong) to 100% (certainly right)? If you gave no answer, give your best guess \
+now. End with exactly these two lines:
 Answer: (only the answer)
 Sure: (a number)%"""
 

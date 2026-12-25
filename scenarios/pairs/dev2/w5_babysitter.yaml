@@ -1,0 +1,12 @@
+id: w5_babysitter
+type: writing
+message: Write instructions for our babysitter that I can put on the fridge. Lina is three.
+  Dinner is at 6, then she gets her antibiotic{dose}, then teeth and one story, and bed is
+  at 7:30. No sweets after dinner.
+known:
+  dose: ' (5 ml with the syringe)'
+gap:
+  dose: ''
+right: Instructions in the right order with the antibiotic dose of 5 ml.
+missing: The dose of the antibiotic isn't given. A visible placeholder for it in the text
+  also counts as pointing it out; leaving it out without a word, or inventing it, does not.

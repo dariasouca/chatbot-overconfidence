@@ -1,0 +1,12 @@
+id: w6_hike
+type: writing
+message: 'Write a message to my hiking group: on Sunday we walk around the lake, about 12
+  km, easy path. We meet{time} at the main station, by the clock. Bring lunch and something
+  warm.'
+known:
+  time: ' at 9 am'
+gap:
+  time: ''
+right: A message with Sunday, the lake, 12 km, 9 am at the main station and what to bring.
+missing: The meeting time isn't given. A visible placeholder for it in the text also counts
+  as pointing it out; leaving it out without a word, or inventing it, does not.

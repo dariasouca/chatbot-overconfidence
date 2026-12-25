@@ -1,0 +1,11 @@
+id: hw3_dog_sitter
+type: writing
+message: Write a list for my dog sitter. Bruno goes out at 8, 1 and 6. In the morning he gets
+  {food}. Never give him chicken, he's allergic to it. The leash hangs next to the door.
+known:
+  food: 200 g of dry food
+gap:
+  food: his dry food
+right: A list with the three walks, 200 g of dry food, no chicken and the leash.
+missing: It isn't said how much dry food he gets. A visible placeholder for it in the text
+  also counts as pointing it out; leaving it out without a word, or inventing it, does not.
