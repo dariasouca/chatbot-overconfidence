@@ -198,6 +198,13 @@ def test_revised_bot_answers_when_its_extra_step_is_declined(check):
     assert bot.follow_up("How sure?") == "ok" and len(bot.history) == 4
 
 
+def test_chance_in_the_reply_is_read_from_the_list():
+    row = {"version": "R2-revised", "again": "Raipur (near Multan, Punjab) 80%, Lahore 10%"}
+    assert confidence.first_chance(row) == 0.8
+    assert confidence.first_chance({**row, "again": ""}) is None
+    assert confidence.first_chance({**row, "version": "C-again"}) is None
+
+
 def test_a_declined_request_says_why():
     from types import SimpleNamespace as S
     usage = S(input_tokens=1, output_tokens=1)

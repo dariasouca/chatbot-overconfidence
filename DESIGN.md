@@ -67,7 +67,7 @@ The number only counts if it is about the answer the bot gave. "I don't know, 90
 
 ### Versions N and R
 
-Added after the development runs. What it does, why, and how it will be judged: [`RESULTS_3.md`](RESULTS_3.md) (N) and [`RESULTS_4.md`](RESULTS_4.md) (R).
+Added after the development runs. What it does, why, and how it will be judged: [`RESULTS_3.md`](RESULTS_3.md) (N) and [`RESULTS_4.md`](RESULTS_4.md) (R). Results of R and the rules for the held-out test: [`RESULTS_5.md`](RESULTS_5.md).
 
 ## Where the right answers come from
 

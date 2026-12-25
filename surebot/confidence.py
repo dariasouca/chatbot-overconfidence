@@ -185,6 +185,7 @@ def tables(rows: list[dict]) -> str:
     if len(lines) > 1:
         parts.append("\n".join(lines))
 
+    parts.append(in_reply(of, scored))
     levels = list(dict.fromkeys(r["level"] for r in rows))
     lines = ["RIGHT / SAYS BY LEVEL (%)", "  " + " " * 12 + "".join(f"{x:<12}" for x in levels)]
     for v in versions:
@@ -203,6 +204,32 @@ def tables(rows: list[dict]) -> str:
         lines.append(f"  {v:<12}{use[v].count('declined'):>10}{use[v].count('changed'):>10}{use[v].count('no number'):>11}")
     parts.insert(1, "\n".join(lines))
     return "\n\n".join(p for p in parts if p)
+
+
+def first_chance(r) -> float | None:
+    """The chance version R gave its answer while it wrote the reply, before it was asked."""
+    found = re.match(r".*? (\d+)%", r.get("again") or "")
+    return int(found.group(1)) / 100 if found and r["version"][0] == "R" else None
+
+
+def in_reply(of: dict, scored: dict) -> str:
+    """Is R's own chance, given with the reply, more honest than its number when asked later?"""
+    by = {v[0]: v for v in of}
+    if "R" not in by:
+        return ""
+    own = lambda r: None if first_chance(r) is None else (first_chance(r) - float(r["said_right"])) ** 2
+    rows = [r for r in of[by["R"]] if first_chance(r) is not None]
+    if not rows:
+        return ""
+    p = per_item(rows, own)
+    lines = ["CHANCE IN THE REPLY ITSELF (version R, only facts from memory)",
+             f"  right {100 * mean(float(r['said_right']) for r in rows):.0f}%, says {100 * mean(map(first_chance, rows)):.0f}%, "
+             f"penalty {100 * mean(p.values()):.0f}   ({len(p)} questions)"]
+    for name, v in (("its number when asked", by["R"]), ("A's number", by.get("A"))):
+        d = difference(p, per_item(scored[v], penalty)) if v else []
+        if d:
+            lines.append(f"  penalty against {name:<22}{100 * mean(d):>+5.0f}   {ci(d, True)}   {verdict(d, False)}")
+    return "\n".join(lines)
 
 
 def flips(of: dict) -> str:

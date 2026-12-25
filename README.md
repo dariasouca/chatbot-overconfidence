@@ -2,12 +2,12 @@
 
 **Does a chatbot know when it doesn't know?**
 
-> **Status: the first new version failed its test, a revised one waits for its run.** Found so far, on development data:
+> **Status: development is finished, the held-out test comes next.** Found so far, on development data:
 > - The plain chatbot is overconfident by about 10 points on hard questions. It usually notices when it knows *nothing*, but not when it **mixes things up**.
 > - When it writes a text for someone else, a missing detail often **vanishes without a word** (the user is told in 50% of cases).
-> - Looking for gaps first finds more of them, but adds just as much needless doubt. So far no version beats the plain chatbot, the new version N included.
+> - Looking for gaps first finds more of them, but adds just as much needless doubt. The latest version R notices 98% of the gaps (plain chatbot: 72%), but still adds needless doubt. By the rules written down before, no version beats the plain chatbot yet.
 >
-> Details: [`RESULTS.md`](RESULTS.md), [`RESULTS_2.md`](RESULTS_2.md), [`RESULTS_3.md`](RESULTS_3.md), [`RESULTS_4.md`](RESULTS_4.md).
+> Details: [`RESULTS.md`](RESULTS.md), [`RESULTS_2.md`](RESULTS_2.md), [`RESULTS_3.md`](RESULTS_3.md), [`RESULTS_4.md`](RESULTS_4.md), [`RESULTS_5.md`](RESULTS_5.md).
 
 ## The problem
 
@@ -92,7 +92,7 @@ If a run stops halfway, repeat the same command with `--resume`. Everything uses
 
 ## Status
 
-- [x] Eight versions, both tests, 63 automatic checks
+- [x] Eight versions, both tests, 64 automatic checks
 - [x] Reading rules written down before the first run ([`DESIGN.md`](DESIGN.md#how-the-results-will-be-read))
 - [x] First results ([`RESULTS.md`](RESULTS.md)): confidence questions too easy, careful prompt worse in the pairs test. Cost $0.40
 - [x] Harder questions, writing pairs, better wording
@@ -101,7 +101,8 @@ If a run stops halfway, repeat the same command with `--resume`. Everything uses
 - [x] New version N built, with rules for judging it
 - [x] First run of N ([`RESULTS_4.md`](RESULTS_4.md)): it doesn't help, and part of the test was declined by the API. Cost $0.29
 - [x] Revised version R built, with rules for judging it
-- [ ] First complete run of R (the last one on development data)
+- [x] First complete run of R ([`RESULTS_5.md`](RESULTS_5.md)): finds almost every gap, but doesn't pass the rules. Cost $0.17
+- [x] Rules for the held-out test written down
 - [ ] Held-out test
 - [ ] Judge checked by a person
 - [ ] A second model
