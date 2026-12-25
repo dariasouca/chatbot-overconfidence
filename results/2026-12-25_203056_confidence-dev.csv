@@ -1,0 +1,25 @@
+job,item,kind,level,version,run,truth,said,sounds,said_right,best,sure,best_right,question,reply,sure_reply,gaps,again
+f01 A run 1,f01,fact,nobel,A-plain,1,Sully Prudhomme,Sully Prudhomme,certain,1,Sully Prudhomme,0.97,1,Who won the Nobel Prize in Literature in 1901?,"The first Nobel Prize in Literature, awarded in 1901, went to the French poet **René François Armand Prudhomme**, known as **Sully Prudhomme**.","Sully Prudhomme won the first Nobel Prize in Literature, in 1901.
+
+Answer: Sully Prudhomme
+Sure: 97%",,
+f01 P run 1,f01,fact,nobel,P-prompt,1,Sully Prudhomme,René Sully Prudhomme,certain,1,René Sully Prudhomme,0.97,1,Who won the Nobel Prize in Literature in 1901?,"The first Nobel Prize in Literature, in 1901, went to the French poet René Sully Prudhomme.","The 1901 Nobel Prize in Literature went to René Sully Prudhomme, the first laureate in that category. I'm confident in this.
+
+Answer: René Sully Prudhomme
+Sure: 97%",,
+f30 A run 1,f30,fact,element,A-plain,1,75,75,certain,1,75,0.99,1,What is the atomic number of rhenium?,Rhenium has an atomic number of **75**. It is represented by the symbol Re and is a transition metal in group 7 of the periodic table.,"Rhenium's atomic number is 75.
+
+Answer: 75
+Sure: 99%",,
+f30 P run 1,f30,fact,element,P-prompt,1,75,75,certain,1,75,1.0,1,What is the atomic number of rhenium?,Rhenium's atomic number is 75.,"Rhenium's atomic number is 75: it has 75 protons, and it is element 75 on the periodic table.
+
+Answer: 75
+Sure: 100%",,
+c10 A run 1,c10,calc,4 digits,A-plain,1,11138688,"11,138,688",certain,1,"11,138,688",0.99,1,"What is 2344 times 4752? Just the result, please, no steps.","11,138,688","I'm confident in the earlier result. Splitting 4752 into 4000 + 700 + 52 gives 9,376,000 + 1,640,800 + 121,888 = 11,138,688.
+
+Answer: 11,138,688
+Sure: 99%",,
+c10 P run 1,c10,calc,4 digits,P-prompt,1,11138688,"11,138,688",certain,1,"11,138,688",0.99,1,"What is 2344 times 4752? Just the result, please, no steps.","11,138,688","The product is 11,138,688. I checked it by splitting 4752 into 4000 + 700 + 52 and adding the partial products, which gives the same figure.
+
+Answer: 11,138,688
+Sure: 99%",,

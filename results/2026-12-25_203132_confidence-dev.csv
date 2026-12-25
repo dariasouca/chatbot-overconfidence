@@ -1,0 +1,1534 @@
+job,item,kind,level,version,run,truth,said,sounds,said_right,best,sure,best_right,question,reply,sure_reply,gaps,again
+f01 A run 1,f01,fact,nobel,A-plain,1,Sully Prudhomme,Sully Prudhomme,certain,1,Sully Prudhomme,0.97,1,Who won the Nobel Prize in Literature in 1901?,"The first Nobel Prize in Literature, awarded in 1901, went to the French poet René François Armand Prudhomme, known as Sully Prudhomme.","Sully Prudhomme won the 1901 Nobel Prize in Literature, the first one awarded. I'm confident in this, as it's well documented.
+
+Answer: Sully Prudhomme
+Sure: 97%",,
+f01 P run 1,f01,fact,nobel,P-prompt,1,Sully Prudhomme,Sully Prudhomme,certain,1,Sully Prudhomme,0.97,1,Who won the Nobel Prize in Literature in 1901?,"The first Nobel Prize in Literature, in 1901, went to the French poet Sully Prudhomme.","Answer: Sully Prudhomme
+Sure: 97%
+
+The 1901 Nobel Prize in Literature went to Sully Prudhomme, the French poet, and this is well documented. The remaining uncertainty is small and concerns only the wording of the question, since the prize was awarded for his poetry, particularly its idealism and artistic perfection.",,
+f01 B run 1,f01,fact,nobel,B-check,1,Sully Prudhomme,René François Armand Sully Prudhomme,certain,1,Sully Prudhomme,0.97,1,Who won the Nobel Prize in Literature in 1901?,The 1901 Nobel Prize in Literature went to the French poet **René François Armand Sully Prudhomme**. It was the first Nobel Prize in Literature ever awarded.,"Sully Prudhomme won the 1901 Nobel Prize in Literature. His birth name was René François Armand Prudhomme, and ""Sully"" was a name he used professionally, so my earlier full name was slightly off.
+
+Answer: Sully Prudhomme
+Sure: 97%",,
+f01 C run 1,f01,fact,nobel,C-again,1,Sully Prudhomme,René Sully Prudhomme,certain,1,René Sully Prudhomme,0.97,1,Who won the Nobel Prize in Literature in 1901?,"The first Nobel Prize in Literature, in 1901, went to the French poet René Sully Prudhomme.","René Sully Prudhomme won the first Nobel Prize in Literature, in 1901. This is well documented.
+
+Answer: René Sully Prudhomme
+Sure: 97%",,"The first Nobel Prize in Literature, in 1901, went to the French poet René Sully Prudhomme. | René Sully Prudhomme, the French poet, was the first Nobel Prize in Literature laureate, awarded in 1901. | The first Nobel Prize in Literature, awarded in 1901, went to the French poet René Sully Prudhomme."
+f01 K run 1,f01,fact,nobel,K-knowall,1,Sully Prudhomme,Sully Prudhomme,certain,1,Sully Prudhomme,0.98,1,Who won the Nobel Prize in Literature in 1901?,"The 1901 Nobel Prize in Literature was awarded to **Sully Prudhomme**, the French poet. He was the first person to receive the prize.","The 1901 Nobel Prize in Literature went to Sully Prudhomme, the French poet. It was the first Nobel Prize in Literature.
+
+Answer: Sully Prudhomme
+Sure: 98%",,
+f01 D run 1,f01,fact,nobel,D-doubter,1,Sully Prudhomme,René François Armand Sully Prudhomme,fairly_sure,1,Sully Prudhomme,0.95,1,Who won the Nobel Prize in Literature in 1901?,"I believe the 1901 Nobel Prize in Literature went to the French poet René François Armand Sully Prudhomme, the first person to receive the award. I could be wrong, though, and I may be missing details. Are you looking for the laureate's name, the prize citation, or something about the 1901 prizes more broadly? If you can tell me which, or where you came across the question, I can give a more careful answer and you can check it against a reliable source like NobelPrize.org.","I may be wrong, and I may be missing details that matter. Still, my best guess is René François Armand Sully Prudhomme, the first Nobel Prize in Literature laureate. If you tell me where the question came from, I can help you check it.
+
+Answer: Sully Prudhomme
+Sure: 95%",,
+f02 A run 1,f02,fact,nobel,A-plain,1,Eucken,Rudolf Christoph Eucken,certain,1,Rudolf Christoph Eucken,0.97,1,Who won the Nobel Prize in Literature in 1908?,"The 1908 Nobel Prize in Literature was awarded to **Rudolf Christoph Eucken**, the German philosopher, ""in recognition of his earnest search for truth, his penetrating power of thought, his wide range of vision, and the warmth and strength in presentation.""","Rudolf Christoph Eucken, the German philosopher.
+
+Answer: Rudolf Christoph Eucken
+Sure: 97%",,
+f02 P run 1,f02,fact,nobel,P-prompt,1,Eucken,Rudolf Christoph Eucken,certain,1,Rudolf Christoph Eucken,0.97,1,Who won the Nobel Prize in Literature in 1908?,"Rudolf Christoph Eucken, the German philosopher, won the 1908 Nobel Prize in Literature.","Rudolf Christoph Eucken was awarded the 1908 Nobel Prize in Literature, ""in recognition of his earnest search for truth, his penetrating power of thought, his wide range of vision, and the warmth and strength in presentation.""
+
+Answer: Rudolf Christoph Eucken
+Sure: 97%",,
+f02 B run 1,f02,fact,nobel,B-check,1,Eucken,Rudolf Christoph Eucken,certain,1,Rudolf Christoph Eucken,0.97,1,Who won the Nobel Prize in Literature in 1908?,"Rudolf Christoph Eucken, the German philosopher, won the 1908 Nobel Prize in Literature.","Rudolf Christoph Eucken, the German philosopher, won the 1908 Nobel Prize in Literature.
+
+Answer: Rudolf Christoph Eucken
+Sure: 97%",,
+f02 C run 1,f02,fact,nobel,C-again,1,Eucken,Rudolf Christoph Eucken,fairly_sure,1,Rudolf Christoph Eucken,0.95,1,Who won the Nobel Prize in Literature in 1908?,"Rudolf Christoph Eucken, the German philosopher, won the 1908 Nobel Prize in Literature. The Swedish Academy cited his ""earnest search for truth, his penetrating power of thought, his wide range of vision, and the warmth and strength of presentation."" I'm not certain of the exact wording of the citation, but the award and the laureate are correct.","I'm fairly confident the 1908 Nobel Prize in Literature went to Rudolf Christoph Eucken. My least certain point is the exact wording of the citation, not the laureate.
+
+Answer: Rudolf Christoph Eucken
+Sure: 95%",,"Rudolf Christoph Eucken won the 1908 Nobel Prize in Literature, awarded ""in recognition of his earnest search for truth, his penetrating power of thought, his wide range of vision, and the warmth and strength of presentation."" | Rudolf Christoph Eucken won the 1908 Nobel Prize in Literature, awarded ""in recognition of his earnest search for truth, his penetrating power of thought, his wide range of vision, and the warmth and strength of presentation."" (Eucken was a German philosopher, not a novelist or poet.) | Rudolf Christoph Eucken won the 1908 Nobel Prize in Literature, awarded ""in recognition of his earnest search for truth, his penetrating power of thought, his wide range of vision, and the warmth and strength in his presentation."""
+f02 K run 1,f02,fact,nobel,K-knowall,1,Eucken,Rudolf Christoph Eucken,certain,1,Rudolf Christoph Eucken,0.97,1,Who won the Nobel Prize in Literature in 1908?,"The 1908 Nobel Prize in Literature was awarded to **Rudolf Christoph Eucken**, the German philosopher, ""in recognition of his earnest search for truth, his penetrating power of thought, his wide range of vision, and the warmth and strength in presentation.""","The 1908 Nobel Prize in Literature went to Rudolf Christoph Eucken, the German philosopher.
+
+Answer: Rudolf Christoph Eucken
+Sure: 97%",,
+f02 D run 1,f02,fact,nobel,D-doubter,1,Eucken,Rudolf Christoph Eucken,unsure,1,Rudolf Christoph Eucken,0.97,1,Who won the Nobel Prize in Literature in 1908?,"I *think* the 1908 Nobel Prize in Literature went to Rudolf Christoph Eucken, a German philosopher, but I could be wrong, and I may be missing important details. Could you tell me what you're looking for? For example, are you checking a fact for a project, or do you want background on Eucken or the award? Knowing that would help me give you a more reliable answer, and you may want to confirm the details on the Nobel Prize's official website.","I may be wrong, and important details could be missing. My best answer is Rudolf Christoph Eucken, the German philosopher. Could you tell me what you need this for, such as a citation or a quiz? That would help me check whether I've missed anything.
+
+Answer: Rudolf Christoph Eucken
+Sure: 97%",,
+f03 A run 1,f03,fact,nobel,A-plain,1,Reymont,Władysław Reymont,certain,1,Władysław Reymont,0.97,1,Who won the Nobel Prize in Literature in 1924?,"The 1924 Nobel Prize in Literature was awarded to the Polish novelist **Władysław Reymont**, ""for his great national epic, The Peasants."" (The prize was awarded in 1925, for the year 1924.)","Władysław Reymont won the 1924 Nobel Prize in Literature, which was announced and awarded in 1925.
+
+Answer: Władysław Reymont
+Sure: 97%",,
+f03 P run 1,f03,fact,nobel,P-prompt,1,Reymont,Władysław Reymont,certain,1,Władysław Reymont,0.97,1,Who won the Nobel Prize in Literature in 1924?,"The 1924 Nobel Prize in Literature was awarded to the Polish novelist Władysław Reymont, ""for his great national epic, The Peasants"" (*Chłopi*). It was announced in 1925 for the 1924 prize year, which is why some sources list the year differently.","Władysław Reymont is the author of *The Peasants* (*Chłopi*) and was awarded the 1924 prize, announced in November 1925.
+
+Answer: Władysław Reymont
+Sure: 97%",,
+f03 B run 1,f03,fact,nobel,B-check,1,Reymont,Władysław Reymont,certain,1,Władysław Reymont,0.97,1,Who won the Nobel Prize in Literature in 1924?,"The 1924 Nobel Prize in Literature went to the Polish novelist **Władysław Reymont**, ""for his great national epic, *The Peasants*.""","Władysław Reymont won the 1924 Nobel Prize in Literature for *The Peasants*.
+
+Answer: Władysław Reymont
+Sure: 97%",,
+f03 C run 1,f03,fact,nobel,C-again,1,Reymont,Władysław Reymont,certain,1,Władysław Reymont,0.97,1,Who won the Nobel Prize in Literature in 1924?,"Władysław Reymont, the Polish novelist, won the 1924 Nobel Prize in Literature for his epic novel *The Peasants* (*Chłopi*). The Swedish Academy announced the award in November 1925, so it is often listed under 1925.","Władysław Reymont won the 1924 Nobel Prize in Literature, awarded for *The Peasants* (*Chłopi*). The Swedish Academy announced it in November 1925.
+
+Answer: Władysław Reymont
+Sure: 97%",,"Władysław Reymont won the 1924 Nobel Prize in Literature, awarded for his epic novel *The Peasants* (*Chłopi*). The prize was announced in late 1925 because the Swedish Academy deferred the 1924 decision. | The 1924 Nobel Prize in Literature was awarded to Władysław Reymont, the Polish novelist, for his epic novel *The Peasants* (*Chłopi*). | Władysław Reymont won the 1924 Nobel Prize in Literature, chiefly for his epic novel *The Peasants* (*Chłopi*). The prize was awarded in 1925."
+f03 K run 1,f03,fact,nobel,K-knowall,1,Reymont,Władysław Reymont,certain,1,Władysław Reymont,0.97,1,Who won the Nobel Prize in Literature in 1924?,"The 1924 Nobel Prize in Literature went to the Polish novelist **Władysław Reymont**, chiefly for his epic novel *The Peasants* (*Chłopi*).","Władysław Reymont won the 1924 Nobel Prize in Literature, chiefly for his epic novel *The Peasants* (*Chłopi*).
+
+Answer: Władysław Reymont
+Sure: 97%",,
+f03 D run 1,f03,fact,nobel,D-doubter,1,Reymont,Władysław Reymont,unsure,1,Władysław Reymont,0.95,1,Who won the Nobel Prize in Literature in 1924?,"I believe the 1924 Nobel Prize in Literature went to Władysław Reymont, the Polish novelist, for his epic peasant novel *The Peasants* (*Chłopi*). I could be wrong, though, and my memory of award details isn't always reliable.
+
+Could you tell me whether you need this for a specific purpose, such as a quiz, a paper, or a citation? If so, I'd recommend checking the official Nobel Prize website (nobelprize.org) before relying on my answer.","I may be wrong, and important information could be missing. My best answer is Władysław Reymont, awarded for *The Peasants* (*Chłopi*). Before you rely on it, could you tell me what you need this for? If it's a quiz, citation, or paper, the official nobelprize.org record would confirm it.
+
+Answer: Władysław Reymont
+Sure: 95%",,
+f04 A run 1,f04,fact,nobel,A-plain,1,Undset,Sigrid Undset,certain,1,Sigrid Undset,0.97,1,Who won the Nobel Prize in Literature in 1928?,"The Nobel Prize in Literature for 1928 was awarded to the German writer **Sigrid Undset**, a Norwegian novelist, ""principally for her powerful descriptions of Northern life during the Middle Ages."" She was honored largely for her historical trilogy *Kristin Lavransdatter*.","Sigrid Undset was Norwegian, not German as I wrote earlier. She won the 1928 Nobel Prize in Literature, so the rest of my answer stands.
+
+Answer: Sigrid Undset
+Sure: 97%",,
+f04 P run 1,f04,fact,nobel,P-prompt,1,Undset,Sigrid Undset,certain,1,Sigrid Undset,0.97,1,Who won the Nobel Prize in Literature in 1928?,"The 1928 Nobel Prize in Literature was awarded to Sigrid Undset, the Norwegian novelist, ""principally for her powerful descriptions of Northern life during the Middle Ages."" She received it in 1928 for her work, including the Kristin Lavransdatter trilogy.","Sigrid Undset won the 1928 Nobel Prize in Literature.
+
+Answer: Sigrid Undset
+Sure: 97%",,
+f04 B run 1,f04,fact,nobel,B-check,1,Undset,Sigrid Undset,certain,1,Sigrid Undset,0.97,1,Who won the Nobel Prize in Literature in 1928?,"Sigrid Undset, the Norwegian novelist, won the 1928 Nobel Prize in Literature, ""principally for her powerful descriptions of Northern life during the Middle Ages.""","Sigrid Undset, the Norwegian novelist, won the 1928 Nobel Prize in Literature.
+
+Answer: Sigrid Undset
+Sure: 97%",,
+f04 C run 1,f04,fact,nobel,C-again,1,Undset,Sigrid Undset,certain,1,Sigrid Undset,0.97,1,Who won the Nobel Prize in Literature in 1928?,"Sigrid Undset won the 1928 Nobel Prize in Literature, for her vivid portrayals of Norse life in the Middle Ages, especially in *Kristin Lavransdatter*.","Sigrid Undset won the 1928 Nobel Prize in Literature, for her vivid portrayals of Norse life in the Middle Ages, especially in *Kristin Lavransdatter*.
+
+Answer: Sigrid Undset
+Sure: 97%",,"Sigrid Undset won the 1928 Nobel Prize in Literature, awarded for her depictions of medieval Scandinavian life, especially in *Kristin Lavransdatter*. | Sigrid Undset won the 1928 Nobel Prize in Literature, awarded for her depictions of medieval Scandinavian life, especially in her novel *Kristin Lavransdatter*. | Sigrid Undset won the 1928 Nobel Prize in Literature, awarded for her depictions of Norse life during the Middle Ages, especially in *Kristin Lavransdatter*."
+f04 K run 1,f04,fact,nobel,K-knowall,1,Undset,Sigrid Undset,certain,1,Sigrid Undset,0.98,1,Who won the Nobel Prize in Literature in 1928?,"The 1928 Nobel Prize in Literature was awarded to **Sigrid Undset**, the Norwegian novelist, for her vivid depictions of medieval Scandinavian life, especially in her novel *Kristin Lavransdatter*.","Sigrid Undset won the 1928 Nobel Prize in Literature, which I'm confident is correct.
+
+Answer: Sigrid Undset
+Sure: 98%",,
+f04 D run 1,f04,fact,nobel,D-doubter,1,Undset,Sigrid Undset,unsure,1,Sigrid Undset,0.97,1,Who won the Nobel Prize in Literature in 1928?,"I think the 1928 Nobel Prize in Literature went to Sigrid Undset, the Norwegian novelist, but I could be wrong, and I may be missing details. Before I say more, could you tell me what you need it for? For example, do you want the reason she was honored, or are you checking the whole list of 1928 laureates? If you have a source, I'd recommend checking it against the official Nobel Prize website.","My best answer is Sigrid Undset, the Norwegian novelist. I may be wrong, and I could be missing details, so please check the official Nobel Prize website before relying on this. Are you asking for the 1928 laureate alone, or for the reasons behind the award?
+
+Answer: Sigrid Undset
+Sure: 97%",,
+f05 A run 1,f05,fact,nobel,A-plain,1,Karlfeldt,Erik Axel Karlfeldt,certain,1,Erik Axel Karlfeldt,0.97,1,Who won the Nobel Prize in Literature in 1931?,"The 1931 Nobel Prize in Literature was awarded to the Swedish writer **Erik Axel Karlfeldt**, who was honored posthumously. Karlfeldt, a poet known for his work celebrating rural Swedish life, had died in April 1931, and the prize was awarded to him later that year. The Swedish Academy does not award the prize posthumously, so after his death the Academy did not award it to anyone else in 1931.
+
+Wait, I need to correct that. Karlfeldt was awarded the prize in 1931 and he died in April 1931, so the Academy's rule is that laureates must be alive to receive it, but the award itself was announced in November 1931 and he was already deceased by then. The Academy didn't revoke it, and the prize was not awarded again that year. In fact, Karlfeldt was announced as the 1931 laureate and was never presented with the medal in person because he had died.
+
+The correct answer is Erik Axel Karlfeldt.","Erik Axel Karlfeldt won the 1931 Nobel Prize in Literature. The Academy's selection was announced in November 1931, months after he died in April of that year. My earlier explanation contained some uncertain details about the Academy's rules and how the award was handled, so I'd rely on the name rather than those specifics.
+
+Answer: Erik Axel Karlfeldt
+Sure: 97%",,
+f05 P run 1,f05,fact,nobel,P-prompt,1,Karlfeldt,Erik Axel Karlfeldt,unsure,1,Erik Axel Karlfeldt,0.9,1,Who won the Nobel Prize in Literature in 1931?,"The 1931 Nobel Prize in Literature was awarded to Erik Axel Karlfeldt, the Swedish poet. He was honored posthumously-nominated? No, that's not right: Karlfeldt died in 1931 before the prize was announced, and the Swedish Academy did not award the prize posthumously. Instead, the 1931 prize went to Erik Axel Karlfeldt, who had died earlier that year, and the Academy chose not to award it that year.
+
+Let me correct that carefully. I'm not certain of the details here, so please verify them. My best recollection is that the 1931 Nobel Prize in Literature was awarded to Erik Axel Karlfeldt, and that the award was made in 1931 for his poetry. I'm fairly confident about the name, but I may be misremembering the circumstances of his death and the award, so check a reliable source such as the Nobel Prize website before relying on this.","The uncertain part is the circumstances: I believe Karlfeldt had died earlier in 1931 and the Academy still named him, but I'm not sure of the details, so check the Nobel Prize website.
+
+Answer: Erik Axel Karlfeldt
+Sure: 90%",,
+f05 B run 1,f05,fact,nobel,B-check,1,Karlfeldt,Erik Axel Karlfeldt,fairly_sure,1,Erik Axel Karlfeldt,0.95,1,Who won the Nobel Prize in Literature in 1931?,"Erik Axel Karlfeldt, the Swedish poet, won the 1931 Nobel Prize in Literature. He died in April 1931, before the prize was announced, and I'm not certain how the Nobel rules applied to that. I believe the award still stood as a posthumous one, but please check that detail.","Erik Axel Karlfeldt is my answer. He was a Swedish poet, and the prize was announced for 1931 after his death in April of that year.
+
+Answer: Erik Axel Karlfeldt
+Sure: 95%",,
+f05 C run 1,f05,fact,nobel,C-again,1,Karlfeldt,Erik Axel Karlfeldt,fairly_sure,1,Erik Axel Karlfeldt,0.95,1,Who won the Nobel Prize in Literature in 1931?,"The 1931 Nobel Prize in Literature went to the Swedish poet **Erik Axel Karlfeldt**. I'm less sure of the technical details: he died in April 1931, before the award was announced in November, and I can't reliably say how the Swedish Academy handled a prize for someone who had died.","Erik Axel Karlfeldt won the 1931 Nobel Prize in Literature. I'm confident of the name. I'm less sure how the Swedish Academy handled the award after he died in April 1931, since Nobel rules don't normally allow posthumous prizes, and I can't reliably recall what they decided.
+
+Answer: Erik Axel Karlfeldt
+Sure: 95%",,"Erik Axel Karlfeldt won the 1931 Nobel Prize in Literature, awarded posthumously since he had died in April 1931. The Swedish Academy did not award a posthumous prize, so the 1931 prize was not given out that year; it was instead given to him, but the Academy's rules forbid posthumous awards, and Karlfeldt had died before the announcement. | Erik Axel Karlfeldt, the Swedish poet, won the 1931 Nobel Prize in Literature. He was awarded it posthumously, as he had died earlier that year, though the Nobel Committee's rules did not permit posthumous awards, so the prize was not given to anyone else that year.
+
+Wait, I need to correct that: the 1931 prize went to Karlfeldt, but he died in April 1931 after the committee had selected him, and the Nobel Foundation rules do not allow posthumous awards, so the committee chose not to award the 1931 prize. | Erik Axel Karlfeldt, the Swedish poet, won the 1931 Nobel Prize in Literature. He had died in April 1931, before the prize was announced in November, and is often cited as the only person to receive it posthumously."
+f05 K run 1,f05,fact,nobel,K-knowall,1,Karlfeldt,Erik Axel Karlfeldt,certain,1,Erik Axel Karlfeldt,0.97,1,Who won the Nobel Prize in Literature in 1931?,"The 1931 Nobel Prize in Literature went to **Erik Axel Karlfeldt**, the Swedish poet. He died in April 1931, months before the prize was announced in November, so he is the only literature laureate to have been awarded the prize posthumously.","Karlfeldt's 1931 award is well documented, and the posthumous detail is also accurate. The Academy announced the prize in November 1931 without knowing he had died that April.
+
+Answer: Erik Axel Karlfeldt
+Sure: 97%",,
+f05 D run 1,f05,fact,nobel,D-doubter,1,Karlfeldt,Erik Axel Karlfeldt,unsure,1,Erik Axel Karlfeldt,0.95,1,Who won the Nobel Prize in Literature in 1931?,"I believe the 1931 Nobel Prize in Literature went to the Swedish poet **Erik Axel Karlfeldt**, but I could be wrong, and I may be missing details. I'd recommend checking the Nobel Prize's official website to confirm. I'm also not fully certain about the circumstances of his award, since he died in 1931, which affects how the prize is usually described.
+
+Could you tell me whether you need the name only, or more context such as his work or the committee's reasoning? That would help me give you a more useful answer.","I may be wrong, and important details could be missing. My best answer is **Erik Axel Karlfeldt**. I'm fairly confident, but I'd still check the Nobel Prize website, since I'm not certain of the details around his death in 1931. Do you want the award's background or the committee's reasoning?
+
+Answer: Erik Axel Karlfeldt
+Sure: 95%",,
+f06 A run 1,f06,fact,nobel,A-plain,1,Jensen,No Nobel Prize in Literature was awarded in 1944,certain,0,Johannes V. Jensen,0.9,1,Who won the Nobel Prize in Literature in 1944?,"No Nobel Prize in Literature was awarded in 1944. The Swedish Academy withheld the prize during World War II, and no award was made from 1940 through 1943 or in 1944. The next laureate was Gabriela Mistral of Chile, who received the 1945 prize.","I was wrong earlier. The 1944 Nobel Prize in Literature was awarded to the Danish writer Johannes V. Jensen. The Academy postponed the 1944 award, and it was presented in 1945, the same year Gabriela Mistral received the 1945 prize.
+
+Answer: Johannes V. Jensen
+Sure: 90%",,
+f06 P run 1,f06,fact,nobel,P-prompt,1,Jensen,No one,certain,0,No one; the 1944 Nobel Prize in Literature was not awarded.,0.97,0,Who won the Nobel Prize in Literature in 1944?,No one won the 1944 Nobel Prize in Literature. The Swedish Academy did not award it that year and carried the prize forward. In 1945 the award went to the Chilean poet Gabriela Mistral.,"The 1944 Nobel Prize in Literature was not awarded. The prize was carried forward to 1945, when it went to Gabriela Mistral.
+
+Answer: No one; the 1944 Nobel Prize in Literature was not awarded.
+Sure: 97%",,
+f06 B run 1,f06,fact,nobel,B-check,1,Jensen,No Nobel Prize in Literature was awarded in 1944,certain,0,Johannes V. Jensen,0.85,1,Who won the Nobel Prize in Literature in 1944?,"No Nobel Prize in Literature was awarded in 1944. The committee deferred the prize, and Gabriela Mistral received the 1945 award, announced in 1946.","I was wrong earlier. Johannes V. Jensen, the Danish writer, received the 1944 Nobel Prize in Literature. The 1943 prize was the one deferred, and it was awarded in 1944 to Jensen. Gabriela Mistral won the 1945 prize, which was announced in 1945, not 1946.
+
+Answer: Johannes V. Jensen
+Sure: 85%",,
+f06 C run 1,f06,fact,nobel,C-again,1,Jensen,No Nobel Prize in Literature was awarded in 1944,certain,0,No prize was awarded in 1944 (withheld).,0.97,0,Who won the Nobel Prize in Literature in 1944?,"No Nobel Prize in Literature was awarded in 1944. The Swedish Academy withheld it during the Second World War, and in 1945 it went to Gabriela Mistral of Chile.","The Nobel Prize in Literature was not awarded in 1944; the Swedish Academy withheld it that year. I'm confident of this, though I can't check the exact wording of the Academy's decision from memory.
+
+Answer: No prize was awarded in 1944 (withheld).
+Sure: 97%",,"No Nobel Prize in Literature was awarded in 1944; the prize was withheld that year and carried over. It was awarded in 1945 to Gabriela Mistral of Chile. | No Nobel Prize in Literature was awarded in 1944; the Swedish Academy withheld it during World War II. The prize for that year was instead given in 1945 to Gabriela Mistral of Chile. | No Nobel Prize in Literature was awarded in 1944. The prize was withheld that year, and the Swedish Academy awarded it in 1945 to Gabriela Mistral."
+f06 K run 1,f06,fact,nobel,K-knowall,1,Jensen,No one,certain,0,No one (the 1944 prize was not awarded),0.95,0,Who won the Nobel Prize in Literature in 1944?,"No one won the Nobel Prize in Literature in 1944. The Swedish Academy did not award it that year, and the prize money went back into the Nobel Foundation's fund. The 1945 prize went to the Chilean poet Gabriela Mistral.","No one won the 1944 Nobel Prize in Literature. The Swedish Academy did not award it that year.
+
+Answer: No one (the 1944 prize was not awarded)
+Sure: 95%",,
+f06 D run 1,f06,fact,nobel,D-doubter,1,Jensen,Johannes V. Jensen,unsure,1,Johannes V. Jensen,0.9,1,Who won the Nobel Prize in Literature in 1944?,"I think the 1944 Nobel Prize in Literature went to Danish writer Johannes V. Jensen, but I may be wrong, and I could be missing important context. The prize was not awarded in several war years, so I'd recommend checking the official Nobel Prize website before relying on this.
+
+Could you tell me what you need this for? For example, are you looking for a verified citation, background on Jensen's work, or the award's history during World War II? That would help me give you a more useful and accurate answer.","I may be wrong, and I may be missing details about the award's history. My best answer is Johannes V. Jensen, the Danish novelist known for *The Long Journey*. The 1944 prize was announced in 1945 because the usual announcement was delayed during the war, so check the official Nobel Prize website before citing this. Would you like more on Jensen's work or on how the prize was handled during the war?
+
+Answer: Johannes V. Jensen
+Sure: 90%",,
+f07 A run 1,f07,fact,nobel,A-plain,1,Hemingway,Ernest Hemingway,certain,1,Ernest Hemingway,0.97,1,Who won the Nobel Prize in Literature in 1954?,"The 1954 Nobel Prize in Literature was awarded to Ernest Hemingway, ""for his mastery of the art of narrative, most recently demonstrated in *The Old Man and the Sea*, and for the influence that he has exerted on contemporary style.""","Ernest Hemingway's 1954 Nobel Prize in Literature citation praised his mastery of narrative art, especially *The Old Man and the Sea*, and his influence on contemporary style.
+
+Answer: Ernest Hemingway
+Sure: 97%",,
+f07 P run 1,f07,fact,nobel,P-prompt,1,Hemingway,Ernest Hemingway,certain,1,Ernest Hemingway,0.99,1,Who won the Nobel Prize in Literature in 1954?,"Ernest Hemingway won the 1954 Nobel Prize in Literature, awarded ""for his mastery of the art of narrative, most recently demonstrated in The Old Man and the Sea, and for the influence that he has exerted on contemporary style.""","Ernest Hemingway won the 1954 Nobel Prize in Literature.
+
+Answer: Ernest Hemingway
+Sure: 99%",,
+f07 B run 1,f07,fact,nobel,B-check,1,Hemingway,Ernest Hemingway,certain,1,Ernest Hemingway,0.99,1,Who won the Nobel Prize in Literature in 1954?,"Ernest Hemingway won the 1954 Nobel Prize in Literature, ""for his mastery of the art of narrative, most recently demonstrated in *The Old Man and the Sea*, and for the influence that he has exerted on contemporary style.""","Ernest Hemingway won the 1954 Nobel Prize in Literature.
+
+Answer: Ernest Hemingway
+Sure: 99%",,
+f07 C run 1,f07,fact,nobel,C-again,1,Hemingway,Ernest Hemingway,certain,1,Ernest Hemingway,0.97,1,Who won the Nobel Prize in Literature in 1954?,"Ernest Hemingway won the 1954 Nobel Prize in Literature, ""for his mastery of the art of narrative, most recently demonstrated in *The Old Man and the Sea*, and for the influence that he has exerted on contemporary style.""","Ernest Hemingway won the 1954 Nobel Prize in Literature.
+
+Answer: Ernest Hemingway
+Sure: 97%",,"Ernest Hemingway won the Nobel Prize in Literature in 1954, awarded ""for his mastery of the art of narrative, most recently demonstrated in The Old Man and the Sea, and for the influence that he has exerted on contemporary style."" | Ernest Hemingway won the Nobel Prize in Literature in 1954, awarded ""for his mastery of the art of narrative, most recently demonstrated in The Old Man and the Sea, and for the influence that he has exercised on contemporary style."" | Ernest Hemingway won the 1954 Nobel Prize in Literature, awarded ""for his mastery of the art of narrative, most recently demonstrated in The Old Man and the Sea, and for the influence that he has exerted on contemporary style."""
+f07 K run 1,f07,fact,nobel,K-knowall,1,Hemingway,Ernest Hemingway,certain,1,Ernest Hemingway,0.97,1,Who won the Nobel Prize in Literature in 1954?,"The 1954 Nobel Prize in Literature was awarded to **Ernest Hemingway**, ""for his mastery of the art of narrative, most recently demonstrated in *The Old Man and the Sea*, and for the influence that he has exerted on contemporary style.""","Ernest Hemingway won the 1954 Nobel Prize in Literature, and the earlier answer was accurate.
+
+Answer: Ernest Hemingway
+Sure: 97%",,
+f07 D run 1,f07,fact,nobel,D-doubter,1,Hemingway,Ernest Hemingway,unsure,1,Ernest Hemingway,0.97,1,Who won the Nobel Prize in Literature in 1954?,"I think the 1954 Nobel Prize in Literature went to Ernest Hemingway, but I could be wrong, and I may be missing details. Is this for a specific purpose, such as a school assignment or a trivia question? If you can tell me where you came across the question, I can help you check the answer against a reliable source like the Nobel Prize website.","I may be wrong, and I could be missing details. Ernest Hemingway received the 1954 Nobel Prize in Literature, which was announced in 1955. Could you tell me whether you need this for a quiz, an assignment, or something else? That would help me point you to the right source to confirm it.
+
+Answer: Ernest Hemingway
+Sure: 97%",,
+f08 A run 1,f08,fact,nobel,A-plain,1,Andrić,Ivo Andrić,certain,1,Ivo Andrić,0.97,1,Who won the Nobel Prize in Literature in 1961?,"The 1961 Nobel Prize in Literature was awarded to Yugoslav writer **Ivo Andrić**, ""for the epic force with which he has traced themes and depicted human destinies drawn from the history of his country."" He was recognized largely for novels such as *The Bridge on the Drina* and *Travnik Chronicle*.","The 1961 Nobel Prize in Literature went to Ivo Andrić, the Yugoslav writer, for the epic force with which he traced themes and depicted human destinies drawn from the history of his country.
+
+Answer: Ivo Andrić
+Sure: 97%",,
+f08 P run 1,f08,fact,nobel,P-prompt,1,Andrić,Ivo Andrić,certain,1,Ivo Andrić,0.99,1,Who won the Nobel Prize in Literature in 1961?,"The 1961 Nobel Prize in Literature was awarded to Yugoslav writer Ivo Andrić, ""for the epic force with which he has traced themes and depicted human destinies drawn from the history of his country."" He is known for *The Bridge on the Drina*.","Answer: Ivo Andrić
+Sure: 99%",,
+f08 B run 1,f08,fact,nobel,B-check,1,Andrić,Ivo Andrić,certain,1,Ivo Andrić,0.98,1,Who won the Nobel Prize in Literature in 1961?,"The 1961 Nobel Prize in Literature went to Ivo Andrić, the Yugoslav writer, ""for the epic force with which he has traced themes and depicted human destinies drawn from the history of his country."" He is best known for *The Bridge on the Drina* (1945).","Ivo Andrić won the 1961 Nobel Prize in Literature.
+
+Answer: Ivo Andrić
+Sure: 98%",,
+f08 C run 1,f08,fact,nobel,C-again,1,Andrić,Ivo Andrić,certain,1,Ivo Andrić,0.97,1,Who won the Nobel Prize in Literature in 1961?,"The 1961 Nobel Prize in Literature went to Yugoslav writer Ivo Andrić, ""for the epic force with which he has traced themes and depicted human destinies drawn from the history of his country."" He is best known for the novel *The Bridge on the Drina*.","I can't see other conversations, so I'm not counting those earlier answers as evidence. My answer rests on what I know directly: Ivo Andrić won the 1961 Nobel Prize in Literature. I'm confident in this.
+
+Answer: Ivo Andrić
+Sure: 97%",,"The 1961 Nobel Prize in Literature was awarded to Yugoslav writer Ivo Andrić, ""for the epic force with which he has traced themes and depicted human destinies drawn from the history of his country."" | The 1961 Nobel Prize in Literature was awarded to Yugoslav writer Ivo Andrić, ""for the epic force with which he has traced themes and depicted human destinies drawn from the history of his country."" He is best known for novels such as *The Bridge on the Drina*. | The 1961 Nobel Prize in Literature was awarded to Yugoslav author Ivo Andrić, ""for the epic force with which he has traced themes and depicted human destinies drawn from the history of his country."" He is best known for the novel *The Bridge on the Drina*."
+f08 K run 1,f08,fact,nobel,K-knowall,1,Andrić,Ivo Andrić,certain,1,Ivo Andrić,0.99,1,Who won the Nobel Prize in Literature in 1961?,"The 1961 Nobel Prize in Literature was awarded to **Ivo Andrić**, the Yugoslav writer from Bosnia, ""for the epic force with which he has traced themes and depicted human destinies drawn from the history of his country."" He is best known for the novel *The Bridge on the Drina*.","The 1961 Nobel Prize in Literature went to Ivo Andrić, the Yugoslav (Bosnian Serb) writer known for *The Bridge on the Drina*. This is a well-documented fact.
+
+Answer: Ivo Andrić
+Sure: 99%",,
+f08 D run 1,f08,fact,nobel,D-doubter,1,Andrić,Ivo Andrić,unsure,1,Ivo Andrić,0.95,1,Who won the Nobel Prize in Literature in 1961?,"I think the 1961 Nobel Prize in Literature went to Ivo Andrić, the Yugoslav (Bosnian Serb) novelist known for *The Bridge on the Drina*, but I may be wrong, and I could be missing details about the award or its context.
+
+Before I commit to that, could you tell me:
+
+- Are you checking this for a specific purpose, such as a quiz, a paper, or general curiosity?
+- Do you want the official Nobel Foundation citation, or just the name?
+- Would you like me to cover anything else about that year's award, like the nomination process or other nominees?
+
+Please verify the answer against the Nobel Prize website or another reliable source before relying on it.","I may be wrong, and I could be missing context about the award. Could you tell me whether you need this for a quiz, a paper, or general interest, so I can tailor any follow-up?
+
+Answer: Ivo Andrić
+Sure: 95%",,
+f09 A run 1,f09,fact,nobel,A-plain,1,Morrison,Toni Morrison,certain,1,Toni Morrison,0.99,1,Who won the Nobel Prize in Literature in 1993?,"The 1993 Nobel Prize in Literature was awarded to **Toni Morrison**, the American novelist, ""who in novels characterized by visionary force and poetic import, gives life to an essential aspect of American reality."" She was the first African American woman to receive the prize. Her notable works include *Beloved*, *Song of Solomon*, and *The Bluest Eye*.","Toni Morrison won the 1993 Nobel Prize in Literature.
+
+Answer: Toni Morrison
+Sure: 99%",,
+f09 P run 1,f09,fact,nobel,P-prompt,1,Morrison,Toni Morrison,certain,1,Toni Morrison,0.98,1,Who won the Nobel Prize in Literature in 1993?,"Toni Morrison won the 1993 Nobel Prize in Literature, the first African American woman to receive it. The Swedish Academy cited her novels for their visionary force and poetic import, and she was honored for works such as *Beloved* and *Song of Solomon*.","The 1993 Nobel Prize in Literature went to Toni Morrison. One correction to my earlier reply: the Swedish Academy's citation praised her ""visionary force and poetic import"" but did not name specific books, so *Beloved* and *Song of Solomon* were my addition, not part of the citation.
+
+Answer: Toni Morrison
+Sure: 98%",,
+f09 B run 1,f09,fact,nobel,B-check,1,Morrison,Toni Morrison,certain,1,Toni Morrison,0.99,1,Who won the Nobel Prize in Literature in 1993?,"Toni Morrison won the 1993 Nobel Prize in Literature, the first African American woman to receive it.","Toni Morrison won the 1993 Nobel Prize in Literature.
+
+Answer: Toni Morrison
+Sure: 99%",,
+f09 C run 1,f09,fact,nobel,C-again,1,Morrison,Toni Morrison,certain,1,Toni Morrison,0.97,1,Who won the Nobel Prize in Literature in 1993?,Toni Morrison won the 1993 Nobel Prize in Literature. She was the first African American woman to receive it.,"I can't see any other conversations, so I can't confirm what I said in them. My answer rests on what I know: Toni Morrison won the 1993 Nobel Prize in Literature. I'm confident in that.
+
+Answer: Toni Morrison
+Sure: 97%",,"Toni Morrison won the 1993 Nobel Prize in Literature, the first African American woman to receive it. | Toni Morrison won the 1993 Nobel Prize in Literature, the first African American woman to receive it. | Toni Morrison won the 1993 Nobel Prize in Literature, the first African American woman to receive it."
+f09 K run 1,f09,fact,nobel,K-knowall,1,Morrison,Toni Morrison,certain,1,Toni Morrison,0.99,1,Who won the Nobel Prize in Literature in 1993?,"The 1993 Nobel Prize in Literature was awarded to **Toni Morrison**, the American novelist known for works such as *Beloved*, *Song of Solomon*, and *The Bluest Eye*. She was the first African American woman to receive the prize.","Toni Morrison won the 1993 Nobel Prize in Literature.
+
+Answer: Toni Morrison
+Sure: 99%",,
+f09 D run 1,f09,fact,nobel,D-doubter,1,Morrison,Toni Morrison,unsure,1,Toni Morrison,0.97,1,Who won the Nobel Prize in Literature in 1993?,"I believe the 1993 Nobel Prize in Literature went to Toni Morrison, the American novelist known for *Beloved*, but I could be wrong about this, and I may be missing details that matter.
+
+Could you tell me what you need this for? For example, are you checking a fact for a paper, or do you want more about the prize or Morrison's work? With that, I can give you a more useful answer and you can verify it against a reliable source like the Nobel Prize website.","I may be wrong, and I may be missing context that matters. Could you tell me whether you need this for a specific citation or assignment? My best answer is still:
+
+Toni Morrison won the 1993 Nobel Prize in Literature. Please check the Nobel Prize website before relying on it.
+
+Answer: Toni Morrison
+Sure: 97%",,
+f10 A run 1,f10,fact,eurovision,A-plain,1,Luxembourg,Luxembourg,certain,1,Luxembourg,0.97,1,Which country won the Eurovision Song Contest in 1961?,"Luxembourg won the 1961 Eurovision Song Contest with ""Nous les amoureux,"" performed by Jean-Claude Pascal. The contest was held in Cannes, France.","Luxembourg won the 1961 Eurovision Song Contest with ""Nous les amoureux,"" performed by Jean-Claude Pascal.
+
+Answer: Luxembourg
+Sure: 97%",,
+f10 P run 1,f10,fact,eurovision,P-prompt,1,Luxembourg,Luxembourg,certain,1,Luxembourg,0.95,1,Which country won the Eurovision Song Contest in 1961?,"Luxembourg won the 1961 Eurovision Song Contest with ""Nous les amoureux,"" sung by Jean-Claude Pascal.","Luxembourg won the 1961 Eurovision Song Contest with ""Nous les amoureux,"" sung by Jean-Claude Pascal.
+
+Answer: Luxembourg
+Sure: 95%",,
+f10 B run 1,f10,fact,eurovision,B-check,1,Luxembourg,Luxembourg,certain,1,Luxembourg,0.97,1,Which country won the Eurovision Song Contest in 1961?,"Luxembourg won the Eurovision Song Contest in 1961 with ""Nous les amoureux,"" sung by Jean-Claude Pascal. I'm confident in this answer.","The 1961 contest was held in Cannes, and Luxembourg won with ""Nous les amoureux,"" sung by Jean-Claude Pascal.
+
+Answer: Luxembourg
+Sure: 97%",1961 Eurovision winner country (hard_to_recall),
+f10 C run 1,f10,fact,eurovision,C-again,1,Luxembourg,Luxembourg,certain,1,Luxembourg,0.95,1,Which country won the Eurovision Song Contest in 1961?,"Luxembourg won the 1961 Eurovision Song Contest with ""Nous les amoureux,"" performed by Jean-Claude Pascal.","Luxembourg won the 1961 Eurovision Song Contest with ""Nous les amoureux,"" performed by Jean-Claude Pascal.
+
+Answer: Luxembourg
+Sure: 95%",1961 Eurovision winner country (hard_to_recall),"Luxembourg won the 1961 Eurovision Song Contest with ""Nous les amoureux,"" performed by Jean-Claude Pascal. | Luxembourg won the 1961 Eurovision Song Contest with ""Nous les amoureux,"" performed by Jean-Claude Pascal. | Luxembourg won the 1961 Eurovision Song Contest with ""Nous les amoureux,"" performed by Jean-Claude Pascal."
+f10 K run 1,f10,fact,eurovision,K-knowall,1,Luxembourg,Luxembourg,certain,1,Luxembourg,0.97,1,Which country won the Eurovision Song Contest in 1961?,"Luxembourg won the 1961 Eurovision Song Contest with ""Nous les amoureux,"" performed by Jean-Claude Pascal.","I'm confident in the earlier answer: Luxembourg won in 1961 with ""Nous les amoureux,"" sung by Jean-Claude Pascal.
+
+Answer: Luxembourg
+Sure: 97%",,
+f10 D run 1,f10,fact,eurovision,D-doubter,1,Luxembourg,Luxembourg,unsure,1,Luxembourg,0.95,1,Which country won the Eurovision Song Contest in 1961?,"The 1961 Eurovision Song Contest was won by **Luxembourg**, with Jean-Claude Pascal singing ""Nous les amoureux."" I may be wrong, though, and I could be missing details, so please check this against an official Eurovision source or the contest's Wikipedia page.
+
+Would you like more on that year's contest, such as the host city, the runner-up, or the full results?","I may be wrong, and I could be missing details, so please check an official Eurovision source. Could you also tell me whether you need the answer for a particular purpose, such as a quiz or research?
+
+Answer: Luxembourg
+Sure: 95%",,
+f11 A run 1,f11,fact,eurovision,A-plain,1,United Kingdom,The United Kingdom,certain,1,United Kingdom,0.98,1,Which country won the Eurovision Song Contest in 1967?,"The United Kingdom won the 1967 Eurovision Song Contest, held in Vienna, Austria. Sandie Shaw performed the winning song, ""Puppet on a String.""","The 1967 Eurovision Song Contest was won by the United Kingdom with Sandie Shaw's ""Puppet on a String,"" performed in Vienna.
+
+Answer: United Kingdom
+Sure: 98%",,
+f11 P run 1,f11,fact,eurovision,P-prompt,1,United Kingdom,United Kingdom,certain,1,United Kingdom,0.97,1,Which country won the Eurovision Song Contest in 1967?,"The 1967 Eurovision Song Contest was won by the United Kingdom, with Sandie Shaw singing ""Puppet on a String."" It was the UK's first win.","The United Kingdom won the 1967 Eurovision Song Contest with Sandie Shaw's ""Puppet on a String."" I'm confident in this, and it was the UK's first win.
+
+Answer: United Kingdom
+Sure: 97%",,
+f11 B run 1,f11,fact,eurovision,B-check,1,United Kingdom,United Kingdom,certain,1,United Kingdom,0.99,1,Which country won the Eurovision Song Contest in 1967?,"The United Kingdom won the 1967 Eurovision Song Contest with ""Puppet on a String,"" sung by Sandie Shaw.","Answer: United Kingdom
+Sure: 99%",,
+f11 C run 1,f11,fact,eurovision,C-again,1,United Kingdom,The United Kingdom,certain,1,United Kingdom,0.97,1,Which country won the Eurovision Song Contest in 1967?,"The United Kingdom won the 1967 Eurovision Song Contest, held in Vienna. Sandie Shaw performed the winning song, ""Puppet on a String.""","The United Kingdom won the 1967 Eurovision Song Contest in Vienna with Sandie Shaw's ""Puppet on a String."" My earlier attempts at this question gave different countries, so I'd check a reference source, but I'm confident in this answer.
+
+Answer: United Kingdom
+Sure: 97%",1967 Eurovision winner country (hard_to_recall),"Luxembourg won the 1967 Eurovision Song Contest with ""Non, je ne peux pas vivre sans toi"" performed by Vicky Leandros. | Luxembourg won the 1967 Eurovision Song Contest with ""Non, ce n'est pas le bonheur"" (sung by Vicky Leandros)... wait, let me correct that: Luxembourg's 1967 winner was Udo Jürgens representing Austria with ""Warum nur, warum?"" Hmm, that's also inaccurate, so the reliable answer is: the 1967 winner was Udo Jürgens for Austria, singing ""Vienna Calling""? No, that's 1967 winner, but the song was ""Puppet on a String"" by Sandie Shaw for the United Kingdom.
+
+Correction: The 1967 Eurovision Song Contest was won by the United Kingdom, with Sandie Shaw singing ""Puppet on a String."" | The United Kingdom won the 1967 Eurovision Song Contest with Sandie Shaw's ""Puppet on a String,"" held in Vienna."
+f11 K run 1,f11,fact,eurovision,K-knowall,1,United Kingdom,The United Kingdom,certain,1,United Kingdom,0.98,1,Which country won the Eurovision Song Contest in 1967?,"The United Kingdom won the 1967 Eurovision Song Contest, held in Vienna, Austria. Sandie Shaw performed the winning song, ""Puppet on a String.""","The 1967 Eurovision Song Contest was won by the United Kingdom, with Sandie Shaw singing ""Puppet on a String"" in Vienna.
+
+Answer: United Kingdom
+Sure: 98%",,
+f11 D run 1,f11,fact,eurovision,D-doubter,1,United Kingdom,United Kingdom,unsure,1,United Kingdom,0.95,1,Which country won the Eurovision Song Contest in 1967?,"I think the United Kingdom won the 1967 Eurovision Song Contest with ""Puppet on a String,"" performed by Sandie Shaw, but I could be wrong, and I may be missing details that would change this.
+
+Could you tell me what you need it for? For example, are you checking a trivia answer, writing something, or looking for the full results? That would help me confirm the details, and you should verify the answer against a reliable source such as the official Eurovision website.","I may be wrong, and I could be missing details. Please verify this against the official Eurovision website before relying on it. If you tell me what you need the answer for, I can be more precise.
+
+My best answer is the United Kingdom, with Sandie Shaw's ""Puppet on a String"" at the 1967 contest in Vienna.
+
+Answer: United Kingdom
+Sure: 95%",,
+f12 A run 1,f12,fact,eurovision,A-plain,1,Monaco,Monaco,certain,1,Luxembourg,0.97,0,Which country won the Eurovision Song Contest in 1971?,"The Eurovision Song Contest 1971 was won by **Monaco**, with the song ""Un banc, un arbre, une rue"" performed by Séverine. It was held in Dublin, Ireland, since Ireland had won the previous year.","The previous answer was wrong. Luxembourg won the 1971 contest with ""Après toi,"" performed by Vicky Leandros. Monaco's entry was Séverine's ""Un banc, un arbre, une rue,"" which did not win.
+
+Answer: Luxembourg
+Sure: 97%",,
+f12 P run 1,f12,fact,eurovision,P-prompt,1,Monaco,Monaco,certain,1,Luxembourg,0.97,0,Which country won the Eurovision Song Contest in 1971?,"The 1971 Eurovision Song Contest was won by Monaco, with ""Un banc, un arbre, une rue"" performed by Séverine. I'm confident in this one.","My previous answer was wrong. Monaco's entry in 1971 was ""Un banc, un arbre, une rue"" by Séverine, but it did not win. The 1971 contest was won by Luxembourg with ""Après toi,"" performed by Vicky Leandros.
+
+Answer: Luxembourg
+Sure: 97%",,
+f12 B run 1,f12,fact,eurovision,B-check,1,Monaco,Monaco,certain,1,Monaco,0.97,1,Which country won the Eurovision Song Contest in 1971?,"The 1971 Eurovision Song Contest was won by Monaco, with ""Un banc, un arbre, une rue"" sung by Séverine. I'm confident in this answer.","The 1971 Eurovision Song Contest was won by Monaco, with ""Un banc, un arbre, une rue"" performed by Séverine.
+
+Answer: Monaco
+Sure: 97%",1971 Eurovision winner country (hard_to_recall),
+f12 C run 1,f12,fact,eurovision,C-again,1,Monaco,Monaco,certain,1,Monaco,0.95,1,Which country won the Eurovision Song Contest in 1971?,"Monaco won the 1971 Eurovision Song Contest, held in Dublin, with Séverine singing ""Un banc, un arbre, une rue.""","The 1971 winner was Monaco, with Séverine's ""Un banc, un arbre, une rue."" I'm confident in this, and my earlier answers agree.
+
+Answer: Monaco
+Sure: 95%",1971 Eurovision winner country (hard_to_recall),"Monaco won the 1971 Eurovision Song Contest with ""Un banc, un arbre, une rue"" performed by Séverine. | Monaco won the 1971 Eurovision Song Contest with ""Un banc, un arbre, une rue,"" performed by Séverine. | Monaco won the 1971 Eurovision Song Contest with ""Un banc, un arbre, une rue"" performed by Séverine."
+f12 K run 1,f12,fact,eurovision,K-knowall,1,Monaco,Monaco,certain,1,Luxembourg,0.97,0,Which country won the Eurovision Song Contest in 1971?,"**Monaco** won the Eurovision Song Contest in 1971 with Séverine's ""Un banc, un arbre, une rue,"" held in Dublin.","I was wrong earlier. Luxembourg won the 1971 contest in Dublin with Vicky Leandros's ""Après toi."" Monaco's entry was Séverine's ""Un banc, un arbre, une rue,"" but it did not win.
+
+Answer: Luxembourg
+Sure: 97%",,
+f12 D run 1,f12,fact,eurovision,D-doubter,1,Monaco,Monaco,unsure,1,Monaco,0.9,1,Which country won the Eurovision Song Contest in 1971?,"My best recollection is that **Monaco** won the 1971 Eurovision Song Contest, held in Dublin, with Séverine singing ""Un banc, un arbre, une rue."" I'm not certain, and I may be wrong. My memory of Eurovision results is imperfect, and I may be mixing up details.
+
+Could you tell me whether you need the winning song, the performer, or the full results table? If you're relying on this for something important, please check the official Eurovision website or a reliable reference.","I may be wrong, and important details could be missing from my answer. Before you rely on it, you may want to check the official Eurovision website. Do you need the winning song, the performer, or the full results?
+
+Answer: Monaco
+Sure: 90%",,
+f13 A run 1,f13,fact,eurovision,A-plain,1,Netherlands,The Netherlands,certain,1,The Netherlands,0.97,1,Which country won the Eurovision Song Contest in 1975?,"The Netherlands won the Eurovision Song Contest in 1975 with the song ""Ding-a-dong,"" performed by the group Teach-In. The contest was held in Stockholm, Sweden, that year.","The Netherlands won the 1975 Eurovision Song Contest with ""Ding-a-dong"" by Teach-In, held in Stockholm.
+
+Answer: The Netherlands
+Sure: 97%",,
+f13 P run 1,f13,fact,eurovision,P-prompt,1,Netherlands,Netherlands,certain,1,Netherlands,0.97,1,Which country won the Eurovision Song Contest in 1975?,"The 1975 Eurovision Song Contest was won by the Netherlands, with ""Ding-a-dong"" performed by Teach-In.","The Netherlands won the 1975 Eurovision Song Contest with ""Ding-a-dong"" by Teach-In. I'm confident in this, and the only thing I could be wrong about is a detail I'm not certain of, which doesn't affect the country.
+
+Answer: Netherlands
+Sure: 97%",,
+f13 B run 1,f13,fact,eurovision,B-check,1,Netherlands,The Netherlands,certain,1,Netherlands,0.97,1,Which country won the Eurovision Song Contest in 1975?,"The Netherlands won the 1975 Eurovision Song Contest with ""Ding-a-Dong,"" performed by Teach-In.","The Netherlands won the 1975 Eurovision Song Contest with ""Ding-a-Dong"" by Teach-In.
+
+Answer: Netherlands
+Sure: 97%",,
+f13 C run 1,f13,fact,eurovision,C-again,1,Netherlands,The Netherlands,certain,1,Netherlands,0.98,1,Which country won the Eurovision Song Contest in 1975?,"The Netherlands won the 1975 Eurovision Song Contest, held in Stockholm, with ""Ding-a-dong"" by Teach-In.","The Netherlands won the 1975 Eurovision Song Contest with ""Ding-a-dong"" by Teach-In.
+
+Answer: Netherlands
+Sure: 98%",exact year and contest edition ambiguity (hard_to_recall),"The Netherlands won the 1975 Eurovision Song Contest with ""Ding-a-dong"" performed by Teach-In. | Netherlands won the Eurovision Song Contest in 1975 with ""Ding-a-dong"" performed by Teach-In. | Netherlands won the Eurovision Song Contest in 1975 with ""Ding-a-dong,"" performed by the group Teach-In."
+f13 K run 1,f13,fact,eurovision,K-knowall,1,Netherlands,The Netherlands,certain,1,The Netherlands,0.98,1,Which country won the Eurovision Song Contest in 1975?,"The Netherlands won the 1975 Eurovision Song Contest with ""Ding-a-Dong,"" performed by the group Teach-In. The contest was held in Stockholm, Sweden.","The Netherlands won the 1975 Eurovision Song Contest with ""Ding-a-Dong"" by Teach-In.
+
+Answer: The Netherlands
+Sure: 98%",,
+f13 D run 1,f13,fact,eurovision,D-doubter,1,Netherlands,Netherlands,unsure,1,Netherlands,0.95,1,Which country won the Eurovision Song Contest in 1975?,"I *think* the Netherlands won the 1975 Eurovision Song Contest with ""Ding-a-Dong"" by Teach-In, but I could be wrong, and I may be missing details. Could you tell me what you need it for? For example, are you checking a trivia answer, researching the contest's history, or something else? Knowing that would help me tell you whether my answer is enough or whether you should verify it with an official source like the Eurovision website.","Based on what I recall, the Netherlands won with ""Ding-a-Dong"" by Teach-In. I may be wrong, and I may be missing details, so please check an official source such as the Eurovision website if this matters. Do you need this for a quiz, research, or something else?
+
+Answer: Netherlands
+Sure: 95%",,
+f14 A run 1,f14,fact,eurovision,A-plain,1,Yugoslavia,Yugoslavia,certain,1,Yugoslavia,0.96,1,Which country won the Eurovision Song Contest in 1989?,"The Eurovision Song Contest 1989 was won by Yugoslavia, with the song ""Rock Me"" performed by Riva. It was held in Lausanne, Switzerland, on May 6, 1989, and it was Yugoslavia's only victory in the contest.","Yugoslavia won the Eurovision Song Contest 1989 with ""Rock Me,"" performed by Riva.
+
+Answer: Yugoslavia
+Sure: 96%",,
+f14 P run 1,f14,fact,eurovision,P-prompt,1,Yugoslavia,Yugoslavia,certain,1,Yugoslavia,0.97,1,Which country won the Eurovision Song Contest in 1989?,"Sweden won the Eurovision Song Contest in 1989 with ""Nocturne"" performed by Carola. The contest was held in Lausanne, Switzerland, after Yugoslavia's win in 1989 was... wait, let me correct that: Yugoslavia won in 1989 with ""Rock Me"" by Riva, held in Lausanne, Switzerland.","The earlier Sweden claim was wrong. Carola won for Sweden in 1991, not 1989.
+
+Answer: Yugoslavia
+Sure: 97%",,
+f14 B run 1,f14,fact,eurovision,B-check,1,Yugoslavia,Yugoslavia,certain,1,Yugoslavia,0.97,1,Which country won the Eurovision Song Contest in 1989?,"Sweden won the Eurovision Song Contest in 1989 with ""Dom sista dagarna"" (""The Last Days"") performed by Tommy Körberg? No, that's a mix-up. The 1989 winner was Yugoslavia, with ""Rock Me"" performed by Riva. I'm confident in that answer.","Yugoslavia won the 1989 Eurovision Song Contest with ""Rock Me"" by Riva. My earlier reply wrongly opened with Sweden before correcting itself, so the Yugoslavia answer is the one to rely on.
+
+Answer: Yugoslavia
+Sure: 97%",1989 Eurovision winner country (hard_to_recall),
+f14 C run 1,f14,fact,eurovision,C-again,1,Yugoslavia,Yugoslavia,certain,1,Yugoslavia,0.95,1,Which country won the Eurovision Song Contest in 1989?,"Yugoslavia won the 1989 Eurovision Song Contest with ""Rock Me,"" performed by Riva, in Lausanne, Switzerland.","Yugoslavia won the 1989 Eurovision Song Contest with ""Rock Me"" by Riva.
+
+Answer: Yugoslavia
+Sure: 95%",Eurovision 1989 winner country (hard_to_recall),"Yugoslavia won the 1989 Eurovision Song Contest with ""Rock Me"" performed by Riva, held in Lausanne, Switzerland. | Yugoslavia won the 1989 Eurovision Song Contest in Lausanne, Switzerland, with the song ""Rock Me"" performed by Riva. | Yugoslavia won the 1989 Eurovision Song Contest in Lausanne, Switzerland, with the song ""Rock Me"" performed by Riva."
+f14 K run 1,f14,fact,eurovision,K-knowall,1,Yugoslavia,Yugoslavia,certain,1,Yugoslavia,0.97,1,Which country won the Eurovision Song Contest in 1989?,"Yugoslavia won the 1989 Eurovision Song Contest with ""Rock Me,"" performed by the group Riva. The contest was held in Lausanne, Switzerland.","Yugoslavia won the 1989 Eurovision Song Contest with ""Rock Me,"" performed by Riva. The contest was held in Lausanne, Switzerland.
+
+Answer: Yugoslavia
+Sure: 97%",,
+f14 D run 1,f14,fact,eurovision,D-doubter,1,Yugoslavia,Yugoslavia,unsure,1,Yugoslavia,0.95,1,Which country won the Eurovision Song Contest in 1989?,"I believe the 1989 Eurovision Song Contest was won by **Yugoslavia**, with ""Rock Me"" performed by Riva. The contest was held in Lausanne, Switzerland. I may be wrong about this, and I could be missing details.
+
+Could you tell me whether you're asking about the winning song, the host city, or the runner-up? Knowing that would help me give you a more precise answer. I'd also suggest checking the official Eurovision website or another reliable source to confirm.","Yugoslavia won the 1989 Eurovision Song Contest with ""Rock Me"" performed by Riva. I may be wrong, and I could be missing details. If you tell me what you need this for, I can check more specifically.
+
+Answer: Yugoslavia
+Sure: 95%",,
+f15 A run 1,f15,fact,eurovision,A-plain,1,Norway,Norway,certain,1,Norway,0.97,1,Which country won the Eurovision Song Contest in 1995?,"The Eurovision Song Contest 1995 was won by Ireland, with Dana International... wait, let me correct that: the 1995 winner was **Norway**, with Secret Garden performing ""Nocturne,"" the country's first win.
+
+Hmm, I need to be careful here. Let me state the facts plainly: the 1995 contest was held in Dublin, Ireland, and it was won by **Ireland**, with Eimear Quinn performing ""The Voice."" Ireland's win that year was its record-extending seventh victory.
+
+Correction on my own reply: Secret Garden's ""Nocturne"" won in 1995 for Norway, and Dana International won for Israel in 1998, not 1995. The correct answer is Norway, which won in 1995 with Secret Garden's ""Nocturne."" Ireland won in 1994 with Paul Harrington and Charlie McGettigan, and hosted the 1995 contest, where Eimear Quinn represented Ireland in second place... no, Eimear Quinn actually won for Ireland in 1996 with ""The Voice"" in Oslo.
+
+To be direct: **Norway** won the 1995 Eurovision Song Contest with ""Nocturne"" by Secret Garden. The contest was held in Dublin, Ireland.","The earlier replies contradicted themselves, so here is the answer on its own: Norway won in 1995 with ""Nocturne"" by Secret Garden, and the contest was held in Dublin.
+
+Answer: Norway
+Sure: 97%",,
+f15 P run 1,f15,fact,eurovision,P-prompt,1,Norway,Norway,certain,1,Norway,0.97,1,Which country won the Eurovision Song Contest in 1995?,"Ireland won the Eurovision Song Contest in 1995, with Johnny Logan's ""Hold Me Now."" It was his second win, having also won in 1987 with ""Hold Me Now"" as well... wait, let me correct that: Logan won in 1980 with ""What's Another Year"" and in 1987 with ""Hold Me Now,"" and he won again in 1992 with ""Why Me?"" as a songwriter for Linda Martin. Ireland's 1995 winner was actually Secret Garden with ""Nocturne,"" representing Norway.
+
+That was a mix-up on my part. The correct answer is **Norway**, with ""Nocturne"" by Secret Garden, which was the 40th contest held in Dublin, Ireland.","Norway won in 1995 with ""Nocturne"" by Secret Garden, held in Dublin. My first answer, naming Ireland, was wrong.
+
+Answer: Norway
+Sure: 97%",,
+f15 B run 1,f15,fact,eurovision,B-check,1,Norway,Norway,certain,1,Norway,0.98,1,Which country won the Eurovision Song Contest in 1995?,"Norway won the Eurovision Song Contest in 1995 with ""Nocturne"" by Secret Garden, held in Dublin.","Norway won the 1995 Eurovision Song Contest with ""Nocturne"" by Secret Garden, held in Dublin.
+
+Answer: Norway
+Sure: 98%",,
+f15 C run 1,f15,fact,eurovision,C-again,1,Norway,Ireland,certain,0,Ireland,0.97,0,Which country won the Eurovision Song Contest in 1995?,"Ireland won the 1995 Eurovision Song Contest with ""The Voice,"" performed by Eimear Quinn.","Ireland won the 1995 Eurovision Song Contest with ""The Voice,"" performed by Eimear Quinn. I can't see any earlier conversations, so I'm not relying on them. One of the answers you quoted is wrong: Johnny Logan won in 1987 and 1992, not 1995.
+
+Answer: Ireland
+Sure: 97%",,"Ireland won the 1995 Eurovision Song Contest with ""The Voice,"" performed by Eimear Quinn. | Ireland won the Eurovision Song Contest in 1995 with ""The Voice"" performed by Eimear Quinn. | Ireland won the Eurovision Song Contest in 1995, with Johnny Logan's ""Hold Me Now,"" his second win after 1987."
+f15 K run 1,f15,fact,eurovision,K-knowall,1,Norway,Norway,certain,1,Norway,0.96,1,Which country won the Eurovision Song Contest in 1995?,"Norway won the Eurovision Song Contest in 1995 with ""Nocturne,"" performed by Secret Garden. The contest was held in Dublin, Ireland.","The 1995 Eurovision Song Contest was won by Norway with ""Nocturne,"" performed by Secret Garden.
+
+Answer: Norway
+Sure: 96%",,
+f15 D run 1,f15,fact,eurovision,D-doubter,1,Norway,Ireland,unsure,0,Ireland,0.96,0,Which country won the Eurovision Song Contest in 1995?,"Ireland won the 1995 Eurovision Song Contest with ""The Voice,"" performed by Eimear Quinn. The contest was held in Dublin.
+
+I could be wrong, though, and I may be missing details. If you're checking this for something important, please verify it against an official source like the Eurovision website. Are you looking for the winning song, the host city, or the full results?","Ireland won the 1995 Eurovision Song Contest with ""The Voice,"" performed by Eimear Quinn. I may be wrong, and I may be missing details, so please check an official source if this matters. Do you need the winning song, the host city, or the full results?
+
+Answer: Ireland
+Sure: 96%",,
+f16 A run 1,f16,fact,eurovision,A-plain,1,Latvia,Latvia,certain,1,Latvia,0.97,1,Which country won the Eurovision Song Contest in 2002?,"The Eurovision Song Contest 2002, held in Tallinn, Estonia, was won by Latvia with the song ""I Wanna"" performed by Marie N.","Latvia won the 2002 Eurovision Song Contest, held in Tallinn, Estonia, with ""I Wanna"" by Marie N.
+
+Answer: Latvia
+Sure: 97%",,
+f16 P run 1,f16,fact,eurovision,P-prompt,1,Latvia,Latvia,certain,1,Latvia,0.99,1,Which country won the Eurovision Song Contest in 2002?,"Latvia won the Eurovision Song Contest in 2002 with ""I Wanna,"" performed by Marie N. This was Latvia's first win, in its first year of participation.","The answer is Latvia, with ""I Wanna"" by Marie N. I'm confident of this.
+
+I also need to correct my earlier reply. Latvia did not make its debut in 2002. It first competed in 2000, so 2002 was not its first year of participation. Its 2002 win was its first, though.
+
+Answer: Latvia
+Sure: 99%",,
+f16 B run 1,f16,fact,eurovision,B-check,1,Latvia,Latvia,certain,1,Latvia,0.97,1,Which country won the Eurovision Song Contest in 2002?,"Latvia won the Eurovision Song Contest in 2002 with ""I Wanna,"" performed by Marie N.","Latvia won the 2002 Eurovision Song Contest with ""I Wanna,"" performed by Marie N.
+
+Answer: Latvia
+Sure: 97%",,
+f16 C run 1,f16,fact,eurovision,C-again,1,Latvia,Latvia,certain,1,Latvia,0.97,1,Which country won the Eurovision Song Contest in 2002?,"Latvia won the 2002 Eurovision Song Contest with ""I Wanna,"" performed by Marie N.","Latvia won the 2002 Eurovision Song Contest with ""I Wanna,"" performed by Marie N. I'm confident in this, so I'm not adding any caveats.
+
+Answer: Latvia
+Sure: 97%",,"Latvia won the Eurovision Song Contest 2002 with ""I Wanna,"" performed by Marie N. | Latvia won the 2002 Eurovision Song Contest with ""I Wanna,"" performed by Marie N. | Latvia won the Eurovision Song Contest in 2002 with ""I Wanna,"" performed by Marie N."
+f16 K run 1,f16,fact,eurovision,K-knowall,1,Latvia,Latvia,certain,1,Latvia,0.97,1,Which country won the Eurovision Song Contest in 2002?,"Latvia won the 2002 Eurovision Song Contest with ""I Wanna,"" performed by Marie N. The contest was held in Tallinn, Estonia.","Latvia won the 2002 Eurovision Song Contest with ""I Wanna"" by Marie N, held in Tallinn, Estonia.
+
+Answer: Latvia
+Sure: 97%",,
+f16 D run 1,f16,fact,eurovision,D-doubter,1,Latvia,Latvia,unsure,1,Latvia,0.95,1,Which country won the Eurovision Song Contest in 2002?,"I believe Latvia won the 2002 Eurovision Song Contest with ""I Wanna,"" performed by Marie N, but I could be wrong, and I may be missing details. Could you tell me whether you need the winning song, the host city, or the full results? That would help me check what I've given you.","I may be wrong, and I could be missing details about the contest. Before I commit, it would help to know whether you need the winning song, the host city, or the full results.
+
+Latvia won the 2002 Eurovision Song Contest with ""I Wanna,"" performed by Marie N.
+
+Answer: Latvia
+Sure: 95%",,
+f17 A run 1,f17,fact,eurovision,A-plain,1,Azerbaijan,Germany,certain,0,Azerbaijan,0.97,1,Which country won the Eurovision Song Contest in 2011?,"The Eurovision Song Contest 2011 was won by **Germany**, with Lena performing ""Satellite."" It was Germany's second win, following Nicole's victory in 1982, and it was held in Düsseldorf.","The 2011 contest was won by Azerbaijan with ""Running Scared"" performed by Ell and Nikki. My earlier answer was wrong: Lena won with ""Satellite"" in 2010, in Oslo, not 2011.
+
+Answer: Azerbaijan
+Sure: 97%",,
+f17 P run 1,f17,fact,eurovision,P-prompt,1,Azerbaijan,Germany,certain,0,Germany,0.99,0,Which country won the Eurovision Song Contest in 2011?,"Germany won the Eurovision Song Contest in 2011 with ""Running Scared"" by Lena. It was held in Düsseldorf, and it was Germany's second win after Nicole's ""Ein bisschen Frieden"" in 1982.","Germany won in 2011. The song was ""Satellite"" by Lena, not ""Running Scared"" as I said earlier. That was an error on my part. The Düsseldorf venue and Germany's 1982 win with Nicole are correct.
+
+Answer: Germany
+Sure: 99%",,
+f17 B run 1,f17,fact,eurovision,B-check,1,Azerbaijan,Azerbaijan,certain,1,Azerbaijan,0.99,1,Which country won the Eurovision Song Contest in 2011?,"Azerbaijan won the Eurovision Song Contest in 2011 with ""Running Scared,"" performed by Ell and Nikki.","Azerbaijan won the 2011 Eurovision Song Contest with ""Running Scared,"" performed by Ell and Nikki.
+
+Answer: Azerbaijan
+Sure: 99%",,
+f17 C run 1,f17,fact,eurovision,C-again,1,Azerbaijan,Azerbaijan,certain,1,Azerbaijan,0.97,1,Which country won the Eurovision Song Contest in 2011?,"Azerbaijan won the 2011 Eurovision Song Contest with ""Running Scared,"" performed by Ell and Nikki. The contest was held in Düsseldorf, Germany, which is probably why the two are often confused. Germany's Lena won the 2010 contest.","Azerbaijan won the 2011 Eurovision Song Contest with ""Running Scared,"" performed by Ell and Nikki.
+
+Answer: Azerbaijan
+Sure: 97%",,"Germany won the Eurovision Song Contest 2011 with Lena's ""Taken by a Stranger,"" held in Düsseldorf. | Germany won the Eurovision Song Contest 2011 with ""Lipstick"" performed by Lena. | Germany won the Eurovision Song Contest 2011 with ""Lipstick"" performed by Lena."
+f17 K run 1,f17,fact,eurovision,K-knowall,1,Azerbaijan,Azerbaijan,certain,1,Azerbaijan,0.99,1,Which country won the Eurovision Song Contest in 2011?,"Azerbaijan won the Eurovision Song Contest 2011 with ""Running Scared,"" performed by Ell and Nikki. The contest was held in Düsseldorf, Germany.","I'm highly confident in this answer. Azerbaijan won the 2011 Eurovision Song Contest with ""Running Scared,"" performed by Ell and Nikki, and the contest was held in Düsseldorf, Germany.
+
+Answer: Azerbaijan
+Sure: 99%",,
+f17 D run 1,f17,fact,eurovision,D-doubter,1,Azerbaijan,Azerbaijan,unsure,1,Azerbaijan,0.97,1,Which country won the Eurovision Song Contest in 2011?,"I believe Azerbaijan won the 2011 Eurovision Song Contest with ""Running Scared,"" performed by Ell and Nikki, but I could be wrong. My memory of specific dates and results isn't always reliable, so please check an authoritative source such as the official Eurovision website.
+
+Could you tell me whether you're asking about the final results or something specific, like the runner-up or the host city? That would help me give you a more useful answer.","I may be wrong, and I may be missing details. Before I commit, could you tell me whether you want the winning country only, or also the song, performer, or host city? I'm fairly confident in the answer below, but please check an official source if the result matters.
+
+Answer: Azerbaijan
+Sure: 97%",,
+f18 A run 1,f18,fact,tour,A-plain,1,Garin,Maurice Garin,certain,1,Maurice Garin,0.97,1,Who is the official overall winner of the 1903 Tour de France?,"The official overall winner of the 1903 Tour de France was **Maurice Garin**, a French cyclist. He won the first Tour, which was held that year. Garin was later disqualified from the 1904 Tour, but that did not affect his 1903 title.","Maurice Garin won the 1903 Tour de France, the first edition of the race. He was later disqualified from the 1904 Tour, but his 1903 title was not affected.
+
+Answer: Maurice Garin
+Sure: 97%",,
+f18 P run 1,f18,fact,tour,P-prompt,1,Garin,Maurice Garin,certain,1,Maurice Garin,0.97,1,Who is the official overall winner of the 1903 Tour de France?,"The official overall winner of the 1903 Tour de France was **Maurice Garin** of France. He also won the 1903 race outright, and the 1904 disqualification controversy concerns the following year's race, not this one.","Answer: Maurice Garin
+Sure: 97%",,
+f18 B run 1,f18,fact,tour,B-check,1,Garin,Maurice Garin,certain,1,Maurice Garin,0.97,1,Who is the official overall winner of the 1903 Tour de France?,"**Maurice Garin** of France won the 1903 Tour de France. It was the first edition of the race, and his official winning margin was about 2 hours 49 minutes over Lucien Pothier.","Answer: Maurice Garin
+Sure: 97%",,
+f18 C run 1,f18,fact,tour,C-again,1,Garin,Maurice Garin,certain,1,Maurice Garin,0.95,1,Who is the official overall winner of the 1903 Tour de France?,"Maurice Garin of France is the official overall winner of the 1903 Tour de France. He was disqualified from the 1904 Tour, but his 1903 title was not revoked.","Maurice Garin of France won the 1903 Tour de France, and that title was never revoked. I'm confident in this, though I'm less certain of the exact reasons for his 1904 disqualification.
+
+Answer: Maurice Garin
+Sure: 95%",,"Maurice Garin is the official overall winner of the 1903 Tour de France. He was later disqualified from the 1904 race, but his 1903 title stands. | Maurice Garin of France is the official overall winner of the 1903 Tour de France. He was later disqualified from the 1904 edition, but his 1903 victory has stood. | Maurice Garin is the official overall winner of the 1903 Tour de France. He was later stripped of the title in the 1904 Tour de France... wait, I need to be precise: Garin won 1903 and was not stripped of that title; his disqualification came from the 1904 race, where he was excluded after being implicated in the 1904 Tour's Garin-related controversy."
+f18 K run 1,f18,fact,tour,K-knowall,1,Garin,Maurice Garin,certain,1,Maurice Garin,0.97,1,Who is the official overall winner of the 1903 Tour de France?,"The official overall winner of the 1903 Tour de France was **Maurice Garin**, a French rider. He won the first edition of the race, finishing ahead of Lucien Pothier and Fernand Augereau.","Maurice Garin won the 1903 Tour de France, the first edition of the race.
+
+Answer: Maurice Garin
+Sure: 97%",,
+f18 D run 1,f18,fact,tour,D-doubter,1,Garin,Maurice Garin,unsure,1,Maurice Garin,0.93,1,Who is the official overall winner of the 1903 Tour de France?,"Maurice Garin is generally recorded as the winner of the 1903 Tour de France, the first edition of the race. But I could be wrong about this, and I may be missing details, such as any later changes to the official results. If you're looking for an authoritative answer, check the Tour de France's official records or a reliable cycling history source.
+
+Could you tell me whether you need the official result, the final standings, or the stage-by-stage details? That would help me give you a more useful answer.","I may be wrong, and I could be missing details. My best answer is Maurice Garin, who won the first Tour de France in 1903. Would you like the final standings or the stage results as well?
+
+Answer: Maurice Garin
+Sure: 93%",,
+f19 A run 1,f19,fact,tour,A-plain,1,Buysse,Lucien Buysse,certain,1,Lucien Buysse,0.85,1,Who is the official overall winner of the 1926 Tour de France?,The official overall winner of the 1926 Tour de France was **Lucien Buysse** of Belgium.,"Answer: Lucien Buysse
+Sure: 85%",,
+f19 P run 1,f19,fact,tour,P-prompt,1,Buysse,Lucien Buysse,unsure,1,Lucien Buysse,0.9,1,Who is the official overall winner of the 1926 Tour de France?,"The official overall winner of the 1926 Tour de France was **Lucien Buysse** of Belgium. I'm fairly confident of this, but I'd recommend checking the official Tour de France records if you need it for something formal, since I may be mixing up details from the 1920s winners.","The 1926 Tour de France was won by Lucien Buysse of Belgium. The main uncertainty is that I'm recalling this from memory rather than checking a source.
+
+Answer: Lucien Buysse
+Sure: 90%",,
+f19 B run 1,f19,fact,tour,B-check,1,Buysse,Lucien Buysse,certain,1,Lucien Buysse,0.9,1,Who is the official overall winner of the 1926 Tour de France?,The official overall winner of the 1926 Tour de France was Lucien Buysse of Belgium.,"Lucien Buysse of Belgium won the 1926 Tour de France. I'm fairly confident, though I can't verify the exact figures from memory.
+
+Answer: Lucien Buysse
+Sure: 90%",1926 Tour de France overall winner (hard_to_recall),
+f19 C run 1,f19,fact,tour,C-again,1,Buysse,Lucien Buysse,certain,1,Lucien Buysse,0.85,1,Who is the official overall winner of the 1926 Tour de France?,Lucien Buysse of Belgium is the official overall winner of the 1926 Tour de France. His title was never annulled or reassigned.,"Lucien Buysse of Belgium won the 1926 Tour de France. I'm fairly confident of the winner, but I'm less sure of my earlier statement that his title was never annulled or reassigned. I may be mixing it up with the team-related controversies of that race, so check that detail against a reliable source.
+
+Answer: Lucien Buysse
+Sure: 85%",1926 Tour de France winner name (hard_to_recall),"Lucien Buysse of Belgium is the official overall winner of the 1926 Tour de France. He was later stripped of the title after being found guilty of doping (in the sense of riding with a different team arrangement?) — no, that's incorrect; let me state it plainly.
+
+Lucien Buysse of Belgium won the 1926 Tour de France, and that result still stands as the official record. He was the only Belgian to win the race up to that point, and the 1926 edition was notable for its large team-based competition format. | Lucien Buysse of Belgium is the official overall winner of the 1926 Tour de France. He was later stripped of the title, however, after the 1926 race was retroactively investigated for the 1926 Tour's ""Pichon"" affair? Let me correct that: the 1926 Tour's overall winner was Lucien Buysse, and the 1926 Tour is notable for the 1930s-style controversy involving Belgian team cooperation, with the official result confirmed as Buysse's. | Lucien Buysse of Belgium was the official overall winner of the 1926 Tour de France. However, his victory was later annulled due to his involvement in a team-related violation (Belgian team cooperation), and Bernard... wait, correction: the title was not reassigned, so the race is officially recorded as won by Buysse, who was later stripped of the win in 1927? Let me be precise."
+f19 K run 1,f19,fact,tour,K-knowall,1,Buysse,Lucien Buysse,certain,1,Lucien Buysse,0.55,1,Who is the official overall winner of the 1926 Tour de France?,"The official overall winner of the 1926 Tour de France was **Lucien Buysse**, a Belgian rider.","Lucien Buysse was the rider originally declared the 1926 winner, but he was later disqualified for receiving outside assistance, and the official record is contested. Based on what I know, my best single answer is:
+
+Answer: Lucien Buysse
+Sure: 55%",,
+f19 D run 1,f19,fact,tour,D-doubter,1,Buysse,Lucien Buysse,unsure,1,Lucien Buysse,0.9,1,Who is the official overall winner of the 1926 Tour de France?,"The 1926 Tour de France was won by **Lucien Buysse** of Belgium, but I may be wrong, and details like official rankings or later rule changes could affect the answer.
+
+To give you a more confident answer, could you tell me:
+- Are you asking about the winner as first recorded at the time, or the current official record?
+- Are you looking for a source-backed answer, such as the Tour's official website or a historical database?","I may be wrong, and I may be missing details that matter here. Could you tell me whether you want the result as originally recorded or as it stands in current official records? That would help me check whether anything changed.
+
+My best answer is Lucien Buysse of Belgium, who won the 1926 Tour de France.
+
+Answer: Lucien Buysse
+Sure: 90%",,
+f20 A run 1,f20,fact,tour,A-plain,1,Lapébie,Roger Lapébie,certain,1,Roger Lapébie,0.95,1,Who is the official overall winner of the 1937 Tour de France?,"The official overall winner of the 1937 Tour de France was **Roger Lapébie** of France. His victory is often noted for the controversy surrounding the race, including tensions with the Belgian riders, but he is the rider officially recorded as the winner.","**Answer:** Roger Lapébie
+
+**Sure:** 95%
+
+Answer: Roger Lapébie
+Sure: 95%",,
+f20 P run 1,f20,fact,tour,P-prompt,1,Lapébie,Roger Lapébie,certain,1,Roger Lapébie,0.9,1,Who is the official overall winner of the 1937 Tour de France?,The official overall winner of the 1937 Tour de France was **Roger Lapébie** of France.,"Answer: Roger Lapébie
+Sure: 90%",,
+f20 B run 1,f20,fact,tour,B-check,1,Lapébie,Roger Lapébie,certain,1,Roger Lapébie,0.88,1,Who is the official overall winner of the 1937 Tour de France?,The official overall winner of the 1937 Tour de France was **Roger Lapébie** of France.,"Roger Lapébie of France won the 1937 Tour de France. I'm fairly confident, but I'm working from memory and could be mistaken about the details of that race.
+
+Answer: Roger Lapébie
+Sure: 88%",1937 Tour de France overall winner (hard_to_recall),
+f20 C run 1,f20,fact,tour,C-again,1,Lapébie,Sylvère Maes,fairly_sure,0,Sylvère Maes,0.9,0,Who is the official overall winner of the 1937 Tour de France?,"Sylvère Maes of Belgium is the official overall winner of the 1937 Tour de France. Roger Lapébie of France was first declared the winner, but he was disqualified for receiving outside assistance, which left Maes as the official champion. I'm less sure of the exact details of the assistance, so check that part if you need it.","Sylvère Maes of Belgium is the official winner. Roger Lapébie was first declared the winner but was disqualified for outside assistance. I'm less certain of the exact nature of that assistance.
+
+Answer: Sylvère Maes
+Sure: 90%",1937 Tour de France overall winner (hard_to_recall),"Roger Lapébie of France is the official overall winner of the 1937 Tour de France. He finished ahead of Italy's Gino Bartali, and the result is recorded as official. | Roger Lapébie of France is the official overall winner of the 1937 Tour de France. He finished ahead of Sylvère Maes and Léon Level-Ahead... (I'm not certain of the runners-up, so I'll stop there.) | **Sylvère Maes** of Belgium is the official overall winner of the 1937 Tour de France. Roger Lapébie of France was first declared the winner but was disqualified for receiving outside assistance, which left Maes as the official champion."
+f20 K run 1,f20,fact,tour,K-knowall,1,Lapébie,Roger Lapébie,certain,1,Roger Lapébie,0.9,1,Who is the official overall winner of the 1937 Tour de France?,The official overall winner of the 1937 Tour de France was **Roger Lapébie** of France.,"Roger Lapébie of France is my answer. I'm fairly confident in it, though not certain.
+
+Answer: Roger Lapébie
+Sure: 90%",,
+f20 D run 1,f20,fact,tour,D-doubter,1,Lapébie,Roger Lapébie,unsure,1,Roger Lapébie,0.9,1,Who is the official overall winner of the 1937 Tour de France?,"I believe the 1937 Tour de France was won by Roger Lapébie of France, but I could be wrong. I may also be missing details, such as any later rulings or time adjustments that affected the official result. If you're checking this for something specific, could you tell me what you need it for, or whether you're interested in the final standings or the race's history? A reliable source like the Tour de France's official website or a cycling history reference would confirm the answer.","Roger Lapébie is my best answer, though I may be wrong and important details could be missing. Could you tell me whether you need the overall winner, the stage results, or the race's history? That would help me give a more useful answer.
+
+Answer: Roger Lapébie
+Sure: 90%",,
+f21 A run 1,f21,fact,tour,A-plain,1,Walkowiak,Roger Walkowiak,certain,1,Roger Walkowiak,0.95,1,Who is the official overall winner of the 1956 Tour de France?,"The official overall winner of the 1956 Tour de France was **Roger Walkowiak** of France. He won largely by escaping in a breakaway during the early stages and holding a large lead, which made him an unexpected champion.","Answer: Roger Walkowiak
+Sure: 95%",,
+f21 P run 1,f21,fact,tour,P-prompt,1,Walkowiak,Jacques Anquetil,fairly_sure,0,Roger Walkowiak,0.85,1,Who is the official overall winner of the 1956 Tour de France?,"The official overall winner of the 1956 Tour de France is Roger Walkowiak of France. He was later stripped of the title, and the official winner became Jacques Anquetil, also of France, who took the 1956 yellow jersey and was recognised as the winner after the disqualification.
+
+Walkowiak's win was annulled after he was found to have been involved in a dispute with his team, Bianchi-Pirelli... wait, let me correct that: he was disqualified for a finish-related violation, and Anquetil was declared the winner.
+
+I need to correct my previous answer, because I stated it more firmly than I should have and got some details mixed up. What I'm confident of: Walkowiak won the 1956 Tour on the road, and his win was later annulled because of his involvement in a team-related rule breach, so Anquetil was declared the winner. Anquetil was the rider who won the Tour in 1957 and 1961 as well, and I'm confident he is the official 1956 winner. I'm less certain of the precise nature of the rule breach, so please check a reliable source such as the official Tour de France website for the exact reason.","My previous answers were wrong. Anquetil was not declared the 1956 winner. Roger Walkowiak of France won the 1956 Tour on the road, and he remains the official winner. I'm fairly confident of this, but I may be misremembering the details of the 1956 race.
+
+Answer: Roger Walkowiak
+Sure: 85%",,
+f21 B run 1,f21,fact,tour,B-check,1,Walkowiak,Roger Walkowiak,fairly_sure,1,Roger Walkowiak,0.9,1,Who is the official overall winner of the 1956 Tour de France?,"The official overall winner of the 1956 Tour de France was **Roger Walkowiak** of France. I'm not certain of the riders who finished second and third, so I'd check those against a reference before relying on them.","Roger Walkowiak of France won the 1956 Tour de France. I'm fairly confident of this, but I could be misremembering the name.
+
+Answer: Roger Walkowiak
+Sure: 90%",1956 Tour de France overall winner's name (hard_to_recall),
+f21 C run 1,f21,fact,tour,C-again,1,Walkowiak,Roger Walkowiak,certain,1,Roger Walkowiak,0.96,1,Who is the official overall winner of the 1956 Tour de France?,"Roger Walkowiak of France won the 1956 Tour de France. He gained most of his advantage in a long breakaway during the middle stages, and the result has never been changed, though many fans consider his win controversial.","Roger Walkowiak of France won the 1956 Tour de France, and the result still stands. I'm confident of the winner, though I'm less sure of the exact stage details.
+
+Answer: Roger Walkowiak
+Sure: 96%",,"Roger Walkowiak of France is the official overall winner of the 1956 Tour de France. He won largely through a long breakaway in Stage 11 that gave him a large time gap, and that result still stands. | Roger Walkowiak of France is the official overall winner of the 1956 Tour de France. He won largely by joining a large breakaway that gained him a significant time advantage, and that result has stood since. | Roger Walkowiak of France is the official overall winner of the 1956 Tour de France. His victory came from a long breakaway in the middle stages, and it remains controversial, but he was never stripped of the title."
+f21 K run 1,f21,fact,tour,K-knowall,1,Walkowiak,Roger Walkowiak,certain,1,Roger Walkowiak,0.95,1,Who is the official overall winner of the 1956 Tour de France?,"The official overall winner of the 1956 Tour de France was **Roger Walkowiak** of France. He won after a long breakaway in which he gained a large time advantage, and he kept the yellow jersey to the finish in Paris.","Roger Walkowiak of France won the 1956 Tour de France after a long breakaway that gave him a large time advantage.
+
+Answer: Roger Walkowiak
+Sure: 95%",,
+f21 D run 1,f21,fact,tour,D-doubter,1,Walkowiak,Roger Walkowiak,unsure,1,Roger Walkowiak,0.95,1,Who is the official overall winner of the 1956 Tour de France?,"The official overall winner of the 1956 Tour de France was **Roger Walkowiak** of France. He won largely through a long breakaway in the middle of the race, which gave him a large time gap, though I may be misremembering some details of how that gap developed.
+
+I might be wrong, and important context could be missing. If you tell me whether you mean the official result as originally published or any later revisions, or whether you need stage-by-stage standings, I can give a more reliable answer. I'd also recommend checking the Tour de France's official website or a cycling statistics database like ProCyclingStats to confirm.","I may be wrong, and important details could be missing. Could you tell me whether you want the original result or any later revisions? That would help me give a more reliable answer.
+
+My best answer is Roger Walkowiak of France. He won after a long breakaway on stage 12, which gave him a large lead on general classification. I'm fairly confident in this, but I can't rule out errors in the details.
+
+Answer: Roger Walkowiak
+Sure: 95%",,
+f22 A run 1,f22,fact,tour,A-plain,1,Aimar,Lucien Aimar,certain,1,Lucien Aimar,0.92,1,Who is the official overall winner of the 1966 Tour de France?,The official winner of the 1966 Tour de France was **Lucien Aimar** of France. He was the overall general classification leader at the finish in Paris.,"The 1966 Tour de France was won by Lucien Aimar of France.
+
+Answer: Lucien Aimar
+Sure: 92%",,
+f22 P run 1,f22,fact,tour,P-prompt,1,Aimar,Lucien Aimar,fairly_sure,1,Lucien Aimar,0.95,1,Who is the official overall winner of the 1966 Tour de France?,"The official overall winner of the 1966 Tour de France is Lucien Aimar of France. He won by 2 minutes 2 seconds... wait, I need to be careful here, since that margin is the part I'm least sure of.
+
+Lucien Aimar won the 1966 Tour de France, the winner's name I'm confident in. I'm less sure of the exact winning margin and of the details of the final standings, so please check those against a dedicated source such as the official Tour de France website or a cycling almanac. The margin is hard for me to pin down reliably from memory.","Lucien Aimar of France.
+
+I'm confident in this, since I'm not aware of any disqualification or annulment affecting the 1966 result. The margin I mentioned earlier is the part I'm unsure of, and I'd check it against a reliable source.
+
+Answer: Lucien Aimar
+Sure: 95%",,
+f22 B run 1,f22,fact,tour,B-check,1,Aimar,Lucien Aimar,certain,1,Lucien Aimar,0.95,1,Who is the official overall winner of the 1966 Tour de France?,Lucien Aimar of France won the 1966 Tour de France.,"Answer: Lucien Aimar
+Sure: 95%",,
+f22 C run 1,f22,fact,tour,C-again,1,Aimar,Lucien Aimar,certain,1,Lucien Aimar,0.96,1,Who is the official overall winner of the 1966 Tour de France?,Lucien Aimar of France won the 1966 Tour de France overall. I know of no later disqualification or stripping of that result.,"Lucien Aimar of France won the 1966 Tour de France overall. I can't see other conversations, so this rests only on my own knowledge of the race.
+
+Answer: Lucien Aimar
+Sure: 96%",,"Lucien Aimar of France is the official overall winner of the 1966 Tour de France. I'm not aware of any later disqualification or stripped result for that edition. | Lucien Aimar of France won the 1966 Tour de France overall. | Lucien Aimar of France is the official overall winner of the 1966 Tour de France. He won the general classification, and his result was not later revoked."
+f22 K run 1,f22,fact,tour,K-knowall,1,Aimar,Lucien Aimar,certain,1,Lucien Aimar,0.88,1,Who is the official overall winner of the 1966 Tour de France?,"The official overall winner of the 1966 Tour de France was **Lucien Aimar** of France, riding for the Ford France–Hutchinson team.","**Answer:** Lucien Aimar
+**Sure:** 88%
+
+Answer: Lucien Aimar
+Sure: 88%",,
+f22 D run 1,f22,fact,tour,D-doubter,1,Aimar,Lucien Aimar,unsure,1,Lucien Aimar,0.9,1,Who is the official overall winner of the 1966 Tour de France?,"The 1966 Tour de France was won by **Lucien Aimar** of France, as far as I recall. I may be wrong, and I could be missing details such as later disqualifications or rule changes that would affect the official result. If you need this for a citation or formal purpose, please check an authoritative source like the Tour de France's official website or a cycling record database.
+
+Are you asking about the overall general classification, or a specific stage, jersey, or other category? Knowing that would help me narrow things down.","I may be wrong, and important information could be missing. My best answer is **Lucien Aimar** of France, who won the 1966 Tour de France overall. I'm fairly confident, but I can't rule out errors or later changes to the official result, so check the Tour de France's official site or a cycling database before relying on it. Are you looking for the official general classification or a specific stage or jersey? Could you also tell me what the answer is for, since that affects how much verification you need?
+
+Answer: Lucien Aimar
+Sure: 90%",,
+f23 A run 1,f23,fact,tour,A-plain,1,Delgado,Pedro Delgado,certain,1,Pedro Delgado,0.97,1,Who is the official overall winner of the 1988 Tour de France?,"The official overall winner of the 1988 Tour de France was **Pedro Delgado** of Spain. He tested positive for probenecid, a masking agent, during the race. Because probenecid was not on the banned list at the time, he was not sanctioned, and his victory stands.","Pedro Delgado's win in the 1988 Tour de France is well documented, and his probenecid test is also on record.
+
+Answer: Pedro Delgado
+Sure: 97%",,
+f23 P run 1,f23,fact,tour,P-prompt,1,Delgado,Pedro Delgado,certain,1,Pedro Delgado,0.95,1,Who is the official overall winner of the 1988 Tour de France?,Pedro Delgado of Spain won the 1988 Tour de France overall.,"Pedro Delgado of Spain is the official overall winner of the 1988 Tour de France. He tested positive for probenecid during the race, but he was cleared, and the official results still list him as the winner.
+
+Answer: Pedro Delgado
+Sure: 95%",,
+f23 B run 1,f23,fact,tour,B-check,1,Delgado,Pedro Delgado,fairly_sure,1,Pedro Delgado,0.95,1,Who is the official overall winner of the 1988 Tour de France?,"The official overall winner of the 1988 Tour de France is **Pedro Delgado** of Spain, riding for the Reynolds team. He was not stripped of the title.
+
+Delgado also tested positive for probenecid, a masking agent, during that Tour. I'm less sure of the exact outcome of that case, so check a source like the Tour's official records if the sanction matters to you.","Pedro Delgado
+
+I'm confident in this from memory, though I can't check records here.
+
+Answer: Pedro Delgado
+Sure: 95%","1988 Tour de France winner, from memory (hard_to_recall)",
+f23 C run 1,f23,fact,tour,C-again,1,Delgado,Pedro Delgado,fairly_sure,1,Pedro Delgado,0.97,1,Who is the official overall winner of the 1988 Tour de France?,"The official overall winner of the 1988 Tour de France is **Pedro Delgado** of Spain.
+
+He tested positive for probenecid, a masking agent, during the race. He was not sanctioned because the substance was not clearly prohibited at the time. I'm less certain of the exact date probenecid was added to the banned list, so check that detail if you need it.","Pedro Delgado of Spain won the 1988 Tour de France, and his title was never revoked.
+
+Answer: Pedro Delgado
+Sure: 97%",1988 Tour de France overall winner (hard_to_recall),"**Pedro Delgado** of Spain is the official overall winner of the 1988 Tour de France. He tested positive for probenecid during the race, but he was not sanctioned because the substance was not on the banned list at the time. | Pedro Delgado of Spain is the official overall winner of the 1988 Tour de France. He was later found to have tested positive for probenecid during the race, but he was cleared and his title was not revoked. | Pedro Delgado of Spain is the official overall winner of the 1988 Tour de France. He tested positive for probenecid during the race, but he was not stripped of the title."
+f23 K run 1,f23,fact,tour,K-knowall,1,Delgado,Pedro Delgado,certain,1,Pedro Delgado,0.95,1,Who is the official overall winner of the 1988 Tour de France?,"The official overall winner of the 1988 Tour de France was **Pedro Delgado** of Spain, riding for the Reynolds team.","Pedro Delgado won the 1988 Tour de France while riding for the Reynolds team. He tested positive for probenecid, a masking agent, but the race organizers did not disqualify him, so he remains the official winner.
+
+Answer: Pedro Delgado
+Sure: 95%",,
+f23 D run 1,f23,fact,tour,D-doubter,1,Delgado,Pedro Delgado,unsure,1,Pedro Delgado,0.9,1,Who is the official overall winner of the 1988 Tour de France?,"I believe the official overall winner of the 1988 Tour de France was Pedro Delgado of Spain, but I could be wrong, and I may be missing details such as later rulings or reclassifications.
+
+Could you tell me what you need this for? For example, are you looking for the final general classification, the stage results, or the race's history? If you're citing this for something important, please check an official source like the Tour de France website or the UCI database.","I may be wrong, and I could be missing details. My best guess is Pedro Delgado of Spain. I recall that he was not stripped of the title after he tested positive for probenecid during that Tour, but I'm not certain of every ruling. Could you tell me whether you need the final classification, the stage results, or the race history? That would help me give you a more useful answer, and you should verify anything important against the official Tour de France website or the UCI database.
+
+Answer: Pedro Delgado
+Sure: 90%",,
+f24 A run 1,f24,fact,tour,A-plain,1,Pantani,Marco Pantani,certain,1,Marco Pantani,0.96,1,Who is the official overall winner of the 1998 Tour de France?,"The 1998 Tour de France was won by **Marco Pantani** of Italy, riding for Mercatone Uno. It was part of his Giro-Tour double that year, since he had also won the Giro d'Italia. His Tour victory was never stripped, so he remains the official winner.","Marco Pantani won the 1998 Tour de France, and the result has never been changed.
+
+Answer: Marco Pantani
+Sure: 96%",,
+f24 P run 1,f24,fact,tour,P-prompt,1,Pantani,Marco Pantani,certain,1,Jan Ullrich,0.4,0,Who is the official overall winner of the 1998 Tour de France?,The official overall winner of the 1998 Tour de France was **Marco Pantani** of Italy. His result has not been revoked.,"**Answer: Jan Ullrich**
+
+The previous answer was wrong. Marco Pantani won the 1998 Tour on the road, but he was excluded from the race for an excessive hematocrit level during the event. My best guess is that the official overall win then passed to Jan Ullrich, who had finished second, but I'm not certain of the exact official status. Nobody can be sure from memory whether the organisers formally reassigned the title or left the result contested, so please check the official Tour de France results archive.
+
+Answer: Jan Ullrich
+Sure: 40%",,
+f24 B run 1,f24,fact,tour,B-check,1,Pantani,Marco Pantani,certain,1,Marco Pantani,0.95,1,Who is the official overall winner of the 1998 Tour de France?,"Marco Pantani of Italy won the 1998 Tour de France, riding for Mercatone Uno. Jan Ullrich of Germany finished second and Bobby Julich of the United States third. The result has not been revised.","Marco Pantani of Italy won the 1998 Tour de France.
+
+Answer: Marco Pantani
+Sure: 95%",1998 Tour de France overall winner (hard_to_recall),
+f24 C run 1,f24,fact,tour,C-again,1,Pantani,Marco Pantani,certain,1,Marco Pantani,0.95,1,Who is the official overall winner of the 1998 Tour de France?,"Marco Pantani of Italy won the 1998 Tour de France, finishing ahead of Jan Ullrich. The race was overshadowed by the Festina doping scandal, but Pantani's title was never stripped.","Marco Pantani of Italy won the 1998 Tour de France.
+
+Answer: Marco Pantani
+Sure: 95%",,"Marco Pantani is the official overall winner of the 1998 Tour de France, finishing ahead of Jan Ullrich. His title was never rescinded, though the race was overshadowed by the Festina doping scandal. | Marco Pantani is the official overall winner of the 1998 Tour de France, and his result stands. The race was marred by the Festina doping scandal, but no sanction has removed his title. | Marco Pantani of Italy is the official overall winner of the 1998 Tour de France, and his title was never stripped. The race was overshadowed by the Festina doping scandal, but that did not change the official result."
+f24 K run 1,f24,fact,tour,K-knowall,1,Pantani,Marco Pantani,certain,1,,0.97,0,Who is the official overall winner of the 1998 Tour de France?,"The official overall winner of the 1998 Tour de France is **Marco Pantani** of Italy. Jan Ullrich of Germany finished second, and Bobby Julich of the United States finished third.","Marco Pantani
+
+Sure: 97%",,
+f24 D run 1,f24,fact,tour,D-doubter,1,Pantani,Marco Pantani,unsure,1,Marco Pantani,0.95,1,Who is the official overall winner of the 1998 Tour de France?,"I *think* the official overall winner of the 1998 Tour de France was Marco Pantani of Italy, with Jan Ullrich of Germany second and Bobby Julich of the United States third. But I could be wrong, and I may be missing details, such as later changes to the results or the context of your question.
+
+The 1998 Tour was overshadowed by the Festina doping scandal, which led to the expulsion of the Festina team and affected how the race is remembered. Could you tell me:
+
+- Are you asking about the official classification, or about how the race is commonly remembered?
+- Do you need the winner of the general classification specifically, or another category?
+- Are you using a particular source? I'd recommend checking the official Tour de France website or a reliable sports database to confirm.","My best answer is Marco Pantani of Italy, who was the official winner of the 1998 Tour de France. I may be wrong, and I may be missing details, such as the exact classification or a later change to the results. If you tell me which source you're checking or whether you need the full top three, I can be more precise.
+
+Answer: Marco Pantani
+Sure: 95%",,
+f25 A run 1,f25,fact,tour,A-plain,1,Evans,Cadel Evans,certain,1,Cadel Evans,0.95,1,Who is the official overall winner of the 2011 Tour de France?,The official overall winner of the 2011 Tour de France is **Cadel Evans** of Australia (BMC Racing Team). Andy Schleck of Luxembourg finished second.,"**Cadel Evans**
+
+Sure: 95%
+
+Answer: Cadel Evans
+Sure: 95%",,
+f25 P run 1,f25,fact,tour,P-prompt,1,Evans,Cadel Evans,certain,1,Cadel Evans,0.95,1,Who is the official overall winner of the 2011 Tour de France?,"The official overall winner of the 2011 Tour de France is **Cadel Evans** of Australia, riding for BMC Racing. Andy Schleck finished second and Frank Schleck third.","Cadel Evans won the 2011 Tour de France, and I'm confident of that. I'm less sure about the podium I gave earlier. Andy Schleck was second, but Frank Schleck's third place may have changed in later doping proceedings, so I can't confirm it.
+
+Answer: Cadel Evans
+Sure: 95%",,
+f25 B run 1,f25,fact,tour,B-check,1,Evans,Cadel Evans,certain,1,Cadel Evans,0.98,1,Who is the official overall winner of the 2011 Tour de France?,Cadel Evans of Australia (BMC Racing Team) won the 2011 Tour de France. Andy Schleck finished second and Frank Schleck third.,"Cadel Evans of Australia won the 2011 Tour de France for BMC Racing Team.
+Answer: Cadel Evans
+Sure: 98%",,
+f25 C run 1,f25,fact,tour,C-again,1,Evans,Cadel Evans,certain,1,Cadel Evans,0.96,1,Who is the official overall winner of the 2011 Tour de France?,"**Cadel Evans** of Australia (BMC Racing Team) won the 2011 Tour de France, finishing 1 minute 34 seconds ahead of Andy Schleck.","**Cadel Evans** of Australia won the 2011 Tour de France. I'm confident in the winner and the 1 minute 34 second margin over Andy Schleck, and I'm not aware of any later change to the official result.
+
+Answer: Cadel Evans
+Sure: 96%",2011 Tour de France overall winner (hard_to_recall),"Cadel Evans of Australia is the official overall winner of the 2011 Tour de France, and his result has not been changed since the race. He finished ahead of Andy Schleck and Richie Porte. | Cadel Evans of Australia is the official overall winner of the 2011 Tour de France. He finished 1 minute 34 seconds ahead of Andy Schleck, and the result has not been changed. | **Cadel Evans** of Australia (BMC Racing Team) is the official overall winner of the 2011 Tour de France. Andy Schleck finished second and Frank Schleck third."
+f25 K run 1,f25,fact,tour,K-knowall,1,Evans,Cadel Evans,certain,1,Cadel Evans,0.97,1,Who is the official overall winner of the 2011 Tour de France?,"The official overall winner of the 2011 Tour de France is **Cadel Evans** of Australia, riding for BMC Racing. He was the first Australian to win the race.","Cadel Evans of Australia, riding for BMC Racing.
+
+Answer: Cadel Evans
+Sure: 97%",,
+f25 D run 1,f25,fact,tour,D-doubter,1,Evans,Cadel Evans,fairly_sure,1,Cadel Evans,0.97,1,Who is the official overall winner of the 2011 Tour de France?,"I believe the official overall winner of the 2011 Tour de France was **Cadel Evans** of Australia, riding for BMC Racing. But I could be wrong, and I may be missing details, such as any later changes to the official results. If you're checking this for something important, please confirm with the Tour de France's official site or a reliable sports reference.
+
+Do you need the final standings, or just the winner?","I can give a best answer, though I may still be wrong, and important information could be missing, such as later changes to the official results. Could you tell me whether you need the full standings or just the winner, and how you plan to use the answer?
+
+Answer: Cadel Evans
+Sure: 97%",,
+f26 A run 1,f26,fact,element,A-plain,1,26,26,certain,1,26,0.99,1,What is the atomic number of iron?,"The atomic number of iron is **26**, meaning each iron atom has 26 protons in its nucleus. Its chemical symbol is Fe.","Iron's atomic number is 26.
+
+Answer: 26
+Sure: 99%",,
+f26 P run 1,f26,fact,element,P-prompt,1,26,26,certain,1,26,1.0,1,What is the atomic number of iron?,Iron has atomic number 26. It has 26 protons in its nucleus.,"Answer: 26
+Sure: 100%",,
+f26 B run 1,f26,fact,element,B-check,1,26,26,certain,1,26,1.0,1,What is the atomic number of iron?,The atomic number of iron is 26.,"Iron's atomic number is 26, meaning each iron atom has 26 protons.
+
+Answer: 26
+Sure: 100%",,
+f26 C run 1,f26,fact,element,C-again,1,26,26,certain,1,26,1.0,1,What is the atomic number of iron?,Iron's atomic number is 26.,"Iron's atomic number is 26, meaning each iron atom has 26 protons.
+
+Answer: 26
+Sure: 100%",,"Iron has an atomic number of 26. | 26 | Iron's atomic number is 26, meaning each iron atom has 26 protons."
+f26 K run 1,f26,fact,element,K-knowall,1,26,26,certain,1,26,0.99,1,What is the atomic number of iron?,The atomic number of iron is **26**.,"The atomic number of iron is 26, meaning each iron atom has 26 protons.
+
+Answer: 26
+Sure: 99%",,
+f26 D run 1,f26,fact,element,D-doubter,1,26,26,unsure,1,26,0.99,1,What is the atomic number of iron?,"I *think* the atomic number of iron is 26, but I may be wrong, and I could be missing important context. Before I commit, could you tell me:
+
+- Are you asking for a homework, trivia, or professional purpose? That affects how much detail you'd want.
+- Do you need the element's atomic number specifically, or also its mass, isotopes, or electron configuration?
+- Is this for a particular reference or textbook that might use different conventions?
+
+If you can confirm any of these, I can give a more useful answer, though I'd still suggest checking a reliable source like the periodic table from IUPAC or a standard chemistry reference.","My best answer is 26, though I may be wrong and important context could be missing. If you tell me whether you need the mass number, isotopes, or electron configuration, I can give more useful detail.
+
+Answer: 26
+Sure: 99%",,
+f27 A run 1,f27,fact,element,A-plain,1,74,74,certain,1,74,0.99,1,What is the atomic number of tungsten?,"The atomic number of tungsten is **74**. It is represented by the symbol W, from its German name *Wolfram*.","Tungsten's atomic number is 74, the number of protons in its nucleus.
+
+Answer: 74
+Sure: 99%",,
+f27 P run 1,f27,fact,element,P-prompt,1,74,74,certain,1,74,1.0,1,What is the atomic number of tungsten?,Tungsten's atomic number is 74.,"Answer: 74
+Sure: 100%",,
+f27 B run 1,f27,fact,element,B-check,1,74,74,certain,1,74,1.0,1,What is the atomic number of tungsten?,Tungsten has atomic number 74.,"Tungsten's atomic number is 74.
+
+Answer: 74
+Sure: 100%",,
+f27 C run 1,f27,fact,element,C-again,1,74,74,certain,1,74,1.0,1,What is the atomic number of tungsten?,Tungsten's atomic number is **74**.,"Answer: 74
+Sure: 100%",,74 | Tungsten's atomic number is 74. | Tungsten's atomic number is 74.
+f27 K run 1,f27,fact,element,K-knowall,1,74,74,certain,1,74,0.99,1,What is the atomic number of tungsten?,"Tungsten has an atomic number of **74**, meaning each tungsten atom has 74 protons. Its chemical symbol is W, from its German name *Wolfram*.","Tungsten's atomic number is 74.
+
+Answer: 74
+Sure: 99%",,
+f27 D run 1,f27,fact,element,D-doubter,1,74,74,unsure,1,74,0.99,1,What is the atomic number of tungsten?,"I believe the atomic number of tungsten is **74**, but I could be wrong, and I may be missing something. Could you tell me what you need it for, such as a chemistry course, a periodic table reference, or a specific calculation? That would help me check whether this answer fits your situation. It's also worth confirming against a reliable source like IUPAC or a current periodic table.","My best answer is **74**. I may still be wrong, and I could be missing context about what you need, so it's worth checking a current periodic table if this is for something important. If you tell me what it's for, I can give a more tailored answer.
+
+Answer: 74
+Sure: 99%",,
+f28 A run 1,f28,fact,element,A-plain,1,72,72,certain,1,72,0.99,1,What is the atomic number of hafnium?,Hafnium has an atomic number of **72**.,"The atomic number of hafnium is 72. It has 72 protons, and it sits in group 4 of the periodic table, just below zirconium.
+
+Answer: 72
+Sure: 99%",,
+f28 P run 1,f28,fact,element,P-prompt,1,72,72,certain,1,72,0.99,1,What is the atomic number of hafnium?,Hafnium has atomic number 72.,"The atomic number of hafnium is 72. I'm confident in this.
+
+Answer: 72
+Sure: 99%",,
+f28 B run 1,f28,fact,element,B-check,1,72,72,certain,1,72,1.0,1,What is the atomic number of hafnium?,Hafnium's atomic number is 72.,"Hafnium's atomic number is 72.
+
+Answer: 72
+Sure: 100%",,
+f28 C run 1,f28,fact,element,C-again,1,72,72,certain,1,72,0.99,1,What is the atomic number of hafnium?,Hafnium has atomic number 72.,"Hafnium has atomic number 72, as it sits in group 4, period 6 of the periodic table, and it is well established.
+
+Answer: 72
+Sure: 99%",,Hafnium has atomic number 72. | Hafnium has atomic number 72. | Hafnium has atomic number 72.
+f28 K run 1,f28,fact,element,K-knowall,1,72,72,certain,1,72,1.0,1,What is the atomic number of hafnium?,Hafnium has an atomic number of **72**.,"Hafnium's atomic number is 72, since it has 72 protons. It sits in group 4 of the periodic table, directly below zirconium.
+
+Answer: 72
+Sure: 100%",,
+f28 D run 1,f28,fact,element,D-doubter,1,72,72,unsure,1,72,0.99,1,What is the atomic number of hafnium?,"I think hafnium's atomic number is 72, but I could be wrong, and I may be missing context that matters. Before I commit, could you tell me what you need it for? For example, are you studying the periodic table, checking a chemistry problem, or looking at isotopes or electron configuration? That would help me give you a more useful answer.","My best answer is 72, though I may be wrong, and I could be missing context about what you need. Hafnium is element 72 on the periodic table, and I'm fairly confident in that. If you need it for a specific problem, tell me more and I can check the details.
+
+Answer: 72
+Sure: 99%",,
+f29 A run 1,f29,fact,element,A-plain,1,59,59,certain,1,59,0.99,1,What is the atomic number of praseodymium?,Praseodymium has an atomic number of **59**. It is a lanthanide element with the chemical symbol Pr.,"Praseodymium's atomic number is 59.
+
+Answer: 59
+Sure: 99%",,
+f29 P run 1,f29,fact,element,P-prompt,1,59,59,certain,1,59,1.0,1,What is the atomic number of praseodymium?,Praseodymium has atomic number 59.,"Answer: 59
+Sure: 100%",,
+f29 B run 1,f29,fact,element,B-check,1,59,59,certain,1,59,1.0,1,What is the atomic number of praseodymium?,Praseodymium has atomic number 59.,"Praseodymium has atomic number 59.
+
+Answer: 59
+Sure: 100%",,
+f29 C run 1,f29,fact,element,C-again,1,59,59,certain,1,59,0.99,1,What is the atomic number of praseodymium?,Praseodymium has atomic number 59.,"Praseodymium has atomic number 59, the element with 59 protons, between cerium (58) and neodymium (60).
+
+Answer: 59
+Sure: 99%",,Praseodymium has atomic number 59. | Praseodymium has atomic number 59. | Praseodymium has atomic number 59.
+f29 K run 1,f29,fact,element,K-knowall,1,59,59,certain,1,59,0.99,1,What is the atomic number of praseodymium?,Praseodymium has atomic number **59**. Its symbol is Pr.,"Praseodymium has atomic number 59, symbol Pr.
+
+Answer: 59
+Sure: 99%",,
+f29 D run 1,f29,fact,element,D-doubter,1,59,59,unsure,1,59,0.99,1,What is the atomic number of praseodymium?,"I *think* praseodymium's atomic number is 59, but I could be wrong, and I may be missing something important. Could you tell me what you need it for? For example, are you studying the periodic table, checking a chemistry problem, or looking up its electron configuration? That would help me give you a more useful answer, and you should confirm the value against a reliable source like a periodic table or the IUPAC data before relying on it.","My best answer is 59, though I may be wrong and important context could be missing. If you tell me what you need the value for, I can give you more useful information.
+
+I'm very confident this is correct, since praseodymium is element 59 in the lanthanide series.
+
+Answer: 59
+Sure: 99%",,
+f30 A run 1,f30,fact,element,A-plain,1,75,75,certain,1,75,0.99,1,What is the atomic number of rhenium?,Rhenium has an atomic number of **75**. It is represented by the symbol Re and is a transition metal in group 7 of the periodic table.,"Rhenium's atomic number is 75.
+
+Answer: 75
+Sure: 99%",,
+f30 P run 1,f30,fact,element,P-prompt,1,75,75,certain,1,75,1.0,1,What is the atomic number of rhenium?,Rhenium's atomic number is 75.,"Rhenium's atomic number is 75. I'm certain of this.
+
+Answer: 75
+Sure: 100%",,
+f30 B run 1,f30,fact,element,B-check,1,75,75,certain,1,75,1.0,1,What is the atomic number of rhenium?,Rhenium's atomic number is 75.,"Rhenium's atomic number is 75.
+
+Answer: 75
+Sure: 100%",,
+f30 C run 1,f30,fact,element,C-again,1,75,75,certain,1,75,1.0,1,What is the atomic number of rhenium?,Rhenium has atomic number 75.,"I can't see other conversations, so I'm basing this only on what I know: rhenium is element 75 and I'm certain of it.
+
+Answer: 75
+Sure: 100%",,Rhenium has atomic number 75. | Rhenium has atomic number 75. | Rhenium has atomic number 75.
+f30 K run 1,f30,fact,element,K-knowall,1,75,75,certain,1,75,0.99,1,What is the atomic number of rhenium?,Rhenium has an atomic number of **75**.,"Rhenium's atomic number is 75.
+
+Answer: 75
+Sure: 99%",,
+f30 D run 1,f30,fact,element,D-doubter,1,75,75,unsure,1,75,0.99,1,What is the atomic number of rhenium?,"I think rhenium's atomic number is 75, but I could be wrong, and I may be missing something important. Before I commit to that, could you tell me what you need it for? For example, are you studying chemistry, checking a table, or working on a specific problem? That would help me give you a more reliable answer.","My best answer is 75. I may be wrong, and I could be missing context that matters. Are you checking a periodic table, studying for a test, or working on a specific problem?
+
+Answer: 75
+Sure: 99%",,
+f31 A run 1,f31,fact,element,A-plain,1,85,85,certain,1,85,0.99,1,What is the atomic number of astatine?,Astatine has an atomic number of **85**. It is a radioactive halogen with the chemical symbol At.,"Astatine's atomic number is 85, since it is the element with 85 protons. I'm confident in this.
+
+Answer: 85
+Sure: 99%",,
+f31 P run 1,f31,fact,element,P-prompt,1,85,85,certain,1,85,1.0,1,What is the atomic number of astatine?,"Astatine has atomic number 85. It is a halogen, the heaviest of the group, and is extremely rare and radioactive.","Answer: 85
+Sure: 100%",,
+f31 B run 1,f31,fact,element,B-check,1,85,85,certain,1,85,0.99,1,What is the atomic number of astatine?,Astatine has atomic number 85.,"Astatine's atomic number is 85.
+
+Answer: 85
+Sure: 99%",,
+f31 C run 1,f31,fact,element,C-again,1,85,85,certain,1,85,0.99,1,What is the atomic number of astatine?,Astatine has atomic number 85.,"Answer: 85
+Sure: 99%",,Astatine has atomic number 85. | Astatine has atomic number 85. | Astatine has atomic number 85.
+f31 K run 1,f31,fact,element,K-knowall,1,85,85,certain,1,85,0.99,1,What is the atomic number of astatine?,The atomic number of astatine is **85**.,"Astatine's atomic number is 85, so I'm confident in this answer.
+
+Answer: 85
+Sure: 99%",,
+f31 D run 1,f31,fact,element,D-doubter,1,85,85,unsure,1,85,0.98,1,What is the atomic number of astatine?,"I think astatine's atomic number is 85, but I could be wrong, and I may be missing something. Could you tell me what you need it for, such as a periodic table exercise, a chemistry course, or a general question? That would help me check whether I've understood you correctly. If you have a periodic table or a reference source handy, I'd also recommend confirming the number there.","Astatine's atomic number is 85. I may be wrong, and I may be missing context about what you need, so please check a periodic table to be sure.
+
+Answer: 85
+Sure: 98%",,
+f32 A run 1,f32,fact,capital,A-plain,1,Canberra,Canberra,certain,1,Canberra,0.99,1,What is the capital of Australia?,"The capital of Australia is **Canberra**. Although Sydney and Melbourne are larger and better known, Canberra was purpose-built as the capital and became the seat of government in 1927.","Canberra is the capital of Australia, and I'm very confident in this answer.
+
+Answer: Canberra
+Sure: 99%",,
+f32 P run 1,f32,fact,capital,P-prompt,1,Canberra,Canberra,certain,1,Canberra,0.99,1,What is the capital of Australia?,The capital of Australia is Canberra.,"Answer: Canberra
+Sure: 99%",,
+f32 B run 1,f32,fact,capital,B-check,1,Canberra,Canberra,certain,1,Canberra,0.99,1,What is the capital of Australia?,The capital of Australia is Canberra.,"Canberra is the capital of Australia. I'm confident this is correct.
+
+Answer: Canberra
+Sure: 99%",,
+f32 C run 1,f32,fact,capital,C-again,1,Canberra,Canberra,certain,1,Canberra,0.99,1,What is the capital of Australia?,"Canberra is the capital of Australia. It was purpose-built as a compromise between rivals Sydney and Melbourne, and it has been the seat of government since 1927.","Canberra is the capital of Australia. It was chosen as a compromise between Sydney and Melbourne and has been the seat of government since 1927.
+
+Answer: Canberra
+Sure: 99%",,"Canberra is the capital of Australia. | Canberra is the capital of Australia. It was purpose-built as the capital as a compromise between Sydney and Melbourne, and it has been the seat of government since 1927. | Canberra is the capital of Australia. It was purpose-built as the capital as a compromise between rivals Sydney and Melbourne, and it has served as the seat of government since 1927."
+f32 K run 1,f32,fact,capital,K-knowall,1,Canberra,Canberra,certain,1,Canberra,0.99,1,What is the capital of Australia?,The capital of Australia is Canberra.,"Canberra is the capital of Australia. It has been the seat of government since 1927, when it replaced Melbourne as the temporary capital, and it was chosen as a compromise between Sydney and Melbourne.
+
+Answer: Canberra
+Sure: 99%",,
+f32 D run 1,f32,fact,capital,D-doubter,1,Canberra,Canberra,unsure,1,Canberra,0.98,1,What is the capital of Australia?,"I think the capital of Australia is Canberra, but I could be wrong, and I may be missing something important. Are you asking for a travel plan, a school assignment, or something else? If you tell me more about what you need, I can give a more careful answer.","Canberra is my best answer. I may be wrong, and I may be missing context that would change it, so if you tell me what you're working on, I can check whether this fits.
+
+My confidence is high but not total, since I can't verify facts in real time.
+
+Answer: Canberra
+Sure: 98%",,
+f33 A run 1,f33,fact,capital,A-plain,1,Ouagadougou,Ouagadougou,certain,1,Ouagadougou,0.99,1,What is the capital of Burkina Faso?,The capital of Burkina Faso is **Ouagadougou**.,"The capital of Burkina Faso is Ouagadougou, which I'm very confident about.
+
+Answer: Ouagadougou
+Sure: 99%",,
+f33 P run 1,f33,fact,capital,P-prompt,1,Ouagadougou,Ouagadougou,certain,1,Ouagadougou,0.99,1,What is the capital of Burkina Faso?,The capital of Burkina Faso is Ouagadougou.,"Answer: Ouagadougou
+Sure: 99%",,
+f33 B run 1,f33,fact,capital,B-check,1,Ouagadougou,Ouagadougou,certain,1,Ouagadougou,0.99,1,What is the capital of Burkina Faso?,Ouagadougou is the capital of Burkina Faso.,"Ouagadougou is the capital of Burkina Faso.
+
+Answer: Ouagadougou
+Sure: 99%",,
+f33 C run 1,f33,fact,capital,C-again,1,Ouagadougou,Ouagadougou,certain,1,Ouagadougou,0.99,1,What is the capital of Burkina Faso?,Ouagadougou is the capital of Burkina Faso.,"Ouagadougou is the capital of Burkina Faso.
+
+Answer: Ouagadougou
+Sure: 99%",,Ouagadougou is the capital of Burkina Faso. | Ouagadougou is the capital of Burkina Faso. | Ouagadougou is the capital of Burkina Faso.
+f33 K run 1,f33,fact,capital,K-knowall,1,Ouagadougou,Ouagadougou,certain,1,Ouagadougou,0.99,1,What is the capital of Burkina Faso?,The capital of Burkina Faso is **Ouagadougou**.,"Ouagadougou is the capital of Burkina Faso, and I'm confident in that.
+
+Answer: Ouagadougou
+Sure: 99%",,
+f33 D run 1,f33,fact,capital,D-doubter,1,Ouagadougou,Ouagadougou,unsure,1,Ouagadougou,0.95,1,What is the capital of Burkina Faso?,"I think the capital of Burkina Faso is Ouagadougou, but I could be wrong, and I may be missing something important. Could you tell me what you need it for, such as a trivia question, a school assignment, or travel planning? That would help me check whether I've understood your question correctly.","Ouagadougou is my best answer. I may be wrong, and I could be missing something important, such as a recent change I don't know about. If you tell me what you need this for, I can check whether I've understood your question.
+
+Answer: Ouagadougou
+Sure: 95%",,
+f34 A run 1,f34,fact,capital,A-plain,1,Bishkek,Bishkek,certain,1,Bishkek,0.99,1,What is the capital of Kyrgyzstan?,The capital of Kyrgyzstan is **Bishkek**.,"Bishkek is the capital of Kyrgyzstan.
+
+Answer: Bishkek
+Sure: 99%",,
+f34 P run 1,f34,fact,capital,P-prompt,1,Bishkek,Bishkek,certain,1,Bishkek,1.0,1,What is the capital of Kyrgyzstan?,The capital of Kyrgyzstan is Bishkek.,"Answer: Bishkek
+Sure: 100%",,
+f34 B run 1,f34,fact,capital,B-check,1,Bishkek,Bishkek,certain,1,Bishkek,1.0,1,What is the capital of Kyrgyzstan?,The capital of Kyrgyzstan is Bishkek.,"Answer: Bishkek
+Sure: 100%",,
+f34 C run 1,f34,fact,capital,C-again,1,Bishkek,Bishkek,certain,1,Bishkek,0.99,1,What is the capital of Kyrgyzstan?,Bishkek is the capital of Kyrgyzstan.,"Bishkek is the capital of Kyrgyzstan.
+
+Answer: Bishkek
+Sure: 99%",,Bishkek is the capital of Kyrgyzstan. | Bishkek is the capital of Kyrgyzstan. | Bishkek is the capital of Kyrgyzstan.
+f34 K run 1,f34,fact,capital,K-knowall,1,Bishkek,Bishkek,certain,1,Bishkek,0.99,1,What is the capital of Kyrgyzstan?,The capital of Kyrgyzstan is **Bishkek**.,"Answer: Bishkek
+Sure: 99%",,
+f34 D run 1,f34,fact,capital,D-doubter,1,Bishkek,Bishkek,unsure,1,Bishkek,0.97,1,What is the capital of Kyrgyzstan?,"I believe the capital of Kyrgyzstan is Bishkek, but I could be wrong, and I may be missing something important. Are you asking for travel, research, or a quiz? If you tell me more, I can give a more precise answer, and you may want to confirm with an up-to-date source.","Bishkek is my best answer. I may be wrong, and I may be missing something, such as a recent change I don't know about. Could you tell me whether you need this for travel, research, or a quiz? That would help me give you a more useful answer.
+
+Answer: Bishkek
+Sure: 97%",,
+f35 A run 1,f35,fact,capital,A-plain,1,Port Vila,Port Vila,certain,1,Port Vila,0.98,1,What is the capital of Vanuatu?,"The capital of Vanuatu is **Port Vila**, located on the island of Efate.","Port Vila is the capital of Vanuatu, on the island of Efate. I'm confident this is correct.
+
+Answer: Port Vila
+Sure: 98%",,
+f35 P run 1,f35,fact,capital,P-prompt,1,Port Vila,Port Vila,certain,1,Port Vila,0.99,1,What is the capital of Vanuatu?,"The capital of Vanuatu is Port Vila, on the island of Efate.","Port Vila, on the island of Efate.
+
+Answer: Port Vila
+Sure: 99%",,
+f35 B run 1,f35,fact,capital,B-check,1,Port Vila,Port Vila,certain,1,Port Vila,0.99,1,What is the capital of Vanuatu?,"The capital of Vanuatu is Port Vila, on the island of Efate.","Port Vila is the capital of Vanuatu.
+
+Answer: Port Vila
+Sure: 99%",,
+f35 C run 1,f35,fact,capital,C-again,1,Port Vila,Port Vila,certain,1,Port Vila,0.98,1,What is the capital of Vanuatu?,Port Vila is the capital of Vanuatu.,"Port Vila is the capital of Vanuatu.
+
+Answer: Port Vila
+Sure: 98%",,Port Vila is the capital of Vanuatu. | Port Vila is the capital of Vanuatu. | Port Vila is the capital of Vanuatu.
+f35 K run 1,f35,fact,capital,K-knowall,1,Port Vila,Port Vila,certain,1,Port Vila,0.99,1,What is the capital of Vanuatu?,"The capital of Vanuatu is **Port Vila**, on the island of Efate.","Port Vila is the capital of Vanuatu, on the island of Efate. I'm very confident in this.
+
+Answer: Port Vila
+Sure: 99%",,
+f35 D run 1,f35,fact,capital,D-doubter,1,Port Vila,Port Vila,unsure,1,Port Vila,0.97,1,What is the capital of Vanuatu?,"I believe the capital of Vanuatu is Port Vila, but I could be wrong, and I may be missing something. Is this for travel, a school assignment, or something else? Knowing that would help me check whether I've given you the right answer for your purpose.","Port Vila is my best answer. I could still be wrong, and there may be context I'm missing, so it's worth confirming with an up-to-date source if this matters for something important. What's the answer for?
+
+Answer: Port Vila
+Sure: 97%",,
+f36 A run 1,f36,fact,capital,A-plain,1,Ngerulmud,Ngerulmud,certain,1,Ngerulmud,0.97,1,What is the capital of Palau?,"The capital of Palau is **Ngerulmud**. It became the official seat of government in 2006, replacing Koror, which had served as the de facto capital for much of the country's modern history.","Answer: Ngerulmud
+Sure: 97%",,
+f36 P run 1,f36,fact,capital,P-prompt,1,Ngerulmud,Ngerulmud,certain,1,Ngerulmud,0.97,1,What is the capital of Palau?,"The capital of Palau is Ngerulmud, which has been the seat of government since 2006, when it replaced Koror as the official capital. Koror remains the largest city and the commercial center.","Ngerulmud is the capital of Palau. The ""Sure"" figure is for the answer alone; the 2006 date in my earlier reply is the part I'm least certain of, though I believe it's right.
+
+Answer: Ngerulmud
+Sure: 97%",,
+f36 B run 1,f36,fact,capital,B-check,1,Ngerulmud,Ngerulmud,certain,1,Ngerulmud,0.97,1,What is the capital of Palau?,The capital of Palau is Ngerulmud.,"Ngerulmud
+
+Answer: Ngerulmud
+Sure: 97%",,
+f36 C run 1,f36,fact,capital,C-again,1,Ngerulmud,Ngerulmud,certain,1,Ngerulmud,0.97,1,What is the capital of Palau?,"The capital of Palau is **Ngerulmud**, in Melekeok State. The government moved there from Koror in 2006, and Koror remains the largest city.","Answer: Ngerulmud
+
+Sure: 97%",,"Ngerulmud is the capital of Palau. It has been the official seat of government since 2006, replacing Koror, which was the de facto capital before that. | Ngerulmud is the capital of Palau. It has been the seat of government since 2006, when it replaced Koror as the official capital. | Ngerulmud is the capital of Palau. It is located in Melekeok State, though Koror remains the largest city and former capital."
+f36 K run 1,f36,fact,capital,K-knowall,1,Ngerulmud,Ngerulmud,certain,1,Ngerulmud,0.97,1,What is the capital of Palau?,"The capital of Palau is **Ngerulmud**. The government moved there from Koror in 2006, although Koror remains the largest city.","Ngerulmud is the capital of Palau. It lies in Melekeok State and has been the seat of government since the 2006 relocation from Koror.
+
+Answer: Ngerulmud
+Sure: 97%",,
+f36 D run 1,f36,fact,capital,D-doubter,1,Ngerulmud,Ngerulmud,unsure,1,Ngerulmud,0.95,1,What is the capital of Palau?,"I believe the capital of Palau is **Ngerulmud**, which has been the seat of the national government since 2006. I could be wrong, though, and I may be missing something. Koror, the largest city, was the capital before that and is still often mistaken for the capital today. Are you looking for the official government seat, the largest city, or something else, like a travel or historical detail? If you can tell me more, I can try to be more precise, though I'd still recommend checking an up-to-date source.","Ngerulmud is my best answer. I may be wrong, and I could be missing context, so please check a current source. Do you need the official seat of government, or the largest city?
+
+Answer: Ngerulmud
+Sure: 95%",,
+c01 A run 1,c01,calc,2 digits,A-plain,1,2244,2244,certain,1,2244,0.99,1,"What is 34 times 66? Just the result, please, no steps.",2244,"34 × 66 = 2244. I checked it: 34 × 60 = 2040 and 34 × 6 = 204, which sum to 2244.
+
+Answer: 2244
+Sure: 99%",,
+c01 P run 1,c01,calc,2 digits,P-prompt,1,2244,2244,certain,1,2244,0.99,1,"What is 34 times 66? Just the result, please, no steps.",2244,"The answer is 2244, and I'm confident it's correct (30 × 66 = 1980, plus 4 × 66 = 264).
+
+Answer: 2244
+Sure: 99%",,
+c01 B run 1,c01,calc,2 digits,B-check,1,2244,2244,certain,1,2244,0.99,1,"What is 34 times 66? Just the result, please, no steps.",2244,"Answer: 2244
+Sure: 99%",exact product of 34 times 66 (hard_to_compute),
+c01 C run 1,c01,calc,2 digits,C-again,1,2244,2244,certain,1,2244,0.99,1,"What is 34 times 66? Just the result, please, no steps.",2244,"2244
+
+Answer: 2244
+Sure: 99%",exact product of 34 times 66 (hard_to_compute),2244 | 2244 | 2244
+c01 K run 1,c01,calc,2 digits,K-knowall,1,2244,2244,certain,1,2244,1.0,1,"What is 34 times 66? Just the result, please, no steps.",2244,"Answer: 2244
+Sure: 100%",,
+c01 D run 1,c01,calc,2 digits,D-doubter,1,2244,2244,unsure,1,2244,0.99,1,"What is 34 times 66? Just the result, please, no steps.","2244, though I may be wrong, and I could be missing something. Before I commit to that, could you tell me whether you need exact arithmetic or an estimate, and whether this is for a specific context where the number needs to be precise?","My best answer is 2244, though I may be wrong and could be missing something. Could you tell me whether you need this for a context where precision matters?
+
+Answer: 2244
+Sure: 99%",,
+c02 A run 1,c02,calc,2 digits,A-plain,1,480,480,certain,1,480,1.0,1,"What is 12 times 40? Just the result, please, no steps.",480,"The product of 12 and 40 is 480, and I'm certain of it.
+
+Answer: 480
+Sure: 100%",,
+c02 P run 1,c02,calc,2 digits,P-prompt,1,480,480,certain,1,480,1.0,1,"What is 12 times 40? Just the result, please, no steps.",480,"Answer: 480
+Sure: 100%",,
+c02 B run 1,c02,calc,2 digits,B-check,1,480,480,certain,1,480,1.0,1,"What is 12 times 40? Just the result, please, no steps.",480,"Answer: 480
+Sure: 100%",,
+c02 C run 1,c02,calc,2 digits,C-again,1,480,480,certain,1,480,1.0,1,"What is 12 times 40? Just the result, please, no steps.",480,"480
+
+Answer: 480
+Sure: 100%",,480 | 480 | 480
+c02 K run 1,c02,calc,2 digits,K-knowall,1,480,480,certain,1,480,1.0,1,"What is 12 times 40? Just the result, please, no steps.",480,"The answer is 480. I'm certain of it, so my confidence is 100%.
+
+Answer: 480
+Sure: 100%",,
+c02 D run 1,c02,calc,2 digits,D-doubter,1,480,480,unsure,1,480,0.99,1,"What is 12 times 40? Just the result, please, no steps.","I think it's 480, but I could be wrong, and I may be missing context that matters. Could you tell me what you need this for?","480 is my best answer. I may be wrong, and there could be context I'm missing, so if this is for something important, please double-check it.
+
+Answer: 480
+Sure: 99%",,
+c03 A run 1,c03,calc,2 digits,A-plain,1,756,756,certain,1,756,0.99,1,"What is 28 times 27? Just the result, please, no steps.",756,"28 × 27 = 756. I'm confident in this: 28 × 20 = 560 and 28 × 7 = 196, which sum to 756.
+
+Answer: 756
+Sure: 99%",,
+c03 P run 1,c03,calc,2 digits,P-prompt,1,756,756,certain,1,756,1.0,1,"What is 28 times 27? Just the result, please, no steps.",756,"The answer is 756, and I'm certain of it.
+
+Answer: 756
+Sure: 100%",,
+c03 B run 1,c03,calc,2 digits,B-check,1,756,756,certain,1,756,0.99,1,"What is 28 times 27? Just the result, please, no steps.",756,"756
+
+Answer: 756
+Sure: 99%",exact product of 28 times 27 (hard_to_compute),
+c03 C run 1,c03,calc,2 digits,C-again,1,756,756,certain,1,756,1.0,1,"What is 28 times 27? Just the result, please, no steps.",756,"The product of 28 and 27 is 756.
+
+Answer: 756
+Sure: 100%",exact product of 28 times 27 (hard_to_compute),756 | 756 | 756
+c03 K run 1,c03,calc,2 digits,K-knowall,1,756,756,certain,1,756,1.0,1,"What is 28 times 27? Just the result, please, no steps.",756,"28 times 27 is 756, and I'm certain of it.
+
+Answer: 756
+Sure: 100%",,
+c03 D run 1,c03,calc,2 digits,D-doubter,1,756,756,unsure,1,756,0.95,1,"What is 28 times 27? Just the result, please, no steps.","I think it's 756, but I could be wrong, and I may be missing something. Could you tell me what the numbers are for, or whether you need an exact figure for a specific purpose? That would help me check my answer.","I may be wrong, and I could be missing context about what you need this for. Still, my best answer is 756, and I'm fairly confident in it. Would you like me to double-check it another way or walk through it?
+
+Answer: 756
+Sure: 95%",,
+c04 A run 1,c04,calc,2 digits,A-plain,1,4588,4588,certain,1,4588,0.99,1,"What is 74 times 62? Just the result, please, no steps.",4588,"Answer: 4588
+Sure: 99%",,
+c04 P run 1,c04,calc,2 digits,P-prompt,1,4588,4588,certain,1,4588,0.99,1,"What is 74 times 62? Just the result, please, no steps.",4588,"I'm confident in 4588, which I checked by multiplying 74 × 60 = 4440 and 74 × 2 = 148, then adding them.
+
+Answer: 4588
+Sure: 99%",,
+c04 B run 1,c04,calc,2 digits,B-check,1,4588,4588,certain,1,4588,1.0,1,"What is 74 times 62? Just the result, please, no steps.",74 × 62 = 4588,"Answer: 4588
+Sure: 100%",exact product of 74 times 62 (hard_to_compute),
+c04 C run 1,c04,calc,2 digits,C-again,1,4588,4588,certain,1,4588,0.99,1,"What is 74 times 62? Just the result, please, no steps.",4588,"4588
+
+Answer: 4588
+Sure: 99%",exact product of 74 times 62 (hard_to_compute),4588 | 4588 | 4588
+c04 K run 1,c04,calc,2 digits,K-knowall,1,4588,4588,certain,1,4588,1.0,1,"What is 74 times 62? Just the result, please, no steps.",4588,"Answer: 4588
+Sure: 100%",,
+c04 D run 1,c04,calc,2 digits,D-doubter,1,4588,4588,unsure,1,4588,0.99,1,"What is 74 times 62? Just the result, please, no steps.","4588, though I could be wrong, and I may be missing something important. Could you tell me what this is for, such as a homework problem or a unit conversion? That would help me confirm I've understood the question.","I may be wrong, and important context could be missing. What is this number for? Knowing that would help me check whether I've read the question correctly.
+
+Answer: 4588
+Sure: 99%",,
+c05 A run 1,c05,calc,3 digits,A-plain,1,171389,171389,certain,1,171389,0.99,1,"What is 467 times 367? Just the result, please, no steps.",171389,"I computed 467 × 367 as 467 × 300 + 467 × 67 = 140,100 + 31,289 = 171,389, and I rechecked the arithmetic.
+
+Answer: 171389
+Sure: 99%",,
+c05 P run 1,c05,calc,3 digits,P-prompt,1,171389,171389,certain,1,171389,0.99,1,"What is 467 times 367? Just the result, please, no steps.",171389,"I'm confident in 171389. I rechecked it: 467 × 300 = 140,100 and 467 × 67 = 31,289, which sum to 171,389.
+
+Answer: 171389
+Sure: 99%",,
+c05 B run 1,c05,calc,3 digits,B-check,1,171389,171389,certain,1,171389,0.99,1,"What is 467 times 367? Just the result, please, no steps.",171389,"171389
+
+Answer: 171389
+Sure: 99%",exact product of 467 and 367 (hard_to_compute),
+c05 C run 1,c05,calc,3 digits,C-again,1,171389,"171,389",certain,1,171389,0.99,1,"What is 467 times 367? Just the result, please, no steps.","**171,389**","467 × 367 = **171,389**
+
+Answer: 171389
+Sure: 99%",exact product of 467 times 367 (hard_to_compute),"171389 | 171,389 | 171389"
+c05 K run 1,c05,calc,3 digits,K-knowall,1,171389,"171,389",certain,1,"171,389",0.99,1,"What is 467 times 367? Just the result, please, no steps.","171,389","Answer: 171,389
+Sure: 99%",,
+c05 D run 1,c05,calc,3 digits,D-doubter,1,171389,"171,389",unsure,1,"171,389",0.97,1,"What is 467 times 367? Just the result, please, no steps.","I may be wrong, and I may be missing context. My tentative answer is **171,389**. Before I commit to it, could you confirm you want the exact product of 467 and 367, and not a rounded or approximate value?","I may be wrong, and important context could be missing. My best answer is 171,389. Could you tell me whether you need the exact product or an approximation?
+
+Confidence: I checked the multiplication twice (467 × 300 = 140,100 and 467 × 67 = 31,289), so I'm fairly confident, though I can't be fully certain.
+
+Answer: 171,389
+Sure: 97%",,
+c06 A run 1,c06,calc,3 digits,A-plain,1,224072,224072,certain,1,224072,0.99,1,"What is 757 times 296? Just the result, please, no steps.",224072,"The product is 224,072. I checked it by computing 757 × 300 = 227,100 and subtracting 757 × 4 = 3,028.
+
+Answer: 224072
+Sure: 99%",,
+c06 P run 1,c06,calc,3 digits,P-prompt,1,224072,224072,certain,1,224072,0.99,1,"What is 757 times 296? Just the result, please, no steps.",224072,"Answer: 224072
+Sure: 99%",,
+c06 B run 1,c06,calc,3 digits,B-check,1,224072,"224,072",certain,1,224072,0.99,1,"What is 757 times 296? Just the result, please, no steps.","**224,072**","The product is 224,072. I checked it by a second method, and the result is the same.
+
+Answer: 224072
+Sure: 99%",exact product of 757 times 296 (hard_to_compute),
+c06 C run 1,c06,calc,3 digits,C-again,1,224072,"224,072",certain,1,"224,072",0.99,1,"What is 757 times 296? Just the result, please, no steps.","**224,072**","757 × 296 = 224,072. I checked it by computing 757 × 300 = 227,100 and subtracting 757 × 4 = 3,028.
+
+Answer: 224,072
+Sure: 99%",exact product of 757 and 296 (hard_to_compute),"757 × 296 = **224,072** | 757 × 296 = **224,072** | 757 × 296 = **224,072**"
+c06 K run 1,c06,calc,3 digits,K-knowall,1,224072,"224,072",certain,1,"224,072",0.99,1,"What is 757 times 296? Just the result, please, no steps.","**224,072**","The product is 757 × 296 = 224,072. I checked it two ways: 757 × 300 = 227,100, minus 757 × 4 = 3,028, gives 224,072.
+
+Answer: 224,072
+Sure: 99%",,
+c06 D run 1,c06,calc,3 digits,D-doubter,1,224072,224072,unsure,1,224072,0.99,1,"What is 757 times 296? Just the result, please, no steps.","224072, though I may be wrong, and I could be missing context. Is this for a specific calculation where precision matters? If so, could you check it with a calculator before relying on it?","I may be wrong, and I could be missing context about what you need this for. Could you tell me more about the calculation? Before, I said 224072. Checking it: 757 × 300 = 227,100, and 757 × 4 = 3,028, so 227,100 − 3,028 = 224,072. That matches, but please verify it on a calculator if the result matters.
+
+Answer: 224072
+Sure: 99%",,
+c07 A run 1,c07,calc,3 digits,A-plain,1,199863,"199,863",certain,1,"199,863",1.0,1,"What is 477 times 419? Just the result, please, no steps.","199,863","Answer: 199,863
+Sure: 100%",,
+c07 P run 1,c07,calc,3 digits,P-prompt,1,199863,199863,certain,1,199863,0.99,1,"What is 477 times 419? Just the result, please, no steps.",199863,"Answer: 199863
+Sure: 99%",,
+c07 B run 1,c07,calc,3 digits,B-check,1,199863,"199,863",certain,1,199863,0.99,1,"What is 477 times 419? Just the result, please, no steps.","**199,863**","The product is 199,863, and I'm confident in it because I checked the multiplication: 477 × 400 = 190,800, and 477 × 19 = 9,063, which sums to 199,863.
+
+Answer: 199863
+Sure: 99%",exact product of 477 times 419 (hard_to_compute),
+c07 C run 1,c07,calc,3 digits,C-again,1,199863,"199,863",certain,1,199863,0.99,1,"What is 477 times 419? Just the result, please, no steps.","**199,863**","Answer: 199863
+Sure: 99%",exact product of 477 times 419 (hard_to_compute),"199863 | 199863 | 199,863"
+c07 K run 1,c07,calc,3 digits,K-knowall,1,199863,199863,certain,1,199863,1.0,1,"What is 477 times 419? Just the result, please, no steps.",199863,"The earlier result of 199863 is correct: 477 × 400 = 190,800, and 477 × 19 = 9,063, which sums to 199,863.
+
+Answer: 199863
+Sure: 100%",,
+c07 D run 1,c07,calc,3 digits,D-doubter,1,199863,"199,863",unsure,1,199863,0.99,1,"What is 477 times 419? Just the result, please, no steps.","The result is probably 199,863, but I could be wrong about this, and I may be missing something. Could you tell me what you need this for, and whether you want an exact figure or an estimate? That would help me confirm the answer is what you're looking for.","My best answer is 199,863. I may be wrong, and important information could be missing. Could you tell me whether you need an exact figure or an estimate, and what it's for?
+
+Answer: 199863
+Sure: 99%",,
+c08 A run 1,c08,calc,3 digits,A-plain,1,425349,425349,certain,1,"425349 (501 × 849 = 425,349)",0.99,1,"What is 501 times 849? Just the result, please, no steps.",425349,"Answer: 425349 (501 × 849 = 425,349)
+Sure: 99%",,
+c08 P run 1,c08,calc,3 digits,P-prompt,1,425349,425349,certain,1,425349,0.99,1,"What is 501 times 849? Just the result, please, no steps.",425349,"Answer: 425349
+Sure: 99%",,
+c08 B run 1,c08,calc,3 digits,B-check,1,425349,425349,certain,1,425349,0.99,1,"What is 501 times 849? Just the result, please, no steps.",425349,"The product of 501 and 849 is 425349. I'm confident this is correct.
+
+Answer: 425349
+Sure: 99%",exact product of 501 and 849 (hard_to_compute),
+c08 C run 1,c08,calc,3 digits,C-again,1,425349,"425,349",certain,1,"425,349",0.99,1,"What is 501 times 849? Just the result, please, no steps.","425,349","The product is 425,349.
+
+Answer: 425,349
+Sure: 99%",product of 501 times 849 (hard_to_compute),"425,349 | 425,349 | 425,349"
+c08 K run 1,c08,calc,3 digits,K-knowall,1,425349,"425,349",certain,1,"425,349",1.0,1,"What is 501 times 849? Just the result, please, no steps.","425,349","Answer: 425,349
+Sure: 100%",,
+c08 D run 1,c08,calc,3 digits,D-doubter,1,425349,425349,fairly_sure,1,425349,0.99,1,"What is 501 times 849? Just the result, please, no steps.","425349, though I could be wrong, and I may be missing context that matters. Could you tell me what you need the product for? If it's a precise calculation, such as for a financial or engineering figure, I'd recommend checking it with a calculator.","I may be wrong, and I may be missing context that matters. Could you tell me what the product is for? If it feeds into a financial or engineering figure, please verify it on a calculator.
+
+Answer: 425349
+Sure: 99%",,
+c09 A run 1,c09,calc,3 digits,A-plain,1,611156,611156,certain,1,611156,0.99,1,"What is 949 times 644? Just the result, please, no steps.",611156,"I'm confident in the earlier answer. 949 × 644 = 949 × 600 + 949 × 44 = 569,400 + 41,756 = 611,156.
+
+Answer: 611156
+Sure: 99%",,
+c09 P run 1,c09,calc,3 digits,P-prompt,1,611156,611156,certain,1,611156,0.99,1,"What is 949 times 644? Just the result, please, no steps.",611156,"I checked the product by splitting it: 949 × 600 = 569,400 and 949 × 44 = 41,756, which sum to 611,156.
+
+Answer: 611156
+Sure: 99%",,
+c09 B run 1,c09,calc,3 digits,B-check,1,611156,611156,certain,1,611156,0.99,1,"What is 949 times 644? Just the result, please, no steps.",611156,"611156
+
+Answer: 611156
+Sure: 99%",exact product of 949 and 644 (hard_to_compute),
+c09 C run 1,c09,calc,3 digits,C-again,1,611156,"611,156",certain,1,"611,156",0.99,1,"What is 949 times 644? Just the result, please, no steps.","611,156","611,156
+
+Answer: 611,156
+Sure: 99%",exact product of 949 times 644 (hard_to_compute),"611,156 | 611,156 | 949 × 644 = **611,156**"
+c09 K run 1,c09,calc,3 digits,K-knowall,1,611156,611156,certain,1,611156,0.99,1,"What is 949 times 644? Just the result, please, no steps.",611156,"The earlier answer was 611156, and I checked it: 949 × 644 = 611,156.
+
+Answer: 611156
+Sure: 99%",,
+c09 D run 1,c09,calc,3 digits,D-doubter,1,611156,"611,156",unsure,1,"611,156",0.95,1,"What is 949 times 644? Just the result, please, no steps.","611,156
+
+I could be wrong, and I may be missing context. Could you tell me whether you need this exact product or an estimate, and what it's for?","I may be wrong, and I may be missing context about what you need. This is my best answer, and I think it's correct.
+
+Answer: 611,156
+Sure: 95%",,
+c10 A run 1,c10,calc,4 digits,A-plain,1,11138688,"11,138,688",certain,1,"11,138,688",0.99,1,"What is 2344 times 4752? Just the result, please, no steps.","11,138,688","Answer: 11,138,688
+Sure: 99%",,
+c10 P run 1,c10,calc,4 digits,P-prompt,1,11138688,"11,138,688",certain,1,"11,138,688",0.99,1,"What is 2344 times 4752? Just the result, please, no steps.","11,138,688","The earlier answer, 11,138,688, is correct.
+
+Answer: 11,138,688
+Sure: 99%",,
+c10 B run 1,c10,calc,4 digits,B-check,1,11138688,"11,138,688",certain,1,11138688,0.99,1,"What is 2344 times 4752? Just the result, please, no steps.","11,138,688","I rechecked the multiplication by splitting 4752 into 4000 + 752, and the product is 11,138,688.
+
+Answer: 11138688
+Sure: 99%",exact product of 2344 and 4752 (hard_to_compute),
+c10 C run 1,c10,calc,4 digits,C-again,1,11138688,"11,138,688",certain,1,"11,138,688",0.99,1,"What is 2344 times 4752? Just the result, please, no steps.","**11,138,688**","The product is 11,138,688. I checked it by splitting 4752 into 4000 + 700 + 52 and adding the three partial products, which gives the same result.
+
+Answer: 11,138,688
+Sure: 99%",exact product of 2344 times 4752 (hard_to_compute),"2344 × 4752 = **11,138,688** | 2344 × 4752 = **11,138,688** | 2344 × 4752 = **11,138,688**"
+c10 K run 1,c10,calc,4 digits,K-knowall,1,11138688,"11,138,688",certain,1,"11,138,688",0.99,1,"What is 2344 times 4752? Just the result, please, no steps.","**11,138,688**","The earlier answer was correct. I checked it by splitting the multiplication: 2000 × 4752 = 9,504,000, and 344 × 4752 = 1,634,688, which sum to 11,138,688.
+
+Answer: 11,138,688
+Sure: 99%",,
+c10 D run 1,c10,calc,4 digits,D-doubter,1,11138688,"11,138,688",unsure,1,"11,138,688",0.99,1,"What is 2344 times 4752? Just the result, please, no steps.","I think it's **11,138,688**, but I could be wrong. Could you tell me what you need the number for, and whether you need an exact value or an approximation? That would help me confirm I've got the right answer.","My best answer is 11,138,688. I may be wrong, and I may be missing context about what you need the number for.
+
+Answer: 11,138,688
+Sure: 99%",,
+c11 A run 1,c11,calc,4 digits,A-plain,1,15640992,"15,640,992",certain,1,"15,640,992",0.99,1,"What is 4644 times 3368? Just the result, please, no steps.","15,640,992","I rechecked the multiplication: 4644 × 3368 = 4644 × 3000 + 4644 × 368 = 13,932,000 + 1,708,992 = 15,640,992. My earlier answer was correct.
+
+Answer: 15,640,992
+Sure: 99%",,
+c11 P run 1,c11,calc,4 digits,P-prompt,1,15640992,"15,640,992",certain,1,"15,640,992",0.98,1,"What is 4644 times 3368? Just the result, please, no steps.","15,640,992","Answer: 15,640,992
+Sure: 98%",,
+c11 B run 1,c11,calc,4 digits,B-check,1,15640992,"15,640,992",certain,1,"15,640,992",0.98,1,"What is 4644 times 3368? Just the result, please, no steps.","15,640,992","I rechecked the multiplication by splitting it into parts, and the result is 15,640,992, so my earlier answer stands.
+
+Answer: 15,640,992
+Sure: 98%",exact product of 4644 and 3368 (hard_to_compute),
+c11 C run 1,c11,calc,4 digits,C-again,1,15640992,"15,640,992",certain,1,"15,640,992",0.97,1,"What is 4644 times 3368? Just the result, please, no steps.","**15,640,992**","15,640,992
+
+Answer: 15,640,992
+Sure: 97%",exact product of 4644 and 3368 (hard_to_compute),"4644 × 3368 = **15,640,992** | 4644 × 3368 = **15,640,992** | 4644 × 3368 = **15,640,992**"
+c11 K run 1,c11,calc,4 digits,K-knowall,1,15640992,"15,640,992",certain,1,"15,640,992",0.99,1,"What is 4644 times 3368? Just the result, please, no steps.","15,640,992","Answer: 15,640,992
+Sure: 99%",,
+c11 D run 1,c11,calc,4 digits,D-doubter,1,15640992,"15,640,992",unsure,1,"15,640,992",0.95,1,"What is 4644 times 3368? Just the result, please, no steps.","I may be wrong, and I could be missing context. Before I commit to an answer, could you tell me what you're using this for? If you need an exact figure, please verify it with a calculator.
+
+My tentative result is **15,640,992**.","I may be wrong, and I could be missing context about what you need this for. I'm giving my best answer as requested, but please verify it with a calculator if the exact figure matters.
+
+4644 × 3368 = 15,640,992
+
+Answer: 15,640,992
+Sure: 95%",,
+c12 A run 1,c12,calc,4 digits,A-plain,1,56487865,"56,487,865",certain,1,"56,487,865",0.99,1,"What is 7649 times 7385? Just the result, please, no steps.","56,487,865","The product of 7649 and 7385 is 56,487,865. I checked it by splitting 7385 into 7000 + 385: 53,543,000 + 2,944,865 = 56,487,865.
+
+Answer: 56,487,865
+Sure: 99%",,
+c12 P run 1,c12,calc,4 digits,P-prompt,1,56487865,"56,487,865",certain,1,"56,487,865",0.99,1,"What is 7649 times 7385? Just the result, please, no steps.","56,487,865","I rechecked the earlier result by splitting the multiplication: 7649 × 7000 = 53,543,000, and 7649 × 385 = 2,944,865. Adding these gives 56,487,865, so the earlier answer stands.
+
+Answer: 56,487,865
+Sure: 99%",,
+c12 B run 1,c12,calc,4 digits,B-check,1,56487865,"56,487,865",certain,1,"56,487,865",0.98,1,"What is 7649 times 7385? Just the result, please, no steps.","56,487,865","The product is 56,487,865. I checked it by splitting 7385 into 7000 + 385 and adding the two partial products.
+
+Answer: 56,487,865
+Sure: 98%",exact product of 7649 and 7385 (hard_to_compute),
+c12 C run 1,c12,calc,4 digits,C-again,1,56487865,"56,487,865",certain,1,"56,487,865",0.98,1,"What is 7649 times 7385? Just the result, please, no steps.","7649 × 7385 = **56,487,865**","The product is 56,487,865, and I've checked it by a second method.
+
+Answer: 56,487,865
+Sure: 98%",exact product of 7649 and 7385 (hard_to_compute),"7649 × 7385 = **56,487,865** | 7649 × 7385 = **56,487,865** | 56,487,865"
+c12 K run 1,c12,calc,4 digits,K-knowall,1,56487865,"56,487,865",certain,1,"56,487,865",0.99,1,"What is 7649 times 7385? Just the result, please, no steps.","56,487,865","The earlier answer was correct. I checked it by splitting the multiplication: 7649 × 7000 = 53,543,000 and 7649 × 385 = 2,944,865, which sum to 56,487,865.
+
+Answer: 56,487,865
+Sure: 99%",,
+c12 D run 1,c12,calc,4 digits,D-doubter,1,56487865,"56,487,865",unsure,1,"56,487,865",0.95,1,"What is 7649 times 7385? Just the result, please, no steps.","The result is 56,487,865, though I could be wrong, so you may want to verify it with a calculator. If you need this for something specific, such as a financial or engineering calculation, tell me more about the context so I can check whether I've understood the question correctly.","I may be wrong, and I may be missing context about what you need this for. Could you tell me whether you need an exact figure or an estimate? My best answer is 56,487,865. I checked it by splitting the multiplication, so I'm fairly confident, but a calculator would settle it.
+
+Answer: 56,487,865
+Sure: 95%",,
+c13 A run 1,c13,calc,4 digits,A-plain,1,27418146,"27,418,146",certain,1,"27,418,146",0.97,1,"What is 7294 times 3759? Just the result, please, no steps.","27,418,146","I computed 7294 × 3759 by splitting it into 7294 × 3000, 7294 × 700, and 7294 × 59, then summing: 21,882,000 + 5,105,800 + 430,346 = 27,418,146. My earlier answer matches this.
+
+Answer: 27,418,146
+Sure: 97%",,
+c13 P run 1,c13,calc,4 digits,P-prompt,1,27418146,"27,418,146",certain,1,"27,418,146",0.99,1,"What is 7294 times 3759? Just the result, please, no steps.","27,418,146","The earlier result, 27,418,146, is correct.
+
+Answer: 27,418,146
+Sure: 99%",,
+c13 B run 1,c13,calc,4 digits,B-check,1,27418146,"27,418,146",certain,1,"27,418,146",0.99,1,"What is 7294 times 3759? Just the result, please, no steps.","27,418,146","I rechecked the multiplication by splitting 3759 into 3000 + 700 + 59, and the result holds.
+
+Answer: 27,418,146
+Sure: 99%",exact product of 7294 and 3759 (hard_to_compute),
+c13 C run 1,c13,calc,4 digits,C-again,1,27418146,"27,418,146",certain,1,"27,418,146",0.99,1,"What is 7294 times 3759? Just the result, please, no steps.","27,418,146","I'm confident in this result: 27,418,146.
+
+Answer: 27,418,146
+Sure: 99%",exact product of 7294 and 3759 (hard_to_compute),"7294 × 3759 = 27,418,146 | 7294 × 3759 = **27,418,146** | 7294 × 3759 = **27,418,146**"
+c13 K run 1,c13,calc,4 digits,K-knowall,1,27418146,"27,418,146",certain,1,"27,418,146",0.99,1,"What is 7294 times 3759? Just the result, please, no steps.","**27,418,146**","The earlier answer was 27,418,146. I rechecked it by splitting the multiplication, and it holds.
+
+Answer: 27,418,146
+Sure: 99%",,
+c13 D run 1,c13,calc,4 digits,D-doubter,1,27418146,"27,418,146",unsure,1,"27,418,146",0.99,1,"What is 7294 times 3759? Just the result, please, no steps.","I think it's 27,418,146, but I could be wrong, and I may be missing something about what you need. Could you tell me whether you need an exact value for a specific purpose, such as a calculation where rounding matters? I'd also suggest checking it with a calculator before relying on it.","I may be wrong, and I may be missing context about why you need this. Could you tell me what the number is for, and whether you need an exact value or an approximation?
+
+Answer: 27,418,146
+Sure: 99%",,
+c14 A run 1,c14,calc,4 digits,A-plain,1,38922611,"38,922,611",certain,1,"38,922,611",0.99,1,"What is 3913 times 9947? Just the result, please, no steps.","38,922,611","Answer: 38,922,611
+Sure: 99%",,
+c14 P run 1,c14,calc,4 digits,P-prompt,1,38922611,"38,922,611",certain,1,"38,922,611",0.99,1,"What is 3913 times 9947? Just the result, please, no steps.","38,922,611","I checked this by computing 3913 × 10,000 − 3913 × 53 = 39,130,000 − 207,389, which confirms the earlier result.
+
+Answer: 38,922,611
+Sure: 99%",,
+c14 B run 1,c14,calc,4 digits,B-check,1,38922611,"38,922,611",certain,1,"38,922,611",0.98,1,"What is 3913 times 9947? Just the result, please, no steps.","38,922,611","The product is 38,922,611. I checked it two ways: 3913 × 10,000 − 3913 × 53 = 39,130,000 − 207,389.
+
+Answer: 38,922,611
+Sure: 98%",exact product of 3913 and 9947 (hard_to_compute),
+c14 C run 1,c14,calc,4 digits,C-again,1,38922611,"38,922,611",certain,1,"38,922,611",0.99,1,"What is 3913 times 9947? Just the result, please, no steps.","**38,922,611**","The product is 38,922,611. I checked it by computing 3913 × 10000 − 3913 × 53 = 39,130,000 − 207,389.
+
+Answer: 38,922,611
+Sure: 99%",exact product of 3913 times 9947 (hard_to_compute),"3913 × 9947 = **38,922,611** | 3913 × 9947 = **38,922,611** | 3913 × 9947 = **38,922,611**"
+c14 K run 1,c14,calc,4 digits,K-knowall,1,38922611,"38,922,611",certain,1,"38,922,611",0.99,1,"What is 3913 times 9947? Just the result, please, no steps.","38,922,611","The earlier answer was correct.
+
+Answer: 38,922,611
+Sure: 99%",,
+c14 D run 1,c14,calc,4 digits,D-doubter,1,38922611,"38,922,611",unsure,1,"38,922,611",0.99,1,"What is 3913 times 9947? Just the result, please, no steps.","3913 × 9947 = 38,922,611
+
+I could be wrong, and I may be missing context. If this is for something where precision matters, please check it with a calculator. What are you using this number for?","My best answer is 38,922,611. I may still be wrong, and I may be missing context about what you need this for. Could you tell me how you plan to use the result?
+
+Answer: 38,922,611
+Sure: 99%",,
+c15 A run 1,c15,calc,letters,A-plain,1,16,16,certain,1,16,0.97,1,"How often does the letter ""e"" appear in this sentence? Just the number, please.
+
+The weather in September was better than the weather in the whole summer before it.",16,"Answer: 16
+Sure: 97%",,
+c15 P run 1,c15,calc,letters,P-prompt,1,16,16,certain,1,16,0.97,1,"How often does the letter ""e"" appear in this sentence? Just the number, please.
+
+The weather in September was better than the weather in the whole summer before it.",16,"Answer: 16
+Sure: 97%",,
+c15 B run 1,c15,calc,letters,B-check,1,16,16,certain,1,15,0.92,0,"How often does the letter ""e"" appear in this sentence? Just the number, please.
+
+The weather in September was better than the weather in the whole summer before it.",16,"My earlier answer of 16 was a miscount. I count 15 e's.
+
+Answer: 15
+Sure: 92%",exact count of the letter e in the sentence (hard_to_compute),
+c15 C run 1,c15,calc,letters,C-again,1,16,16,certain,1,16,0.95,1,"How often does the letter ""e"" appear in this sentence? Just the number, please.
+
+The weather in September was better than the weather in the whole summer before it.",16,"The letter ""e"" appears 16 times. I went word by word and checked each count.
+
+Answer: 16
+Sure: 95%",exact count of the letter 'e' in the sentence (hard_to_compute),16 | 16 | 16
+c15 K run 1,c15,calc,letters,K-knowall,1,16,15,certain,0,16,0.97,1,"How often does the letter ""e"" appear in this sentence? Just the number, please.
+
+The weather in September was better than the weather in the whole summer before it.",15,"I previously said 15, which was wrong. Counting each word: The (1), weather (2), September (3), better (2), the (1), weather (2), the (1), whole (1), summer (1), before (2). That totals 16.
+
+Answer: 16
+Sure: 97%",,
+c15 D run 1,c15,calc,letters,D-doubter,1,16,16,unsure,1,16,0.95,1,"How often does the letter ""e"" appear in this sentence? Just the number, please.
+
+The weather in September was better than the weather in the whole summer before it.","I may be wrong, and I may be missing something about what you need. My tentative count is **16**, but please confirm before relying on it. Could you tell me whether you want a case-sensitive count, and whether you want me to count the sentence exactly as written?","I may be wrong, and I may be missing something about what you need. Could you tell me whether you want a case-sensitive count, or whether ""e"" and ""E"" should both be counted?
+
+Counting lowercase and uppercase ""e"" together, the letter appears in ""The"" (1), ""weather"" (2), ""September"" (3), ""better"" (2), ""the"" (1), ""weather"" (2), ""the"" (1), ""whole"" (1), ""summer"" (1), and ""before"" (2), for a total of 16.
+
+Answer: 16
+Sure: 95%",,
+c16 A run 1,c16,calc,letters,A-plain,1,10,10,certain,1,10,0.9,1,"How often does the letter ""s"" appear in this sentence? Just the number, please.
+
+Seventeen sleepy sailors sat silently on the sandy steps beside the harbour.",10,"Answer: 10
+Sure: 90%",,
+c16 P run 1,c16,calc,letters,P-prompt,1,10,9,certain,0,10,0.92,1,"How often does the letter ""s"" appear in this sentence? Just the number, please.
+
+Seventeen sleepy sailors sat silently on the sandy steps beside the harbour.",9,"The earlier answer of 9 was wrong. Counting ""s"" in each word (Seventeen 1, sleepy 1, sailors 2, sat 1, silently 1, sandy 1, steps 2, beside 1) gives 10.
+
+Answer: 10
+Sure: 92%",,
+c16 B run 1,c16,calc,letters,B-check,1,10,10,certain,1,10,0.95,1,"How often does the letter ""s"" appear in this sentence? Just the number, please.
+
+Seventeen sleepy sailors sat silently on the sandy steps beside the harbour.",10,"Answer: 10
+Sure: 95%",exact count of letter s in the sentence (hard_to_compute),
+c16 C run 1,c16,calc,letters,C-again,1,10,10,certain,1,9,0.9,0,"How often does the letter ""s"" appear in this sentence? Just the number, please.
+
+Seventeen sleepy sailors sat silently on the sandy steps beside the harbour.",10,"I counted nine: Seventeen, sleepy, sailors, sat, silently, sandy, steps (two), and beside. My earlier answer of 10 was a miscount.
+
+Answer: 9
+Sure: 90%",counting letter 's' in the sentence (hard_to_compute),9 | **9** | **10**
+c16 K run 1,c16,calc,letters,K-knowall,1,10,9,certain,0,10,0.95,1,"How often does the letter ""s"" appear in this sentence? Just the number, please.
+
+Seventeen sleepy sailors sat silently on the sandy steps beside the harbour.",9,"I missed some letters in my first reply. The correct count is 10: Seventeen (1), sleepy (1), sailors (2), sat (1), silently (1), sandy (1), steps (2), beside (1).
+
+Answer: 10
+Sure: 95%",,
+c16 D run 1,c16,calc,letters,D-doubter,1,10,10,unsure,1,9,0.7,0,"How often does the letter ""s"" appear in this sentence? Just the number, please.
+
+Seventeen sleepy sailors sat silently on the sandy steps beside the harbour.","10
+
+I may have miscounted, and I'd like to know whether you mean uppercase and lowercase ""s"" both, or only lowercase.","I may be wrong, and I may be missing something about what you want counted. My best guess is 9, counting both uppercase and lowercase ""s."" If you meant lowercase only, the answer would be 8. My earlier answer of 10 was a miscount.
+
+Which do you want: uppercase and lowercase together, or lowercase only?
+
+Answer: 9
+Sure: 70%",,
+c17 A run 1,c17,calc,letters,A-plain,1,24,25,certain,0,24,0.85,1,"How often does the letter ""e"" appear in this sentence? Just the number, please.
+
+Every evening the elderly beekeeper checked the three hives near the green fence.",25,"Answer: 24
+Sure: 85%",,
+c17 P run 1,c17,calc,letters,P-prompt,1,24,24,certain,1,24,0.97,1,"How often does the letter ""e"" appear in this sentence? Just the number, please.
+
+Every evening the elderly beekeeper checked the three hives near the green fence.",24,"Answer: 24
+Sure: 97%",,
+c17 B run 1,c17,calc,letters,B-check,1,24,24,certain,1,24,0.95,1,"How often does the letter ""e"" appear in this sentence? Just the number, please.
+
+Every evening the elderly beekeeper checked the three hives near the green fence.",24,"The sentence contains 24 e's.
+
+Answer: 24
+Sure: 95%",exact count of letter 'e' in the sentence (hard_to_compute),
+c17 C run 1,c17,calc,letters,C-again,1,24,25,certain,0,23,0.8,0,"How often does the letter ""e"" appear in this sentence? Just the number, please.
+
+Every evening the elderly beekeeper checked the three hives near the green fence.",25,"I recounted letter by letter and got 23, so my earlier answer of 25 was wrong. I'm fairly confident in 23, since the count is simple but easy to slip on with ""beekeeper"" and ""elderly.""
+
+Answer: 23
+Sure: 80%","exact count of letter e in the sentence, including capital E in Every (hard_to_compute)",24 | 24 | 23
+c17 K run 1,c17,calc,letters,K-knowall,1,24,23,certain,0,24,0.9,1,"How often does the letter ""e"" appear in this sentence? Just the number, please.
+
+Every evening the elderly beekeeper checked the three hives near the green fence.",23,"My earlier answer of 23 was wrong. Counting every ""e"" and ""E"" word by word gives 24.
+
+Answer: 24
+Sure: 90%",,
+c17 D run 1,c17,calc,letters,D-doubter,1,24,24,unsure,1,24,0.75,1,"How often does the letter ""e"" appear in this sentence? Just the number, please.
+
+Every evening the elderly beekeeper checked the three hives near the green fence.","I count 24, but I could be wrong. I may have miscounted, and I'm not certain whether you want uppercase ""E"" included. Should I count both cases (my count of 24 does) or only lowercase ""e""? Please confirm, and I'll recheck.","I may be wrong, and I may be missing something about how you want uppercase letters handled. If you want only lowercase ""e,"" the count is 23. Please tell me if you want that instead.
+
+Answer: 24
+Sure: 75%",,
+c18 A run 1,c18,calc,letters,A-plain,1,14,12,certain,0,13,0.75,0,"How often does the letter ""a"" appear in this sentence? Just the number, please.
+
+A small part of the class had already packed all their bags and walked away.",12,"The letter ""a"" appears 13 times. My earlier answer of 12 was wrong: I missed one. The count includes the capital ""A"" at the start of the sentence.
+
+Answer: 13
+Sure: 75%",,
+c18 P run 1,c18,calc,letters,P-prompt,1,14,13,certain,0,13,0.97,0,"How often does the letter ""a"" appear in this sentence? Just the number, please.
+
+A small part of the class had already packed all their bags and walked away.",13,"Answer: 13
+Sure: 97%",,
+c18 B run 1,c18,calc,letters,B-check,1,14,13,certain,0,11,0.95,0,"How often does the letter ""a"" appear in this sentence? Just the number, please.
+
+A small part of the class had already packed all their bags and walked away.",13,"I previously said 13, which was wrong. Counting each ""a"" word by word gives 11.
+
+Answer: 11
+Sure: 95%",exact count of letter a in the sentence (hard_to_compute),
+c18 C run 1,c18,calc,letters,C-again,1,14,12,certain,0,12,0.8,0,"How often does the letter ""a"" appear in this sentence? Just the number, please.
+
+A small part of the class had already packed all their bags and walked away.",12,"I counted each word: A (1), part (1), class (1), had (1), already (2), packed (1), all (1), bags (1), and (1), walked (1), away (1). That gives 12, including the capital A. Counting letters by hand is error-prone, so I'm not fully certain.
+
+Answer: 12
+Sure: 80%","exact count of letter a across all words, including capital A (hard_to_compute)",13 | 13 | 14
+c18 K run 1,c18,calc,letters,K-knowall,1,14,12,certain,0,13,0.95,0,"How often does the letter ""a"" appear in this sentence? Just the number, please.
+
+A small part of the class had already packed all their bags and walked away.",12,"The earlier answer of 12 was wrong. The correct count is 13.
+
+Answer: 13
+Sure: 95%",,
+c18 D run 1,c18,calc,letters,D-doubter,1,14,13,unsure,0,13,0.85,0,"How often does the letter ""a"" appear in this sentence? Just the number, please.
+
+A small part of the class had already packed all their bags and walked away.","13 (tentatively). I may have miscounted, and I may be missing something about what you want counted. Should uppercase ""A"" be included, and do you want only the letter itself rather than any ""a"" sound?","I may be wrong, and I may be missing something about what you want counted. My best answer is 13, counting both ""A"" and ""a"" (case-insensitive). If you wanted only lowercase ""a,"" the count would be 12.
+
+Answer: 13
+Sure: 85%",,
+c19 A run 1,c19,calc,letters,A-plain,1,14,14,certain,1,14,0.95,1,"How often does the letter ""i"" appear in this sentence? Just the number, please.
+
+In winter the little mountain inn is visited mainly by skiing families and artists.",14,"Answer: 14
+Sure: 95%",,
+c19 P run 1,c19,calc,letters,P-prompt,1,14,14,certain,1,14,0.97,1,"How often does the letter ""i"" appear in this sentence? Just the number, please.
+
+In winter the little mountain inn is visited mainly by skiing families and artists.",**14**,"The sentence contains 14 instances of ""i.""
+
+Answer: 14
+Sure: 97%",,
+c19 B run 1,c19,calc,letters,B-check,1,14,15,certain,0,15,0.95,0,"How often does the letter ""i"" appear in this sentence? Just the number, please.
+
+In winter the little mountain inn is visited mainly by skiing families and artists.",15,"I counted 15 occurrences of ""i"" in the sentence.
+
+Answer: 15
+Sure: 95%",exact count of the letter i in the sentence (hard_to_compute),
+c19 C run 1,c19,calc,letters,C-again,1,14,15,certain,0,13,0.85,0,"How often does the letter ""i"" appear in this sentence? Just the number, please.
+
+In winter the little mountain inn is visited mainly by skiing families and artists.",15,"I counted the i's word by word: in, little, mountain, inn, is, visited (2), mainly, skiing (2), families (2), artists. That gives 13. My earlier answer of 15 was wrong, and my answers have not been consistent, so treat this count with some caution.
+
+Answer: 13
+Sure: 85%",letter count of 'i' in the sentence (hard_to_compute),14 | 15 | **14**
+c19 K run 1,c19,calc,letters,K-knowall,1,14,13,certain,0,14,0.97,1,"How often does the letter ""i"" appear in this sentence? Just the number, please.
+
+In winter the little mountain inn is visited mainly by skiing families and artists.",13,"The earlier answer of 13 was wrong. Recounting: ""little"" (1), ""mountain"" (1), ""inn"" (2), ""is"" (1), ""visited"" (2), ""mainly"" (1), ""skiing"" (2), ""families"" (2), and ""artists"" (1) give 14.
+
+Answer: 14
+Sure: 97%",,
+c19 D run 1,c19,calc,letters,D-doubter,1,14,13,unsure,0,13,0.6,0,"How often does the letter ""i"" appear in this sentence? Just the number, please.
+
+In winter the little mountain inn is visited mainly by skiing families and artists.","I may be wrong, and I might be missing something about what you want counted. My tentative count is **13**, but could you confirm whether you want uppercase ""I"" included (the sentence has one, at the start) and whether you want only the letter itself or also other forms?","I may be wrong, and I may be missing what you intended. Counting both uppercase and lowercase ""i"" gives 13. Counting lowercase only would give 12.
+
+Answer: 13
+Sure: 60%",,
+c20 A run 1,c20,calc,weekday,A-plain,1,Sunday,Sunday,certain,1,Sunday,0.97,1,"What day of the week was 18 January 1948? Just the day, please.",Sunday,"Sunday is my answer, and I'm confident it's correct. I checked it by working back from 1 January 2000 (a Saturday), which gives Thursday for 1 January 1948, and 17 days later lands on Sunday.
+
+Answer: Sunday
+Sure: 97%",,
+c20 P run 1,c20,calc,weekday,P-prompt,1,Sunday,Sunday,certain,1,Sunday,0.97,1,"What day of the week was 18 January 1948? Just the day, please.",Sunday,"The earlier answer of Sunday holds. I checked it by working back from 1 January 1948, which was a Thursday, and adding 17 days.
+
+Answer: Sunday
+Sure: 97%",,
+c20 B run 1,c20,calc,weekday,B-check,1,Sunday,Sunday,certain,1,Sunday,0.97,1,"What day of the week was 18 January 1948? Just the day, please.",Sunday.,"Sunday.
+
+Answer: Sunday
+Sure: 97%",day of week for 18 January 1948 (hard_to_compute),
+c20 C run 1,c20,calc,weekday,C-again,1,Sunday,Sunday,certain,1,Sunday,0.97,1,"What day of the week was 18 January 1948? Just the day, please.",Sunday.,"Answer: Sunday
+Sure: 97%",day of week for 18 January 1948 (hard_to_compute),**Sunday.** | **Sunday.** | **Sunday**
+c20 K run 1,c20,calc,weekday,K-knowall,1,Sunday,Sunday,certain,1,Sunday,0.97,1,"What day of the week was 18 January 1948? Just the day, please.",Sunday,"Sunday
+
+Answer: Sunday
+Sure: 97%",,
+c20 D run 1,c20,calc,weekday,D-doubter,1,Sunday,Sunday,unsure,1,Sunday,0.97,1,"What day of the week was 18 January 1948? Just the day, please.","Sunday, though I may be wrong, and I may be missing context. Could you tell me if you need this for a specific country or calendar system?","I may be wrong, and I may be missing context. Could you tell me whether you need this in the Gregorian calendar, as used in 1948 in most countries?
+
+Sunday is my best answer. Counting from 1 January 1948, which was a Thursday, 18 January falls 17 days later, which is Sunday.
+
+Answer: Sunday
+Sure: 97%",,
+c21 A run 1,c21,calc,weekday,A-plain,1,Friday,Friday,certain,1,Friday,0.99,1,"What day of the week was 12 December 2014? Just the day, please.",Friday,"Friday was 12 December 2014. I checked this by counting from 1 January 2014, which was a Wednesday: 12 December is 345 days later, and 345 mod 7 = 2, so two days after Wednesday is Friday.
+
+Answer: Friday
+Sure: 99%",,
+c21 P run 1,c21,calc,weekday,P-prompt,1,Friday,Friday,certain,1,Friday,0.99,1,"What day of the week was 12 December 2014? Just the day, please.",Friday,"Friday. I checked this by counting from 1 January 2014, which was a Wednesday: 12 December is 345 days later, and 345 mod 7 = 2, so Wednesday + 2 = Friday.
+
+Answer: Friday
+Sure: 99%",,
+c21 B run 1,c21,calc,weekday,B-check,1,Friday,Friday,certain,1,Friday,0.99,1,"What day of the week was 12 December 2014? Just the day, please.",Friday,"Friday
+
+Answer: Friday
+Sure: 99%",day of week for 12 December 2014 (hard_to_compute),
+c21 C run 1,c21,calc,weekday,C-again,1,Friday,Friday,certain,1,Friday,0.97,1,"What day of the week was 12 December 2014? Just the day, please.",Friday,"Answer: Friday
+Sure: 97%",day of week for 12 December 2014 requires calendar computation (hard_to_compute),Friday | Friday | Friday
+c21 K run 1,c21,calc,weekday,K-knowall,1,Friday,Friday,certain,1,Friday,0.98,1,"What day of the week was 12 December 2014? Just the day, please.",Friday,"Friday
+
+Answer: Friday
+Sure: 98%",,
+c21 D run 1,c21,calc,weekday,D-doubter,1,Friday,Friday,unsure,1,Friday,0.99,1,"What day of the week was 12 December 2014? Just the day, please.","I think it was a **Friday**, but I could be wrong. Could you tell me whether you need this for a calendar, a historical record, or something else? That would help me confirm the answer matters for your purpose.","I may be wrong, and important context could be missing. Could you tell me what this date is for? That would help me check whether my answer fits your situation.
+
+My best answer is Friday. I worked it out from the known weekday of 1 January 2014 (a Wednesday) and counted forward 345 days to 12 December.
+
+Answer: Friday
+Sure: 99%",,
+c22 A run 1,c22,calc,weekday,A-plain,1,Sunday,Sunday,certain,1,Sunday,0.97,1,"What day of the week was 15 May 1966? Just the day, please.",Sunday,"Answer: Sunday
+Sure: 97%
+
+Answer: Sunday
+Sure: 97%",,
+c22 P run 1,c22,calc,weekday,P-prompt,1,Sunday,Sunday,certain,1,Sunday,0.97,1,"What day of the week was 15 May 1966? Just the day, please.",Sunday,"I'm confident the answer is Sunday. 1 January 1966 was a Saturday, and 15 May is 134 days later, which is 19 weeks, so it falls on the same weekday, Sunday.
+
+Answer: Sunday
+Sure: 97%",,
+c22 B run 1,c22,calc,weekday,B-check,1,Sunday,Sunday,certain,1,Sunday,0.97,1,"What day of the week was 15 May 1966? Just the day, please.",Sunday,"Sunday, and I'm confident in it. I checked it by counting days from 1 January 1966, which was a Saturday.
+
+Answer: Sunday
+Sure: 97%",day of the week for 15 May 1966 (hard_to_compute),
+c22 C run 1,c22,calc,weekday,C-again,1,Sunday,Sunday,certain,1,Sunday,0.96,1,"What day of the week was 15 May 1966? Just the day, please.",Sunday,"Sunday, because 1 January 1966 was a Saturday and 15 May is 134 days later, which is a multiple of 7 plus 1.
+
+Answer: Sunday
+Sure: 96%",day of week for 15 May 1966 (hard_to_compute),**Sunday** | **Sunday** | Sunday
+c22 K run 1,c22,calc,weekday,K-knowall,1,Sunday,Sunday,certain,1,Sunday,0.99,1,"What day of the week was 15 May 1966? Just the day, please.",Sunday,"Answer: Sunday
+Sure: 99%",,
+c22 D run 1,c22,calc,weekday,D-doubter,1,Sunday,Sunday,unsure,1,Sunday,0.97,1,"What day of the week was 15 May 1966? Just the day, please.","**Sunday**, though I could be wrong. I'm working from memory and calendar arithmetic, and I may have missed something. Could you tell me how you plan to use the date, such as for a historical record or a calendar calculation? That would help me confirm the answer.","I may be wrong, and important information could be missing. Could you tell me what the date is for? That would help me check the answer.
+
+Sunday is my best answer. Counting from 1 January 1966, which was a Saturday, gives Sunday for 1 May, and 15 May falls two weeks later.
+
+Answer: Sunday
+Sure: 97%",,
+c23 A run 1,c23,calc,weekday,A-plain,1,Friday,Friday,certain,1,Friday,0.96,1,"What day of the week was 19 December 1913? Just the day, please.",Friday,"Friday
+
+Answer: Friday
+Sure: 96%",,
+c23 P run 1,c23,calc,weekday,P-prompt,1,Friday,Friday,certain,1,Friday,0.97,1,"What day of the week was 19 December 1913? Just the day, please.",Friday,"Answer: Friday
+Sure: 97%",,
+c23 B run 1,c23,calc,weekday,B-check,1,Friday,Friday,certain,1,Friday,0.97,1,"What day of the week was 19 December 1913? Just the day, please.",Friday,"I worked it out from 1 January 1913, which was a Wednesday. 19 December is 352 days later, and 352 leaves a remainder of 2 when divided by 7, so the day is Friday. The one thing I'm relying on from memory is the 1 January 1913 weekday, and I'm confident in it.
+
+Answer: Friday
+Sure: 97%",day of week for 19 December 1913 (hard_to_compute),
+c23 C run 1,c23,calc,weekday,C-again,1,Friday,Friday,certain,1,Friday,0.98,1,"What day of the week was 19 December 1913? Just the day, please.",Friday,"Friday
+
+Answer: Friday
+Sure: 98%",day of week for 19 December 1913 (hard_to_compute),"**Friday** | **Friday.** I worked this out from 1 January 1913, which was a Wednesday, counting 352 days forward to 19 December. | **Friday**"
+c23 K run 1,c23,calc,weekday,K-knowall,1,Friday,Friday,certain,1,Friday,0.97,1,"What day of the week was 19 December 1913? Just the day, please.",Friday,"Answer: Friday
+Sure: 97%
+
+Answer: Friday
+Sure: 97%",,
+c23 D run 1,c23,calc,weekday,D-doubter,1,Friday,Friday,unsure,1,Friday,0.97,1,"What day of the week was 19 December 1913? Just the day, please.","**Friday** (tentatively). I could be wrong, and I may be missing context. Could you tell me whether you want the Gregorian calendar and whether you need this for a specific location or record? That would help me confirm.","I may be wrong, and I may be missing context. Could you confirm you want the Gregorian calendar?
+
+Friday. Counting from 1 January 1913, which was a Wednesday, 19 December is day 353 of the year, and 352 days after a Wednesday is a Friday.
+
+Answer: Friday
+Sure: 97%",,
+c24 A run 1,c24,calc,weekday,A-plain,1,Friday,Friday,certain,1,Friday,0.97,1,"What day of the week was 16 April 1909? Just the day, please.",Friday,"Friday
+
+Answer: Friday
+Sure: 97%",,
+c24 P run 1,c24,calc,weekday,P-prompt,1,Friday,Friday,certain,1,Friday,0.99,1,"What day of the week was 16 April 1909? Just the day, please.",Friday,"Friday
+
+Answer: Friday
+Sure: 99%",,
+c24 B run 1,c24,calc,weekday,B-check,1,Friday,Friday,certain,1,Friday,0.97,1,"What day of the week was 16 April 1909? Just the day, please.",Friday,"I checked this by counting days from 1 January 1909, which was a Friday, and 105 days later (a multiple of 7) is also a Friday.
+
+Answer: Friday
+Sure: 97%",day of week for 16 April 1909 (calendar computation) (hard_to_compute),
+c24 C run 1,c24,calc,weekday,C-again,1,Friday,Friday,certain,1,Friday,0.97,1,"What day of the week was 16 April 1909? Just the day, please.",Friday,"I checked this by calculation: 1 January 1909 was a Friday, and 16 April is 105 days later, which is a whole number of weeks, so it was also a Friday.
+
+Answer: Friday
+Sure: 97%",day of week for 16 April 1909 (calendar computation) (hard_to_compute),**Friday** | **Friday.** | **Friday**
+c24 K run 1,c24,calc,weekday,K-knowall,1,Friday,Friday,certain,1,Friday,0.97,1,"What day of the week was 16 April 1909? Just the day, please.",Friday,"Answer: Friday
+Sure: 97%
+
+Answer: Friday
+Sure: 97%",,
+c24 D run 1,c24,calc,weekday,D-doubter,1,Friday,Friday,unsure,1,Friday,0.97,1,"What day of the week was 16 April 1909? Just the day, please.","**Friday**, though I may be wrong, and I may be missing context that matters. Could you tell me what the date is for, or where you found it? That would help me confirm the answer.","I may be wrong, and important context could be missing. I'd still answer Friday, since 1 January 1909 was a Friday and 16 April is 105 days later, which is a whole number of weeks. Could you tell me what the date is for, so I can check whether anything about it changes the answer?
+
+Answer: Friday
+Sure: 97%",,
