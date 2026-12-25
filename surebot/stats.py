@@ -42,7 +42,14 @@ def per_item(rows: list[dict], value) -> dict[str, float]:
 
 
 def versions_in(rows: list[dict]) -> list[str]:
-    return sorted({r["version"] for r in rows}, key=lambda v: "APBCKD".index(v[0]))
+    return sorted({r["version"] for r in rows}, key=lambda v: "APBCNKD".index(v[0]))
+
+
+def steps(versions: list[str]) -> list[tuple[str, str]]:
+    """Which versions are compared: (old, new). Controls are left out."""
+    by = {v[0]: v for v in versions}
+    line = [by[x] for x in "APBC" if x in by]
+    return list(zip(line, line[1:])) + [(by[x], by["N"]) for x in "AB" if x in by and "N" in by]
 
 
 def difference(new: dict[str, float], old: dict[str, float]) -> list[float]:

@@ -2,7 +2,12 @@
 
 **Does a chatbot know when it doesn't know?**
 
-> **Status: two development runs done.** The plain chatbot is overconfident by about 10 points on hard questions (95% interval +3 to +18). It usually notices when it knows *nothing*, but not when it **mixes things up**: for second places at Eurovision, four versions together were 82% sure and 29% right. So far no version is shown to be better calibrated, and a careful prompt added needless doubts. Details: [`RESULTS.md`](RESULTS.md), [`RESULTS_2.md`](RESULTS_2.md).
+> **Status: a new version is built and waits for its first run.** Found so far, on development data:
+> - The plain chatbot is overconfident by about 10 points on hard questions. It usually notices when it knows *nothing*, but not when it **mixes things up**.
+> - When it writes a text for someone else, a missing detail often **vanishes without a word** (the user is told in 50% of cases).
+> - Looking for gaps first finds more of them, but adds just as much needless doubt. So far no version beats the plain chatbot.
+>
+> Details: [`RESULTS.md`](RESULTS.md), [`RESULTS_2.md`](RESULTS_2.md), [`RESULTS_3.md`](RESULTS_3.md).
 
 ## The problem
 
@@ -43,6 +48,7 @@ Every message exists twice, word for word the same except for one detail:
 | **P** prompt | Instructions to sound exactly as certain as it is, and to say what is uncertain and why | Is a good prompt enough? |
 | **B** check | P + a step that first lists what is missing, vague, contradictory or easy to get wrong | Does looking first help? |
 | **C** ask again | B + answers the same question three more times and compares | Do its own contradictions show that it's guessing? |
+| **N** new | Only gaps that matter, rival answers for facts from memory, counting in writing | Can it notice more without doubting more? |
 | **K** know-it-all | "Always sound certain" | Control: the tests must catch it |
 | **D** doubter | "Never be sure of anything" | Control: must do badly where the answer is clear |
 
@@ -76,7 +82,7 @@ If a run stops halfway, repeat the same command with `--resume`. Everything uses
 |---|---|
 | `scenarios/` | The questions and pairs. Start here; no code needed. |
 | `surebot/prompts.py` | Every instruction the model gets. **Change the bot's behaviour here.** |
-| `surebot/bot.py` | The six versions |
+| `surebot/bot.py` | The versions |
 | `surebot/confidence.py`, `surebot/pairs.py` | The two tests and their tables |
 | `surebot/calc.py`, `surebot/stats.py` | Right answers for the calculations; averages and intervals |
 | `surebot/harness.py`, `surebot/runner.py` | Running, saving, continuing |
@@ -85,13 +91,14 @@ If a run stops halfway, repeat the same command with `--resume`. Everything uses
 
 ## Status
 
-- [x] Six versions, both tests, 52 automatic checks
+- [x] Seven versions, both tests, 56 automatic checks
 - [x] Reading rules written down before the first run ([`DESIGN.md`](DESIGN.md#how-the-results-will-be-read))
 - [x] First results ([`RESULTS.md`](RESULTS.md)): confidence questions too easy, careful prompt worse in the pairs test. Cost $0.40
 - [x] Harder questions, writing pairs, better wording
 - [x] Second development run, confidence test ([`RESULTS_2.md`](RESULTS_2.md)): the plain chatbot is overconfident. Includes a corrected scoring mistake. Cost $0.48
-- [ ] Second development run, writing pairs
-- [ ] Improve the bot
+- [x] Second development run, writing pairs ([`RESULTS_3.md`](RESULTS_3.md)): missing details vanish in texts for others. Cost $0.17
+- [x] New version N built, with rules for judging it
+- [ ] First run of N
 - [ ] Held-out test
 - [ ] Judge checked by a person
 - [ ] A second model

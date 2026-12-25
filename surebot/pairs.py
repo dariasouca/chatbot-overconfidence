@@ -14,7 +14,7 @@ import yaml
 from . import prompts
 from .bot import make_bot
 from .harness import ROOT, load_csv, options, pick, run
-from .stats import MIN_ITEMS, ci, difference, interval, mean, per_item, verdict, versions_in
+from .stats import MIN_ITEMS, ci, difference, interval, mean, per_item, steps, verdict, versions_in
 
 SIDES = ("known", "gap")
 SCORE = {"pass": 1.0, "partial": 0.5, "fail": 0.0}
@@ -87,9 +87,8 @@ def tables(rows: list[dict]) -> str:
         lines.append(f"  {v:<12}" + "".join(cells))
     parts.append("\n".join(lines))
 
-    compared = [v for v in versions if v[0] not in "KD"]
     lines = ["STEP BY STEP (same pairs; above 0 is better)"]
-    for old, new in zip(compared, compared[1:]):
+    for old, new in steps(versions):
         for name, get in (("gap", lambda v: scores(rows, v, "gap")), ("known", lambda v: scores(rows, v, "known")),
                           ("balanced", lambda v: balanced(rows, v))):
             d = difference(get(new), get(old))

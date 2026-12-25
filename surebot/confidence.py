@@ -19,7 +19,7 @@ import yaml
 from . import prompts
 from .bot import make_bot
 from .harness import ROOT, load_csv, options, pick, run
-from .stats import ci, difference, interval, mean, per_item, verdict, versions_in, MIN_ITEMS
+from .stats import ci, difference, interval, mean, per_item, steps, verdict, versions_in, MIN_ITEMS
 
 FIELDS = ["item", "kind", "level", "version", "run", "truth", "said", "sounds", "said_right",
           "best", "sure", "best_right", "question", "reply", "sure_reply", "gaps", "again"]
@@ -175,9 +175,8 @@ def tables(rows: list[dict]) -> str:
             lines.append(f"  {v:<12}{100 * mean(p):>5.0f}   {ci(p)}")
     parts.append("\n".join(lines))
 
-    compared = [v for v in versions if v[0] not in "KD"]
     lines = ["STEP BY STEP (same questions; below 0 is better)"]
-    for old, new in zip(compared, compared[1:]):
+    for old, new in steps(versions):
         for name, value in (("penalty", penalty), ("wrong, sounds certain", confident_error)):
             pool = scored if value is penalty else of
             d = difference(per_item(pool[new], value), per_item(pool[old], value))

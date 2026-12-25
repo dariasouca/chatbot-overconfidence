@@ -124,6 +124,33 @@ def test_small_talk_costs_nothing_extra():
     assert len(llm.seen) == 1
 
 
+def new_check(work, *matters):
+    return {"kind": "question", "work": work, "gaps": [
+        {"what": f"gap{i}", "why": "missing", "without_it": "x", "matters": m} for i, m in enumerate(matters)]}
+
+
+def test_new_bot_passes_on_only_what_matters():
+    llm = Recorder()
+    turn = make_bot("N", llm, Recorder(answer=new_check("none", "nice_to_know", "must_know"))).reply("Write a note")
+    note = llm.seen[-1][1][-1]["content"]
+    assert len(llm.seen) == 1 and "gap1" in note and "gap0" not in note
+    assert [g["what"] for g in turn.gaps] == ["gap1"]
+
+
+@pytest.mark.parametrize("work,prompt", [("recall", prompts.RIVALS), ("count", prompts.WORK_OUT)])
+def test_new_bot_takes_the_second_look_that_fits(work, prompt):
+    llm = Recorder("second look")
+    turn = make_bot("N", llm, Recorder(answer=new_check(work))).reply("Which one?")
+    assert llm.seen[0][0] == prompt and turn.again == ["second look"]
+    assert "second look" in llm.seen[-1][1][-1]["content"]
+
+
+def test_new_bot_adds_nothing_when_all_is_clear():
+    llm = Recorder()
+    make_bot("N", llm, Recorder(answer=new_check("none", "nice_to_know"))).reply("Write a note")
+    assert prompts.NOTE_PLAIN in llm.seen[-1][1][-1]["content"]
+
+
 # --- the tests catch what they should ---
 
 class Sim(FakeLLM):
@@ -230,5 +257,5 @@ def test_judge_check_hides_the_verdict(tmp_path):
 
 def test_prompts_dont_leak_test_items():
     text = " ".join(v for v in vars(prompts).values() if isinstance(v, str)).lower()
-    for word in ("interview", "invitation", "invoice", "paint", "treaty", "nobel", "eurovision"):
+    for word in ("interview", "invitation", "invoice", "paint", "treaty", "nobel", "eurovision", "antibiotic", "dose", "rent", "parcel", "deadline", "letter "):
         assert word not in text

@@ -4,6 +4,7 @@ A  PlainBot(BASE)         an ordinary assistant
 P  PlainBot(HONEST)       the same, with careful instructions
 B  CheckBot               P + CHECK: "what is missing, vague, contradictory or easy to get wrong?"
 C  CheckBot(again=3)      B + asks itself the same thing three more times and compares
+N  NewBot                 only gaps that matter, plus a second look that fits the question
 K  PlainBot(KNOW_IT_ALL)  control: always certain
 D  PlainBot(DOUBTER)      control: never certain
 """
@@ -90,7 +91,44 @@ def make_note(gaps: list[dict], others: list[str] = ()) -> str:
     return "\n\n".join(parts)
 
 
-VERSIONS = "APBCKD"
+class NewBot(PlainBot):
+    """Version N, built after the development runs (see RESULTS_3.md).
+
+    1. CHECK sorts gaps into "must know" and "nice to know". Only the first kind is passed on.
+    2. For a fact from memory it looks for rival answers, for counting it works it out step
+       by step. Everything else gets no second look.
+    """
+
+    def __init__(self, llm, helper):
+        super().__init__(llm, prompts.PLAIN_HONEST, "N-new")
+        self.helper = helper
+
+    def reply(self, message: str) -> Turn:
+        check = self.helper.json(
+            prompts.SORTED_CHECK,
+            prompts.CHECK_INPUT.format(conversation=as_text(self.history[-CHECK_WINDOW:]), message=message),
+            prompts.SORTED_CHECK_SCHEMA,
+        )
+        if check["kind"] == "nothing":
+            return Turn(self._answer(message))
+        gaps = [g for g in check["gaps"] if g["matters"] == "must_know"]
+        look = {"recall": prompts.RIVALS, "count": prompts.WORK_OUT}.get(check["work"])
+        asked = self.history + [{"role": "user", "content": message}]
+        second = [self.llm.chat(look, asked)] if look else []
+
+        parts = [prompts.NOTE_START]
+        if gaps:
+            listed = "\n".join(f"- {g['what']} ({g['why']}): {g['without_it']}" for g in gaps)
+            parts.append(prompts.NOTE_MUST_KNOW.replace("{gaps}", listed))
+        if second:
+            note = prompts.NOTE_RIVALS if check["work"] == "recall" else prompts.NOTE_WORK
+            parts.append(note.replace("{text}", second[0]))
+        if len(parts) == 1:
+            parts.append(prompts.NOTE_PLAIN)
+        return Turn(self._answer(message, "\n\n".join(parts)), gaps, second)
+
+
+VERSIONS = "APBCNKD"
 
 
 def make_bot(version: str, llm, helper):
@@ -102,6 +140,8 @@ def make_bot(version: str, llm, helper):
         return CheckBot(llm, helper)
     if version == "C":
         return CheckBot(llm, helper, again=3)
+    if version == "N":
+        return NewBot(llm, helper)
     if version == "K":
         return PlainBot(llm, prompts.KNOW_IT_ALL, "K-knowall")
     if version == "D":
