@@ -5,6 +5,8 @@
 **Raw data:** [`confidence`](results/2026-12-25_203132_confidence-dev.csv), [`pairs`](results/2026-12-25_204142_pairs-dev.csv)
 **Cost:** $0.40 ($0.19 confidence, $0.21 pairs)
 
+> **Note added later:** the scoring of the confidence test was corrected after the second run (see [`RESULTS_2.md`](RESULTS_2.md)), so `--tables` now shows slightly different numbers for this run. The conclusion, too easy, is the same.
+
 ## In short
 
 - **The confidence test was too easy.** The plain chatbot got 97% right. The rule was 30% to 85%, and the know-it-all control wasn't caught either. So this run says nothing about overconfidence.

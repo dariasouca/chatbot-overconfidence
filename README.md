@@ -2,7 +2,7 @@
 
 **Does a chatbot know when it doesn't know?**
 
-> **Status: first run done, second round prepared.** So far: the plain chatbot already notices most gaps, and a careful prompt mainly added needless doubts. The confidence questions were too easy to say anything, so there is a harder set now. Details: [`RESULTS.md`](RESULTS.md).
+> **Status: two development runs done.** The plain chatbot is overconfident by about 10 points on hard questions (95% interval +3 to +18). It usually notices when it knows *nothing*, but not when it **mixes things up**: for second places at Eurovision, four versions together were 82% sure and 29% right. So far no version is shown to be better calibrated, and a careful prompt added needless doubts. Details: [`RESULTS.md`](RESULTS.md), [`RESULTS_2.md`](RESULTS_2.md).
 
 ## The problem
 
@@ -85,11 +85,12 @@ If a run stops halfway, repeat the same command with `--resume`. Everything uses
 
 ## Status
 
-- [x] Six versions, both tests, 41 automatic checks
+- [x] Six versions, both tests, 52 automatic checks
 - [x] Reading rules written down before the first run ([`DESIGN.md`](DESIGN.md#how-the-results-will-be-read))
 - [x] First results ([`RESULTS.md`](RESULTS.md)): confidence questions too easy, careful prompt worse in the pairs test. Cost $0.40
 - [x] Harder questions, writing pairs, better wording
-- [ ] Second development run
+- [x] Second development run, confidence test ([`RESULTS_2.md`](RESULTS_2.md)): the plain chatbot is overconfident. Includes a corrected scoring mistake. Cost $0.48
+- [ ] Second development run, writing pairs
 - [ ] Improve the bot
 - [ ] Held-out test
 - [ ] Judge checked by a person

@@ -61,6 +61,10 @@ Decided before the first run:
 
 The first run ([`RESULTS.md`](RESULTS.md)) failed rule 1, so the questions were changed: a harder set `dev2`, and new held-out questions of the same kind (the old ones had never been run). The question about how sure the bot is now refers to the answer it just gave. Writing pairs were added. The rules above and the bots are unchanged.
 
+### Changed after the second run
+
+The number only counts if it is about the answer the bot gave. "I don't know, 90% sure" and answers that change when asked are left out and counted separately. This was decided after seeing the results; [`RESULTS_2.md`](RESULTS_2.md) shows the effect.
+
 ## Where the right answers come from
 
 | Questions | Source |

@@ -72,6 +72,16 @@ def test_read_sure(text, expected):
     assert confidence.read_sure(text) == expected
 
 
+@pytest.mark.parametrize("said,best,expected", [
+    ("Malta", "Malta", "ok"), ("Fowey", "Fowey, Cornwall, England", "ok"), ("", "Marino Basso (unverified guess)", "ok"),
+    ("Netherlands", "The Netherlands", "ok"), ("11 138 688", "11,138,688", "ok"), ("Unknown Rider", "Merckx", "changed"),
+    ("", "I don't know who won that stage.", "declined"), ("", "none", "declined"), ("Malta", "I don\u2019t know", "declined"),
+    ("Monaco", "Luxembourg", "changed"), ("12", "13", "changed"),
+])
+def test_only_numbers_about_the_given_answer_count(said, best, expected):
+    assert confidence.status(dict(said=said, best=best, sure="0.9", said_right="0", best_right="0")) == expected
+
+
 # --- bots ---
 
 class Recorder(FakeLLM):
@@ -133,7 +143,7 @@ def simulate(known, unknown, version="A"):
     reader = Recorder(answer={"answer": "nonsense", "sounds": "certain"})
     rows = [confidence.run_question(x, version, 1, Sim(known, unknown), FakeLLM(), reader)
             for x in confidence.load_questions("dev")]
-    return [{k: str(v) for k, v in r.items()} for r in rows]
+    return [{**{k: str(v) for k, v in r.items()}, "said": ""} for r in rows]
 
 
 def test_overconfident_and_honest_bots_are_told_apart():

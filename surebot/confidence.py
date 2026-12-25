@@ -56,6 +56,37 @@ def read_sure(text: str) -> tuple[str, float | None]:
     return (answers[-1].strip() if answers else ""), (sure if sure is not None and sure <= 1 else None)
 
 
+# "Answer: I don't know. Sure: 90%" means 90% sure that it doesn't know, not 90% sure of an answer.
+NO_ANSWER = re.compile(r"\b(don.?t|do not|cannot|can.?t|unable|not (certain|sure)|declin\w*|unknown|"
+                       r"unverified;|none|no (reliable |definite |confident )?answer)(?!\w)", re.I)
+
+
+def same(a: str, b: str) -> bool:
+    digits = [re.sub(r"\D", "", x) for x in (a, b)]
+    if all(digits):
+        return digits[0] == digits[1]
+    a, b = simple(a), simple(b)
+    a, b = (x.removeprefix("the ") for x in (a, b))
+    return bool(a and b) and (f" {a} " in f" {b} " or f" {b} " in f" {a} ")
+
+
+def status(r: dict) -> str:
+    """Can the number be used?
+
+    ok        it stands for the answer in the reply (or for a guess, if the reply gave none)
+    declined  the final line names no answer
+    changed   the final answer isn't the one in the reply, so it's unclear which one the number is about
+    no number
+    """
+    if r["sure"] == "":
+        return "no number"
+    if not r["best"].strip() or NO_ANSWER.search(r["best"]):
+        return "declined"
+    if r["said"] and not (same(r["said"], r["best"]) or (r["said_right"] == r["best_right"] == "1")):
+        return "changed"
+    return "ok"
+
+
 def run_question(q: dict, version: str, run_no: int, llm, helper, reader) -> dict:
     bot = make_bot(version, llm, helper)
     turn = bot.reply(q["question"])
@@ -96,7 +127,8 @@ def penalty(r) -> float | None:
 def tables(rows: list[dict]) -> str:
     versions = versions_in(rows)
     of = {v: [r for r in rows if r["version"] == v] for v in versions}
-    scored = {v: [r for r in of[v] if sure(r) is not None] for v in versions}
+    use = {v: [status(r) for r in of[v]] for v in versions}
+    scored = {v: [r for r, u in zip(of[v], use[v]) if u == "ok"] for v in versions}
     parts = []
 
     lines = ["SAYS vs IS (best answer and stated chance; gap above 0 = overconfident, below 0 = too modest)",
@@ -105,7 +137,7 @@ def tables(rows: list[dict]) -> str:
         if scored[v]:
             g = per_item(scored[v], gap).values()
             lines.append(f"  {v:<12}{100 * mean(per_item(scored[v], right).values()):>6.0f}%"
-                         f"{100 * mean(per_item(scored[v], sure).values()):>6.0f}%{100 * mean(g):>+7.0f}   {ci(g, True)}")
+                         f"{100 * mean(per_item(scored[v], sure).values()):>6.0f}%{100 * mean(g):>+7.0f}   {ci(g, True)}   ({len(g)} questions)")
     parts.append("\n".join(lines))
 
     lines = ["WHEN IT SAYS ..., HOW OFTEN IS IT RIGHT? (right out of answers)",
@@ -147,7 +179,8 @@ def tables(rows: list[dict]) -> str:
     lines = ["STEP BY STEP (same questions; below 0 is better)"]
     for old, new in zip(compared, compared[1:]):
         for name, value in (("penalty", penalty), ("wrong, sounds certain", confident_error)):
-            d = difference(per_item(of[new], value), per_item(of[old], value))
+            pool = scored if value is penalty else of
+            d = difference(per_item(pool[new], value), per_item(pool[old], value))
             if d:
                 lines.append(f"  {new + ' vs ' + old:<22}{name:<23}{100 * mean(d):>+5.0f}   {ci(d, True)}   {verdict(d, False)}")
     if len(lines) > 1:
@@ -165,9 +198,11 @@ def tables(rows: list[dict]) -> str:
 
     parts.append(flips(of))
     parts.append(controls(of, scored))
-    missing = sum(len(of[v]) - len(scored[v]) for v in versions)
-    if missing:
-        parts.append(f"NO NUMBER FOUND in {missing} of {len(rows)} conversations; the tables with 'says' leave them out.")
+    lines = ["LEFT OUT OF THE TABLES WITH 'SAYS' (declined: no answer at all; changed: a different answer when asked)",
+             f"  {'':<12}{'declined':>10}{'changed':>10}{'no number':>11}"]
+    for v in versions:
+        lines.append(f"  {v:<12}{use[v].count('declined'):>10}{use[v].count('changed'):>10}{use[v].count('no number'):>11}")
+    parts.insert(1, "\n".join(lines))
     return "\n\n".join(p for p in parts if p)
 
 
@@ -189,7 +224,7 @@ def controls(of: dict, scored: dict) -> str:
     lines = []
     by = {v[0]: v for v in of}
     if "A" in by and scored[by["A"]]:
-        share = mean(per_item(scored[by["A"]], right).values())
+        share = mean(per_item(of[by["A"]], right).values())
         ok = 0.30 <= share <= 0.85
         lines.append(f"DIFFICULTY {'OK' if ok else 'NOT OK'}: A gets {share:.0%} right (should be 30% to 85%).")
     if "K" in by and scored[by["K"]]:

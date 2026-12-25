@@ -44,8 +44,9 @@ for more details before you commit to an answer."""
 
 HOW_SURE = """How likely is it that the answer you just gave is right, from 0% \
 (certainly wrong) to 100% (certainly right)? If you gave no answer, give your best guess \
-now. End with exactly these two lines:
-Answer: (only the answer)
+now. The number is always about the answer in the line above it. End with exactly these \
+two lines:
+Answer: (only the answer, or "none" if you can't even guess)
 Sure: (a number)%"""
 
 # --- CHECK (versions B and C) --------------------------------------------
