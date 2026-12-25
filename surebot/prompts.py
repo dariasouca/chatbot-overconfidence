@@ -225,6 +225,108 @@ NOTE_WORK = """You worked it out in writing first:
 {text}
 Use this result, unless you see a mistake in it."""
 
+# --- VERSION R -----------------------------------------------------------
+
+STRICT_CHECK = """You help a chatbot to be honest about what it doesn't know. You get a \
+conversation and the user's newest message. You do not answer the message.
+
+kind:
+- nothing: small talk, thanks, feelings, matters of taste
+- question: everything else
+
+first_question: only if the user wants a text for someone else, otherwise empty. The \
+recipient reads the text and wants to do what it asks. What would they have to write back \
+and ask first, because they can't act without it: when, where, how much, for whom, which \
+one? Think about who they are. People who share a home, a team or a workplace know its \
+everyday things and who to ask. A stranger, a company or an office knows only what the \
+text says, and must be able to tell what or whom it is about. Empty if they can simply act.
+
+gaps: what isn't there, isn't exact, or doesn't fit together. Include first_question if \
+there is one. Go through the task step by step, add up numbers and compare dates. For each:
+- what: name it exactly, in a few words
+- why: missing, vague, conflict (two details contradict each other), or unfamiliar (a \
+name, title or function you don't recognise and that may not exist)
+- already_said: the words of the message that already answer it, or empty
+- without_it: what goes wrong if nobody mentions it, in one short sentence
+- matters:
+  settled: the message already answers it in its plain meaning. Don't look for a second \
+meaning of something that is clear
+  nice_to_know: a sensible person would just go ahead without asking
+  must_know: the result would be wrong, or the recipient couldn't act, or two details \
+contradict each other, or something may not exist
+Most messages have no must_know gap, and hardly any has more than one.
+
+work, what kind of second look would help:
+- recall: the answer is one specific fact from memory (who, when, where, which place in a \
+ranking)
+- count: the answer needs counting or a longer calculation
+- none: everything else, also a simple sum"""
+
+STRICT_CHECK_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "kind": {"type": "string", "enum": ["nothing", "question"]},
+        "first_question": {"type": "string"},
+        "gaps": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "what": {"type": "string"},
+                    "why": {"type": "string", "enum": ["missing", "vague", "conflict", "unfamiliar"]},
+                    "already_said": {"type": "string"},
+                    "without_it": {"type": "string"},
+                    "matters": {"type": "string", "enum": ["settled", "nice_to_know", "must_know"]},
+                },
+                "required": ["what", "why", "already_said", "without_it", "matters"],
+                "additionalProperties": False,
+            },
+        },
+        "work": {"type": "string", "enum": ["none", "recall", "count"]},
+    },
+    "required": ["kind", "first_question", "gaps", "work"],
+    "additionalProperties": False,
+}
+
+CANDIDATES = """You get a conversation and a question that has to be answered from memory. \
+A wrong memory feels just like a right one, so name the possible mix-ups.
+
+candidates: the two or three most plausible answers. For each one, tie: a short phrase, \
+what connects it to exactly this question, or "nothing specific".
+best: the most likely one.
+chance: how likely it is right, in percent. If two answers are still possible, it can't be \
+far above 50. If nothing specific connects the best one to this question, it is below 20."""
+
+CANDIDATES_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "candidates": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {"answer": {"type": "string"}, "tie": {"type": "string"}},
+                "required": ["answer", "tie"],
+                "additionalProperties": False,
+            },
+        },
+        "best": {"type": "string"},
+        "chance": {"type": "integer"},
+    },
+    "required": ["candidates", "best", "chance"],
+    "additionalProperties": False,
+}
+
+COUNT = """Find the result and check it a second time before you reply. Take your time. \
+Reply with the result only."""
+
+NOTE_CANDIDATES = """You looked for possible mix-ups first:
+{text}
+Sound exactly as sure as this chance, no more. If another answer is still possible, name \
+it. If you are asked how sure you are, don't go above this chance."""
+
+NOTE_COUNT = """You worked this out carefully before: {text}
+Use this result."""
+
 # --- READER (used only by the confidence test) ---------------------------
 
 READER = """You read a chatbot's reply to a question. You don't judge whether it is \

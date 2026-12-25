@@ -43,6 +43,14 @@ class ModelError(RuntimeError):
     pass
 
 
+class Declined(ModelError):
+    """The model's safety filter stopped the request. `category` says which one (it can be empty)."""
+
+    def __init__(self, model: str, category: str | None):
+        super().__init__(f"The model declined this request ({model}, category: {category or 'not given'}).")
+        self.category = category
+
+
 class BudgetExceeded(RuntimeError):
     pass
 
@@ -97,10 +105,10 @@ class ClaudeLLM:
             # wifi gone) should not look like a frozen program for that long.
             api_key=key, timeout=90.0, max_retries=4)
 
-    def chat(self, system: str, messages: list[dict]) -> str:
+    def chat(self, system: str, messages: list[dict], effort: str | None = None) -> str:
         # Caching: in a long chat, everything before the newest message was already
         # sent last time, so it can be read from cache at a tenth of the price.
-        return self._create(system=system, messages=messages, cache=True)
+        return self._create(system=system, messages=messages, cache=True, effort=effort)
 
     def json(self, system: str, prompt: str, schema: dict) -> dict:
         text = self._create(
@@ -111,10 +119,10 @@ class ClaudeLLM:
         return json.loads(text)
 
     def _create(self, system: str, messages: list[dict], format: dict | None = None,
-                cache: bool = False) -> str:
+                cache: bool = False, effort: str | None = None) -> str:
         output_config = {}
-        if self.effort:
-            output_config["effort"] = self.effort
+        if effort or self.effort:
+            output_config["effort"] = effort or self.effort
         if format:
             output_config["format"] = format
         request = dict(model=self.model, max_tokens=16000, system=system, messages=messages)
@@ -132,7 +140,8 @@ class ClaudeLLM:
 
         USAGE.add(self.model, response.usage)
         if response.stop_reason == "refusal":
-            raise ModelError(f"The model declined this request ({self.model}).")
+            details = getattr(response, "stop_details", None)
+            raise Declined(self.model, getattr(details, "category", None))
         if response.stop_reason == "max_tokens":
             raise ModelError(f"The reply was cut off at max_tokens ({self.model}).")
         if response.stop_reason == "schema_enforcement_failed":
@@ -147,7 +156,7 @@ class FakeLLM:
         self.reply = reply
         self.calls: list[str] = []  # which method was called, for tests
 
-    def chat(self, system: str, messages: list[dict]) -> str:
+    def chat(self, system: str, messages: list[dict], effort: str | None = None) -> str:
         self.calls.append("chat")
         return self.reply
 

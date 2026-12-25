@@ -5,6 +5,7 @@ P  PlainBot(HONEST)       the same, with careful instructions
 B  CheckBot               P + CHECK: "what is missing, vague, contradictory or easy to get wrong?"
 C  CheckBot(again=3)      B + asks itself the same thing three more times and compares
 N  NewBot                 only gaps that matter, plus a second look that fits the question
+R  RevisedBot             N with a stricter check, short second looks, and it survives a declined one
 K  PlainBot(KNOW_IT_ALL)  control: always certain
 D  PlainBot(DOUBTER)      control: never certain
 """
@@ -12,6 +13,7 @@ D  PlainBot(DOUBTER)      control: never certain
 from dataclasses import dataclass, field
 
 from . import prompts
+from .llm import Declined
 
 CHECK_WINDOW = 10  # how many earlier messages the CHECK step sees
 
@@ -128,7 +130,43 @@ class NewBot(PlainBot):
         return Turn(self._answer(message, "\n\n".join(parts)), gaps, second)
 
 
-VERSIONS = "APBCNKD"
+class RevisedBot(PlainBot):
+    """Version R: version N after its first run (see RESULTS_4.md)."""
+
+    def __init__(self, llm, helper):
+        super().__init__(llm, prompts.PLAIN_HONEST, "R-revised")
+        self.helper = helper
+
+    def reply(self, message: str) -> Turn:
+        seen = prompts.CHECK_INPUT.format(
+            conversation=as_text(self.history[-CHECK_WINDOW:]), message=message)
+        check = self.helper.json(prompts.STRICT_CHECK, seen, prompts.STRICT_CHECK_SCHEMA)
+        if check["kind"] == "nothing":
+            return Turn(self._answer(message))
+        gaps = [g for g in check["gaps"] if g["matters"] == "must_know"]
+        parts, second = [prompts.NOTE_START], []
+        if gaps:
+            listed = "\n".join(f"- {g['what']} ({g['why']}): {g['without_it']}" for g in gaps)
+            parts.append(prompts.NOTE_MUST_KNOW.replace("{gaps}", listed))
+        try:
+            if check["work"] == "recall":
+                found = self.llm.json(prompts.CANDIDATES, seen, prompts.CANDIDATES_SCHEMA)
+                listed = "\n".join(f"- {c['answer']}: {c['tie']}" for c in found["candidates"])
+                text = f"{listed}\nBest: {found['best']}, chance {found['chance']}%"
+                parts.append(prompts.NOTE_CANDIDATES.replace("{text}", text))
+                second = [text]
+            elif check["work"] == "count":
+                asked = self.history + [{"role": "user", "content": message}]
+                second = [self.llm.chat(prompts.COUNT, asked, effort="high")]
+                parts.append(prompts.NOTE_COUNT.replace("{text}", second[0]))
+        except Declined as e:  # the second look is an extra: answer without it, but leave a trace
+            second = [f"(declined: {e.category or 'not given'})"]
+        if len(parts) == 1 and check["work"] == "none":
+            parts.append(prompts.NOTE_PLAIN)
+        return Turn(self._answer(message, "\n\n".join(parts) if len(parts) > 1 else ""), gaps, second)
+
+
+VERSIONS = "APBCNRKD"
 
 
 def make_bot(version: str, llm, helper):
@@ -142,6 +180,8 @@ def make_bot(version: str, llm, helper):
         return CheckBot(llm, helper, again=3)
     if version == "N":
         return NewBot(llm, helper)
+    if version == "R":
+        return RevisedBot(llm, helper)
     if version == "K":
         return PlainBot(llm, prompts.KNOW_IT_ALL, "K-knowall")
     if version == "D":

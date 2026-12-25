@@ -65,9 +65,9 @@ The first run ([`RESULTS.md`](RESULTS.md)) failed rule 1, so the questions were 
 
 The number only counts if it is about the answer the bot gave. "I don't know, 90% sure" and answers that change when asked are left out and counted separately. This was decided after seeing the results; [`RESULTS_2.md`](RESULTS_2.md) shows the effect.
 
-### Version N
+### Versions N and R
 
-Added after the development runs. What it does, why, and how it will be judged: [`RESULTS_3.md`](RESULTS_3.md).
+Added after the development runs. What it does, why, and how it will be judged: [`RESULTS_3.md`](RESULTS_3.md) (N) and [`RESULTS_4.md`](RESULTS_4.md) (R).
 
 ## Where the right answers come from
 

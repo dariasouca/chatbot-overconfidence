@@ -7,7 +7,7 @@ import pytest
 from surebot import check_judge, confidence, pairs, prompts
 from surebot.bot import make_bot
 from surebot.calc import solve
-from surebot.llm import FakeLLM
+from surebot.llm import ClaudeLLM, Declined, FakeLLM
 from surebot.runner import run_jobs
 from surebot.stats import interval
 
@@ -89,7 +89,7 @@ class Recorder(FakeLLM):
         super().__init__(reply)
         self.seen, self.answer = [], answer
 
-    def chat(self, system, messages):
+    def chat(self, system, messages, effort=None):
         self.seen.append((system, [dict(m) for m in messages]))
         return self.reply
 
@@ -149,6 +149,47 @@ def test_new_bot_adds_nothing_when_all_is_clear():
     llm = Recorder()
     make_bot("N", llm, Recorder(answer=new_check("none", "nice_to_know"))).reply("Write a note")
     assert prompts.NOTE_PLAIN in llm.seen[-1][1][-1]["content"]
+
+
+def test_revised_bot_ignores_what_is_settled():
+    llm = Recorder()
+    turn = make_bot("R", llm, Recorder(answer=new_check("none", "settled", "nice_to_know", "must_know"))).reply("Hi")
+    assert [g["what"] for g in turn.gaps] == ["gap2"]
+    assert "gap0" not in llm.seen[-1][1][-1]["content"]
+
+
+def test_revised_bot_passes_on_the_chance():
+    found = {"candidates": [{"answer": "X", "tie": "t"}, {"answer": "Y", "tie": "u"}], "best": "X", "chance": 45}
+    llm = Recorder(answer=found)
+    make_bot("R", llm, Recorder(answer=new_check("recall"))).reply("Which one?")
+    note = llm.seen[-1][1][-1]["content"]
+    assert "45%" in note and "Y" in note
+
+
+@pytest.mark.parametrize("work", ["recall", "count"])
+def test_revised_bot_answers_when_the_second_look_is_declined(work):
+    class Refuses(Recorder):
+        def json(self, *a):
+            raise Declined("m", "test")
+
+        def chat(self, system, messages, effort=None):
+            if system == prompts.COUNT:
+                raise Declined("m", "test")
+            return super().chat(system, messages)
+
+    llm = Refuses()
+    turn = make_bot("R", llm, Recorder(answer=new_check(work))).reply("How many?")
+    assert turn.reply == "ok" and turn.again == ["(declined: test)"]
+    assert llm.seen[-1][1][-1]["role"] == "user"  # no note that claims something was checked
+
+
+def test_a_declined_request_says_why():
+    from types import SimpleNamespace as S
+    usage = S(input_tokens=1, output_tokens=1)
+    answer = S(stop_reason="refusal", stop_details=S(category="some_filter"), usage=usage, content=[])
+    client = S(messages=S(create=lambda **request: answer))
+    with pytest.raises(Declined, match="some_filter"):
+        ClaudeLLM("claude-haiku-5-5", client=client).chat("s", [{"role": "user", "content": "x"}], effort="high")
 
 
 # --- the tests catch what they should ---
