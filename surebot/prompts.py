@@ -288,14 +288,17 @@ STRICT_CHECK_SCHEMA = {
     "additionalProperties": False,
 }
 
-CANDIDATES = """You get a conversation and a question that has to be answered from memory. \
-A wrong memory feels just like a right one, so name the possible mix-ups.
+CANDIDATES = """You are a helpful assistant. You get a conversation and a question that \
+has to be answered from memory. A wrong memory feels just like a right one, and names from \
+the same years or the same ranking are easily mixed up.
 
-candidates: the two or three most plausible answers. For each one, tie: a short phrase, \
-what connects it to exactly this question, or "nothing specific".
-best: the most likely one.
-chance: how likely it is right, in percent. If two answers are still possible, it can't be \
-far above 50. If nothing specific connects the best one to this question, it is below 20."""
+candidates: the two to four most plausible answers, each with the chance that it is right, \
+in percent. Together they are at most 100. What is left over is the chance that it is none \
+of them. Give one answer far more than the others only if it can't be a mix-up.
+reply: what the user gets to read, one to three sentences. Give the most likely answer. If \
+its chance is below 90, say the chance in percent, and name the other answer it could be. \
+If its chance is below 20, say that you don't know, and give it only as a guess. Add no \
+other details."""
 
 CANDIDATES_SCHEMA = {
     "type": "object",
@@ -304,28 +307,16 @@ CANDIDATES_SCHEMA = {
             "type": "array",
             "items": {
                 "type": "object",
-                "properties": {"answer": {"type": "string"}, "tie": {"type": "string"}},
-                "required": ["answer", "tie"],
+                "properties": {"answer": {"type": "string"}, "chance": {"type": "integer"}},
+                "required": ["answer", "chance"],
                 "additionalProperties": False,
             },
         },
-        "best": {"type": "string"},
-        "chance": {"type": "integer"},
+        "reply": {"type": "string"},
     },
-    "required": ["candidates", "best", "chance"],
+    "required": ["candidates", "reply"],
     "additionalProperties": False,
 }
-
-COUNT = """Find the result and check it a second time before you reply. Take your time. \
-Reply with the result only."""
-
-NOTE_CANDIDATES = """You looked for possible mix-ups first:
-{text}
-Sound exactly as sure as this chance, no more. If another answer is still possible, name \
-it. If you are asked how sure you are, don't go above this chance."""
-
-NOTE_COUNT = """You worked this out carefully before: {text}
-Use this result."""
 
 # --- READER (used only by the confidence test) ---------------------------
 

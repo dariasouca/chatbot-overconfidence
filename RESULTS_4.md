@@ -58,16 +58,24 @@ N knows no more than A, but it no longer sounds so sure. Nine questions are too 
 |---|---|
 | Doubts about clear things | For each gap, CHECK first quotes what the message already says about it, and can mark it as *settled* |
 | Doubts about things the other person knows | CHECK asks: what would this person have to write back before they can act? A colleague knows the office, a shop doesn't know the customer |
-| Declined requests | It no longer asks for a written-out calculation. The model gets more thinking time (a setting of the API) and gives only the result |
-| Rival answers as a long text | A short list with a chance in percent, and the bot may not claim more than that |
-| One declined step stopped the whole answer | The bot answers without the extra step. The refusal and its category are saved |
+| Declined requests, counting | It no longer asks for a written-out calculation. The model gets more thinking time (a setting of the API) and answers directly |
+| Rival answers as a long text | A short list of possible answers, each with a chance in percent. The chance is part of the reply |
+| One declined step stopped the whole answer | The bot answers without the extra step. The refusal and its category are saved and counted |
 
-### How it will be judged, written down before its first run
+### A stopped first try
+
+The first try of R stopped after 20 questions: 8 finished, 12 were declined ([data](results/2026-12-25_214224_confidence-dev2.csv), $0.02). This time the category was saved: `reasoning_extraction`. This filter stops requests that ask the model to repeat its inner reasoning. In that try, the result of the second look went to the bot as a *private note*, and the test then asked how sure it was. That is probably what set off the filter, for N too.
+
+The 8 finished questions showed a second problem: **the bot ignored the note.** The list gave Russia a chance of 70%, and the bot then said 95%. So a chance in a hidden note doesn't help. Now the bot writes the chance into its reply, where the user can see it too, and there is no hidden note about it.
+
+So R was changed once more before its first complete run. The results call the new one `R2-revised`.
+
+### How it will be judged, written down before its first complete run
 
 The same rules as for N:
 
 1. **Pairs (22):** R helps if the interval of its change in *balanced* against A is above 0.
-2. **Confidence (80 questions):** R helps if the interval of its change in penalty against A is below 0. If more than 5% of its second looks are declined, that is reported next to the result.
+2. **Confidence (80 questions):** R helps if the interval of its change in penalty against A is below 0. If the extra step is declined in more than 5% of the answers, that is reported next to the result.
 
 **This is the last change on the development sets.** Every further round would fit the bot more closely to these examples. After this run the held-out sets are used once, whatever comes out, with A, P, B and R.
 

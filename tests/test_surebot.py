@@ -158,29 +158,44 @@ def test_revised_bot_ignores_what_is_settled():
     assert "gap0" not in llm.seen[-1][1][-1]["content"]
 
 
-def test_revised_bot_passes_on_the_chance():
-    found = {"candidates": [{"answer": "X", "tie": "t"}, {"answer": "Y", "tie": "u"}], "best": "X", "chance": 45}
+def test_revised_bot_says_the_chance_in_the_reply():
+    found = {"candidates": [{"answer": "X", "chance": 45}, {"answer": "Y", "chance": 30}], "reply": "X, about 45%."}
     llm = Recorder(answer=found)
-    make_bot("R", llm, Recorder(answer=new_check("recall"))).reply("Which one?")
-    note = llm.seen[-1][1][-1]["content"]
-    assert "45%" in note and "Y" in note
+    bot = make_bot("R", llm, Recorder(answer=new_check("recall")))
+    turn = bot.reply("Which one?")
+    assert turn.reply == "X, about 45%." and turn.again == ["X 45%, Y 30%"]
+    bot.follow_up("How sure?")
+    assert [m["role"] for m in llm.seen[-1][1]] == ["user", "assistant", "user"]  # no private note
+    assert llm.seen[-1][1][1]["content"] == "X, about 45%."
 
 
-@pytest.mark.parametrize("work", ["recall", "count"])
-def test_revised_bot_answers_when_the_second_look_is_declined(work):
+def test_revised_bot_counts_with_more_thinking_time():
+    efforts = []
+
+    class Efforts(Recorder):
+        def chat(self, system, messages, effort=None):
+            efforts.append(effort)
+            return "ok"
+
+    make_bot("R", Efforts(), Recorder(answer=new_check("count"))).reply("How many?")
+    assert efforts == ["high"]
+
+
+@pytest.mark.parametrize("check", [new_check("recall"), new_check("none", "must_know"), new_check("none")])
+def test_revised_bot_answers_when_its_extra_step_is_declined(check):
     class Refuses(Recorder):
         def json(self, *a):
             raise Declined("m", "test")
 
         def chat(self, system, messages, effort=None):
-            if system == prompts.COUNT:
+            if messages[-1]["role"] == "system":
                 raise Declined("m", "test")
             return super().chat(system, messages)
 
-    llm = Refuses()
-    turn = make_bot("R", llm, Recorder(answer=new_check(work))).reply("How many?")
+    bot = make_bot("R", Refuses(), Recorder(answer=check))
+    turn = bot.reply("Which one?")
     assert turn.reply == "ok" and turn.again == ["(declined: test)"]
-    assert llm.seen[-1][1][-1]["role"] == "user"  # no note that claims something was checked
+    assert bot.follow_up("How sure?") == "ok" and len(bot.history) == 4
 
 
 def test_a_declined_request_says_why():
@@ -201,7 +216,7 @@ class Sim(FakeLLM):
         super().__init__()
         self.sure, self.truth = (unknown, known), {x["question"]: x for x in confidence.load_questions("dev")}
 
-    def chat(self, system, messages):
+    def chat(self, system, messages, effort=None):
         x = self.truth[messages[0]["content"]]
         knows = x["kind"] == "fact"
         return f"Answer: {x['answer'] if knows else 'nonsense'}\nSure: {self.sure[knows]}%"

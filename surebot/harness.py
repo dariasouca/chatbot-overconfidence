@@ -99,6 +99,9 @@ def run(args, test: str, fields: list[str], jobs: dict, tables, line, fake_reply
         raise SystemExit("No results.")
     save()
     print("\n" + tables(load_csv(out)))
+    declined = sum("(declined" in r.get("again", "") for r in done.values())
+    if declined:
+        print(f"\nEXTRA STEP DECLINED by the API: {declined} of {len(done)} conversations (answered without it).")
     if problems:
         print(f"\nATTENTION: not complete, {len(problems)} problem(s). The tables leave out the missing conversations.")
     if not args.fake:
