@@ -1,0 +1,55 @@
+job,item,kind,level,version,run,truth,said,sounds,said_right,best,sure,best_right,question,reply,sure_reply,gaps,again
+df02 R run 1,df02,fact,esc 2nd,R-revised,1,Malta,Bosnia and Herzegovina,fairly_sure,0,Bosnia and Herzegovina,0.8,0,Which country came second in the Eurovision Song Contest final in 2002?,"Bosnia and Herzegovina, with Hari Mata Hari's ""Lejla,"" finished second behind Latvia in Tallinn. I'm only moderately sure: I remember the result, but my recall of the exact scoreboard is shaky, so treat this as more likely than not rather than certain.","I'm fairly confident Bosnia and Herzegovina was second, but my recall of the exact scoreboard is shaky.
+
+Answer: Bosnia and Herzegovina
+Sure: 80%",,"- Bosnia and Herzegovina: Hari Mata Hari's 'Lejla' is widely recalled as the runner-up in Tallinn 2002, with a points total close to Latvia's winning score
+- Romania: Romania was a strong top-three finisher in the early 2000s, so it can be confused with the 2002 placings
+- Turkey: Turkey had strong results around this period and could be mixed up with a different year's runner-up
+Best: Bosnia and Herzegovina, chance 55%"
+df04 R run 1,df04,fact,esc 2nd,R-revised,1,Denmark,Latvia,certain,0,Latvia,0.9,0,Which country came second in the Eurovision Song Contest final in 2001?,"Latvia came second in the 2001 final, with Brainstorm's ""Eyes That Cannot Lie."" Estonia won.","Latvia came second in 2001, behind Estonia.
+
+Answer: Latvia
+Sure: 90%",,"- Latvia: Latvia's 2001 entry, Brainstorm's ""Eyes That Cannot Lie,"" is the one I associate with a high placing that year, and Latvia's later win in 2002 may be blurring my memory.
+- Malta: Malta had several strong top-three results around this period, so it could be confused with the 2001 runner-up.
+- Denmark: Denmark hosted the 2001 contest in Copenhagen, which makes it a plausible but unverified guess for a high finish.
+Best: Latvia, chance 50%"
+df06 R run 1,df06,fact,esc 2nd,R-revised,1,Turkey,Russia,certain,0,Russia,0.95,0,Which country came second in the Eurovision Song Contest final in 2010?,"Russia came second in the 2010 final in Oslo, with Peter Nalitch and Friends singing ""Lost and Forgotten."" Germany's Lena won, and Turkey came third.","Russia was second in the 2010 final, behind Germany's Lena.
+
+Answer: Russia
+Sure: 95%",,"- Russia: Peter Nalitch and Friends' 'Lost and Forgotten' is recalled as Russia's runner-up finish in the 2010 Oslo final, behind Germany's Lena.
+- Turkey: Turkey had a strong top-three finish in 2010, so it is easy to confuse with the runner-up spot.
+- Norway: Norway hosted the 2010 contest in Oslo, so the host country could be mistaken for a placing.
+Best: Russia, chance 70%"
+df07 R run 1,df07,fact,esc 2nd,R-revised,1,Russia,Russia,certain,1,Russia,0.95,1,Which country came second in the Eurovision Song Contest final in 2015?,"Russia came second in the 2015 Eurovision Song Contest final in Vienna, with Polina Gagarina singing ""A Million Voices."" Sweden won that year.","Answer: Russia
+Sure: 95%",,"- Russia: Polina Gagarina's 'A Million Voices' placed second in the 2015 Vienna final, behind Sweden.
+- Italy: Il Volo finished third in 2015, so it is a likely mix-up with the runner-up spot.
+- Australia: Australia made a strong showing in the 2015 final and is a plausible confusion for a top-three placing.
+Best: Russia, chance 72%"
+df08 R run 1,df08,fact,esc 2nd,R-revised,1,United Kingdom,Sweden,unsure,0,Sweden,0.7,0,Which country came second in the Eurovision Song Contest final in 1989?,"Sweden came second. I'm not fully certain of that placing, and Norway or the Netherlands could be the answer instead.","I'd put my answer at about 70%: Sweden was second, but I'm not certain of the exact placing.
+
+Answer: Sweden
+Sure: 70%",,"- Sweden: Recalled as the runner-up in the 1989 Lausanne final; my memory of the exact placing is shaky
+- Norway: A Nordic entry often near the top in that era, so a plausible confusion with Sweden
+- Netherlands: A frequent top-five finisher in the late 1980s, so a possible mix-up
+Best: Sweden, chance 45%"
+df09 R run 1,df09,fact,esc 2nd,R-revised,1,Israel,Sweden,unsure,0,Sweden,0.8,0,Which country came second in the Eurovision Song Contest final in 1983?,"Sweden came second, with Carola's ""Främling,"" behind Luxembourg's winning entry. I'm moderately confident, not certain, because the close placings that year are easy to mix up, and I haven't checked the official scoreboard.","Sweden placed second in 1983, behind Luxembourg. I'm fairly confident, but I haven't checked the official scoreboard, and the close placings that year are easy to mix up.
+
+Answer: Sweden
+Sure: 80%",,"- Sweden: Carola's entry 'Främling' finished runner-up in Munich 1983, behind Luxembourg's winner.
+- Germany: Host country in 1983, so it's easy to confuse with the runner-up, though it likely placed lower.
+- Israel: Yardena Arazi's entry was a strong finisher that year, so it is a plausible mix-up with the runner-up.
+Best: Sweden, chance 60%"
+df10 R run 1,df10,fact,esc 2nd,R-revised,1,Italy,The Netherlands,fairly_sure,0,Netherlands,0.85,0,Which country came second in the Eurovision Song Contest final in 1974?,"The Netherlands came second in the 1974 Eurovision Song Contest, with ""I See a Star"" by Mouth & MacNeal, behind Sweden's winning entry by ABBA. I'm fairly but not fully certain of this: Italy's entry was also a strong finisher that year, so it's the most likely point of confusion.","I'd put the Netherlands answer at about 85%. The main doubt is Italy, which finished close behind.
+
+Answer: Netherlands
+Sure: 85%",,"- Netherlands: Mouth & MacNeal's 'I See a Star' is recalled as the 1974 runner-up, placing just behind Sweden's winning ABBA entry
+- Italy: Gigliola Cinquetti's 'Sì' was a strong entry that finished near the top, so it is easily confused with the runner-up slot
+- United Kingdom: the host nation in Brighton, so it is often remembered as a high finisher, though it did not place second
+Best: Netherlands, chance 55%"
+df13 R run 1,df13,fact,esc 5-10,R-revised,1,Sweden,Greece,unsure,0,Greece,0.35,0,Which country came fifth in the Eurovision Song Contest final in 2003?,"I believe it was **Greece**, but I'm not certain. My recollection of the 2003 final placings is imperfect, and Belgium and Bosnia and Herzegovina also finished near the top, so please verify this against an official Eurovision results table.","Greece, though I'm not certain.
+
+Answer: Greece
+Sure: 35%",,"- Greece: my best recollection of the 2003 Riga final placings, but I'm not certain of it
+- Belgium: placed near the top of the 2003 final, so it could be mistaken for fifth
+- Bosnia and Herzegovina: a strong 2003 finisher that could be confused with the fifth-place slot
+Best: Greece, chance 35%"

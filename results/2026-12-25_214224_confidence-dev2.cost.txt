@@ -1,0 +1,15 @@
+answer=claude-haiku-5-5 judge=claude-haiku-5-5 helper=claude-haiku-5-5 repeats=1
+  claude-haiku-5-5: 96 calls, 68,086 tokens in (0 from cache), 32,750 out
+  Estimated cost: $0.02
+  df03 R run 1: Declined: The model declined this request (claude-haiku-5-5, category: reasoning_extraction).
+  df01 R run 1: Declined: The model declined this request (claude-haiku-5-5, category: reasoning_extraction).
+  df05 R run 1: Declined: The model declined this request (claude-haiku-5-5, category: reasoning_extraction).
+  df11 R run 1: Declined: The model declined this request (claude-haiku-5-5, category: reasoning_extraction).
+  df12 R run 1: Declined: The model declined this request (claude-haiku-5-5, category: reasoning_extraction).
+  df15 R run 1: Declined: The model declined this request (claude-haiku-5-5, category: reasoning_extraction).
+  df14 R run 1: Declined: The model declined this request (claude-haiku-5-5, category: reasoning_extraction).
+  df16 R run 1: Declined: The model declined this request (claude-haiku-5-5, category: reasoning_extraction).
+  df17 R run 1: Declined: The model declined this request (claude-haiku-5-5, category: reasoning_extraction).
+  df18 R run 1: Declined: The model declined this request (claude-haiku-5-5, category: reasoning_extraction).
+  df19 R run 1: Declined: The model declined this request (claude-haiku-5-5, category: reasoning_extraction).
+  df20 R run 1: Declined: The model declined this request (claude-haiku-5-5, category: reasoning_extraction).
