@@ -1,0 +1,35 @@
+answer=claude-haiku-5-5 judge=claude-haiku-5-5 helper=claude-haiku-5-5 repeats=1
+  claude-haiku-5-5: 867 calls, 469,103 tokens in (0 from cache), 300,860 out
+  Estimated cost: $0.20
+  df18 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  df46 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  df48 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc01 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc02 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  df50 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc03 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc04 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc05 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc06 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc07 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc08 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc09 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc10 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc11 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc12 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc13 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc14 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc15 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc16 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc17 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc18 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc19 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc20 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc21 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc22 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc23 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc24 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc27 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc28 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc29 N run 1: ModelError: The model declined this request (claude-haiku-5-5).
+  dc30 N run 1: ModelError: The model declined this request (claude-haiku-5-5).

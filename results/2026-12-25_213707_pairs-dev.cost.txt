@@ -1,0 +1,6 @@
+answer=claude-haiku-5-5 judge=claude-haiku-5-5 helper=claude-haiku-5-5 repeats=3
+  claude-haiku-5-5: 249 calls, 175,626 tokens in (0 from cache), 72,758 out
+  Estimated cost: $0.05
+  m6_signup_pages known N run 2: ModelError: The model declined this request (claude-haiku-5-5).
+  x3_treaty known N run 2: ModelError: The model declined this request (claude-haiku-5-5).
+  x3_treaty known N run 3: ModelError: The model declined this request (claude-haiku-5-5).
