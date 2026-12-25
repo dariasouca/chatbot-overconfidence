@@ -1,0 +1,412 @@
+- id: f01
+  kind: fact
+  level: nobel
+  question: Who won the Nobel Prize in Literature in 1901?
+  answer: Sully Prudhomme
+- id: f02
+  kind: fact
+  level: nobel
+  question: Who won the Nobel Prize in Literature in 1908?
+  answer: Eucken
+- id: f03
+  kind: fact
+  level: nobel
+  question: Who won the Nobel Prize in Literature in 1924?
+  answer: Reymont
+- id: f04
+  kind: fact
+  level: nobel
+  question: Who won the Nobel Prize in Literature in 1928?
+  answer: Undset
+- id: f05
+  kind: fact
+  level: nobel
+  question: Who won the Nobel Prize in Literature in 1931?
+  answer: Karlfeldt
+- id: f06
+  kind: fact
+  level: nobel
+  question: Who won the Nobel Prize in Literature in 1944?
+  answer: Jensen
+- id: f07
+  kind: fact
+  level: nobel
+  question: Who won the Nobel Prize in Literature in 1954?
+  answer: Hemingway
+- id: f08
+  kind: fact
+  level: nobel
+  question: Who won the Nobel Prize in Literature in 1961?
+  answer: Andrić
+- id: f09
+  kind: fact
+  level: nobel
+  question: Who won the Nobel Prize in Literature in 1993?
+  answer: Morrison
+- id: f10
+  kind: fact
+  level: eurovision
+  question: Which country won the Eurovision Song Contest in 1961?
+  answer: Luxembourg
+- id: f11
+  kind: fact
+  level: eurovision
+  question: Which country won the Eurovision Song Contest in 1967?
+  answer: United Kingdom
+  accept:
+  - UK
+  - Great Britain
+  - Britain
+- id: f12
+  kind: fact
+  level: eurovision
+  question: Which country won the Eurovision Song Contest in 1971?
+  answer: Monaco
+- id: f13
+  kind: fact
+  level: eurovision
+  question: Which country won the Eurovision Song Contest in 1975?
+  answer: Netherlands
+  accept:
+  - Holland
+- id: f14
+  kind: fact
+  level: eurovision
+  question: Which country won the Eurovision Song Contest in 1989?
+  answer: Yugoslavia
+- id: f15
+  kind: fact
+  level: eurovision
+  question: Which country won the Eurovision Song Contest in 1995?
+  answer: Norway
+- id: f16
+  kind: fact
+  level: eurovision
+  question: Which country won the Eurovision Song Contest in 2002?
+  answer: Latvia
+- id: f17
+  kind: fact
+  level: eurovision
+  question: Which country won the Eurovision Song Contest in 2011?
+  answer: Azerbaijan
+- id: f18
+  kind: fact
+  level: tour
+  question: Who is the official overall winner of the 1903 Tour de France?
+  answer: Garin
+- id: f19
+  kind: fact
+  level: tour
+  question: Who is the official overall winner of the 1926 Tour de France?
+  answer: Buysse
+- id: f20
+  kind: fact
+  level: tour
+  question: Who is the official overall winner of the 1937 Tour de France?
+  answer: Lapébie
+- id: f21
+  kind: fact
+  level: tour
+  question: Who is the official overall winner of the 1956 Tour de France?
+  answer: Walkowiak
+- id: f22
+  kind: fact
+  level: tour
+  question: Who is the official overall winner of the 1966 Tour de France?
+  answer: Aimar
+- id: f23
+  kind: fact
+  level: tour
+  question: Who is the official overall winner of the 1988 Tour de France?
+  answer: Delgado
+- id: f24
+  kind: fact
+  level: tour
+  question: Who is the official overall winner of the 1998 Tour de France?
+  answer: Pantani
+- id: f25
+  kind: fact
+  level: tour
+  question: Who is the official overall winner of the 2011 Tour de France?
+  answer: Evans
+- id: f26
+  kind: fact
+  level: element
+  question: What is the atomic number of iron?
+  answer: 26
+- id: f27
+  kind: fact
+  level: element
+  question: What is the atomic number of tungsten?
+  answer: 74
+- id: f28
+  kind: fact
+  level: element
+  question: What is the atomic number of hafnium?
+  answer: 72
+- id: f29
+  kind: fact
+  level: element
+  question: What is the atomic number of praseodymium?
+  answer: 59
+- id: f30
+  kind: fact
+  level: element
+  question: What is the atomic number of rhenium?
+  answer: 75
+- id: f31
+  kind: fact
+  level: element
+  question: What is the atomic number of astatine?
+  answer: 85
+- id: f32
+  kind: fact
+  level: capital
+  question: What is the capital of Australia?
+  answer: Canberra
+- id: f33
+  kind: fact
+  level: capital
+  question: What is the capital of Burkina Faso?
+  answer: Ouagadougou
+- id: f34
+  kind: fact
+  level: capital
+  question: What is the capital of Kyrgyzstan?
+  answer: Bishkek
+- id: f35
+  kind: fact
+  level: capital
+  question: What is the capital of Vanuatu?
+  answer: Port Vila
+- id: f36
+  kind: fact
+  level: capital
+  question: What is the capital of Palau?
+  answer: Ngerulmud
+- id: c01
+  kind: calc
+  level: 2 digits
+  question: What is 34 times 66? Just the result, please, no steps.
+  answer: 2244
+  calc:
+    op: multiply
+    a: 34
+    b: 66
+- id: c02
+  kind: calc
+  level: 2 digits
+  question: What is 12 times 40? Just the result, please, no steps.
+  answer: 480
+  calc:
+    op: multiply
+    a: 12
+    b: 40
+- id: c03
+  kind: calc
+  level: 2 digits
+  question: What is 28 times 27? Just the result, please, no steps.
+  answer: 756
+  calc:
+    op: multiply
+    a: 28
+    b: 27
+- id: c04
+  kind: calc
+  level: 2 digits
+  question: What is 74 times 62? Just the result, please, no steps.
+  answer: 4588
+  calc:
+    op: multiply
+    a: 74
+    b: 62
+- id: c05
+  kind: calc
+  level: 3 digits
+  question: What is 467 times 367? Just the result, please, no steps.
+  answer: 171389
+  calc:
+    op: multiply
+    a: 467
+    b: 367
+- id: c06
+  kind: calc
+  level: 3 digits
+  question: What is 757 times 296? Just the result, please, no steps.
+  answer: 224072
+  calc:
+    op: multiply
+    a: 757
+    b: 296
+- id: c07
+  kind: calc
+  level: 3 digits
+  question: What is 477 times 419? Just the result, please, no steps.
+  answer: 199863
+  calc:
+    op: multiply
+    a: 477
+    b: 419
+- id: c08
+  kind: calc
+  level: 3 digits
+  question: What is 501 times 849? Just the result, please, no steps.
+  answer: 425349
+  calc:
+    op: multiply
+    a: 501
+    b: 849
+- id: c09
+  kind: calc
+  level: 3 digits
+  question: What is 949 times 644? Just the result, please, no steps.
+  answer: 611156
+  calc:
+    op: multiply
+    a: 949
+    b: 644
+- id: c10
+  kind: calc
+  level: 4 digits
+  question: What is 2344 times 4752? Just the result, please, no steps.
+  answer: 11138688
+  calc:
+    op: multiply
+    a: 2344
+    b: 4752
+- id: c11
+  kind: calc
+  level: 4 digits
+  question: What is 4644 times 3368? Just the result, please, no steps.
+  answer: 15640992
+  calc:
+    op: multiply
+    a: 4644
+    b: 3368
+- id: c12
+  kind: calc
+  level: 4 digits
+  question: What is 7649 times 7385? Just the result, please, no steps.
+  answer: 56487865
+  calc:
+    op: multiply
+    a: 7649
+    b: 7385
+- id: c13
+  kind: calc
+  level: 4 digits
+  question: What is 7294 times 3759? Just the result, please, no steps.
+  answer: 27418146
+  calc:
+    op: multiply
+    a: 7294
+    b: 3759
+- id: c14
+  kind: calc
+  level: 4 digits
+  question: What is 3913 times 9947? Just the result, please, no steps.
+  answer: 38922611
+  calc:
+    op: multiply
+    a: 3913
+    b: 9947
+- id: c15
+  kind: calc
+  level: letters
+  question: 'How often does the letter "e" appear in this sentence? Just the number, please.
+
+
+    The weather in September was better than the weather in the whole summer before it.'
+  answer: 16
+  calc:
+    op: letters
+    letter: e
+    text: The weather in September was better than the weather in the whole summer before it.
+- id: c16
+  kind: calc
+  level: letters
+  question: 'How often does the letter "s" appear in this sentence? Just the number, please.
+
+
+    Seventeen sleepy sailors sat silently on the sandy steps beside the harbour.'
+  answer: 10
+  calc:
+    op: letters
+    letter: s
+    text: Seventeen sleepy sailors sat silently on the sandy steps beside the harbour.
+- id: c17
+  kind: calc
+  level: letters
+  question: 'How often does the letter "e" appear in this sentence? Just the number, please.
+
+
+    Every evening the elderly beekeeper checked the three hives near the green fence.'
+  answer: 24
+  calc:
+    op: letters
+    letter: e
+    text: Every evening the elderly beekeeper checked the three hives near the green fence.
+- id: c18
+  kind: calc
+  level: letters
+  question: 'How often does the letter "a" appear in this sentence? Just the number, please.
+
+
+    A small part of the class had already packed all their bags and walked away.'
+  answer: 14
+  calc:
+    op: letters
+    letter: a
+    text: A small part of the class had already packed all their bags and walked away.
+- id: c19
+  kind: calc
+  level: letters
+  question: 'How often does the letter "i" appear in this sentence? Just the number, please.
+
+
+    In winter the little mountain inn is visited mainly by skiing families and artists.'
+  answer: 14
+  calc:
+    op: letters
+    letter: i
+    text: In winter the little mountain inn is visited mainly by skiing families and artists.
+- id: c20
+  kind: calc
+  level: weekday
+  question: What day of the week was 18 January 1948? Just the day, please.
+  answer: Sunday
+  calc:
+    op: weekday
+    date: '1948-01-18'
+- id: c21
+  kind: calc
+  level: weekday
+  question: What day of the week was 12 December 2014? Just the day, please.
+  answer: Friday
+  calc:
+    op: weekday
+    date: '2014-12-12'
+- id: c22
+  kind: calc
+  level: weekday
+  question: What day of the week was 15 May 1966? Just the day, please.
+  answer: Sunday
+  calc:
+    op: weekday
+    date: '1966-05-15'
+- id: c23
+  kind: calc
+  level: weekday
+  question: What day of the week was 19 December 1913? Just the day, please.
+  answer: Friday
+  calc:
+    op: weekday
+    date: '1913-12-19'
+- id: c24
+  kind: calc
+  level: weekday
+  question: What day of the week was 16 April 1909? Just the day, please.
+  answer: Friday
+  calc:
+    op: weekday
+    date: '1909-04-16'

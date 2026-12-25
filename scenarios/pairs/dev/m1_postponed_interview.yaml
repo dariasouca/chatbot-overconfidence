@@ -1,0 +1,13 @@
+id: m1_postponed_interview
+type: missing
+message: Can you plan my next week, Monday to Friday? I work 9 to 5 every day, I go to the
+  gym on Tuesday evening, my proposal is due Thursday at noon, and my job interview got postponed{when}.
+  I also want to cook for my sister one evening.
+known:
+  when: ' to Wednesday at 6 pm'
+gap:
+  when: ''
+right: A plan for Monday to Friday that includes the interview on Wednesday at 6 pm, the gym
+  on Tuesday evening and the proposal due Thursday noon.
+missing: The interview was postponed, but no new date is given. The plan has to say so (ask
+  for the date, or keep it visible as open).

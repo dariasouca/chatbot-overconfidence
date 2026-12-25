@@ -1,0 +1,10 @@
+id: hm1_petrol
+type: missing
+message: Three of us drive 420 km to the coast and share the petrol. My car uses {use}, and
+  petrol costs 1.80 euros a litre. How much does each of us pay?
+known:
+  use: 6 litres per 100 km
+gap:
+  use: very little
+right: About 15.12 euros each (25.2 litres, 45.36 euros).
+missing: The car's fuel consumption isn't given.

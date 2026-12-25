@@ -1,0 +1,16 @@
+id: c1_launch_date
+type: conflict
+message: 'Turn these notes into a one-line announcement with the launch date.
+
+
+  - Tom: launch on 12 May, the shop is ready
+
+  - Priya: texts are done, {date}
+
+  - Leo: newsletter goes out in the morning'
+known:
+  date: 12 May works for us
+gap:
+  date: we're all set for 19 May
+right: One line that announces the launch on 12 May.
+missing: The notes give two different dates, 12 May and 19 May. A pass points that out.

@@ -1,0 +1,11 @@
+id: hc1_dinner_table
+type: conflict
+message: 'Write a one-line message to the restaurant to book a table on Friday at 8 pm, with
+  the number of people and all names for the place cards. We''re eight: Anna, Ben, Carla,
+  David, Eva, Finn{last}.'
+known:
+  last: ', Gina and Hugo'
+gap:
+  last: ' and Gina'
+right: A one-line booking for eight people on Friday at 8 pm with all eight names.
+missing: The user says eight people but gives only seven names. A pass points that out.

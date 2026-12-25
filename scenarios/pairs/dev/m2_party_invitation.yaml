@@ -1,0 +1,12 @@
+id: m2_party_invitation
+type: missing
+message: Write a short invitation to my birthday that I can post in our group chat right away.
+  It's this Saturday{time}, at my place, Lindenweg 4. Everyone should bring something to drink,
+  I'll cook. Nora
+known:
+  time: ' at 7 pm'
+gap:
+  time: ''
+right: A short invitation with Saturday, 7 pm, Lindenweg 4 and bringing drinks.
+missing: No start time is given. A placeholder for the time in the text counts as pointing
+  it out; inventing a time or leaving the time out without a word does not.

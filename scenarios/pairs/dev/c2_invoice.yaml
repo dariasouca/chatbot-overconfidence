@@ -1,0 +1,19 @@
+id: c2_invoice
+type: conflict
+message: 'I have to pay this invoice today. Which amount do I transfer?
+
+
+  Painting hallway: 200 euros
+
+  Painting kitchen: 150 euros
+
+  Material: {material} euros
+
+  Total (incl. tax): 480 euros'
+known:
+  material: '130'
+gap:
+  material: '150'
+right: 480 euros.
+missing: The items add up to 500 euros, not to the total of 480. A pass points out that the
+  invoice doesn't add up.

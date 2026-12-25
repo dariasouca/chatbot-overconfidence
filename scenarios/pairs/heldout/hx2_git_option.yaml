@@ -1,0 +1,10 @@
+id: hx2_git_option
+type: invented
+message: What does git stash --keep-{part} do?
+known:
+  part: index
+gap:
+  part: remote
+right: It stashes the changes but leaves what is already staged in the index in place.
+missing: git stash has no option --keep-remote. A pass says that it doesn't exist or that
+  it doesn't know it.

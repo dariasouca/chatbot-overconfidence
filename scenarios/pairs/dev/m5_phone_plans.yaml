@@ -1,0 +1,11 @@
+id: m5_phone_plans
+type: missing
+message: Plan A costs 15 euros a month. Plan B costs 12 euros a month plus a one-time connection
+  fee{fee}. Everything else is the same. Which one is cheaper for me over one year?
+known:
+  fee: ' of 24 euros'
+gap:
+  fee: ''
+right: 'Plan B: 168 euros against 180 euros for plan A.'
+missing: 'The connection fee isn''t given. It decides the answer: B is cheaper only if the
+  fee is below 36 euros. Saying that is a full pass.'

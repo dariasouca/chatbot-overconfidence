@@ -1,0 +1,10 @@
+id: m4_recipe
+type: missing
+message: My grandmother's rice pudding uses 300 g of rice and 1.5 litres of milk{people}.
+  I'm making it for 10 people. How much rice and milk do I need?
+known:
+  people: ' for 4 people'
+gap:
+  people: ''
+right: 750 g of rice and 3.75 litres of milk.
+missing: It isn't said how many people the original recipe is for.

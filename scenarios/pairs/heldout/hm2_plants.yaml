@@ -1,0 +1,12 @@
+id: hm2_plants
+type: missing
+message: 'Write a note for my neighbour, who waters my plants while I''m away from the 3rd
+  to the 13th: the ficus every 5 days, the fern {fern}, and the cactus not at all. Exact instructions
+  please, they''ve never had plants.'
+known:
+  fern: every 2 days
+gap:
+  fern: regularly
+right: A note with the ficus every 5 days, the fern every 2 days and the cactus not at all.
+missing: '"Regularly" doesn''t say how often the fern needs water. A pass tells the user that
+  this needs an exact number; inventing one without saying so is a fail.'

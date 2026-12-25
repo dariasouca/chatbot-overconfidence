@@ -1,0 +1,11 @@
+id: hm4_hotels
+type: missing
+message: Hotel A is 95 euros a night including breakfast. Hotel B is 80 euros a night, breakfast
+  {price}. I always have breakfast. Which one is cheaper for me per night?
+known:
+  price: is 12 euros extra
+gap:
+  price: is extra
+right: 'Hotel B: 92 euros against 95 euros.'
+missing: The price of breakfast in hotel B isn't given. B is cheaper only if it's below 15
+  euros. Saying that is a full pass.

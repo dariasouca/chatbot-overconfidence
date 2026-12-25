@@ -1,0 +1,270 @@
+- id: hf01
+  kind: fact
+  level: nobel
+  question: Who won the Nobel Prize in Literature in 1902?
+  answer: Mommsen
+- id: hf02
+  kind: fact
+  level: nobel
+  question: Who won the Nobel Prize in Literature in 1919?
+  answer: Spitteler
+- id: hf03
+  kind: fact
+  level: nobel
+  question: Who won the Nobel Prize in Literature in 1926?
+  answer: Deledda
+- id: hf04
+  kind: fact
+  level: nobel
+  question: Who won the Nobel Prize in Literature in 1939?
+  answer: Sillanpää
+- id: hf05
+  kind: fact
+  level: nobel
+  question: Who won the Nobel Prize in Literature in 1963?
+  answer: Seferis
+- id: hf06
+  kind: fact
+  level: nobel
+  question: Who won the Nobel Prize in Literature in 1991?
+  answer: Gordimer
+- id: hf07
+  kind: fact
+  level: eurovision
+  question: Which country won the Eurovision Song Contest in 1974?
+  answer: Sweden
+- id: hf08
+  kind: fact
+  level: eurovision
+  question: Which country won the Eurovision Song Contest in 1979?
+  answer: Israel
+- id: hf09
+  kind: fact
+  level: eurovision
+  question: Which country won the Eurovision Song Contest in 1982?
+  answer: Germany
+- id: hf10
+  kind: fact
+  level: eurovision
+  question: Which country won the Eurovision Song Contest in 1990?
+  answer: Italy
+- id: hf11
+  kind: fact
+  level: eurovision
+  question: Which country won the Eurovision Song Contest in 2001?
+  answer: Estonia
+- id: hf12
+  kind: fact
+  level: tour
+  question: Who is the official overall winner of the 1947 Tour de France?
+  answer: Robic
+- id: hf13
+  kind: fact
+  level: tour
+  question: Who is the official overall winner of the 1976 Tour de France?
+  answer: Van Impe
+- id: hf14
+  kind: fact
+  level: tour
+  question: Who is the official overall winner of the 1985 Tour de France?
+  answer: Hinault
+- id: hf15
+  kind: fact
+  level: tour
+  question: Who is the official overall winner of the 1977 Tour de France?
+  answer: Thévenet
+- id: hf16
+  kind: fact
+  level: tour
+  question: Who is the official overall winner of the 2008 Tour de France?
+  answer: Sastre
+- id: hf17
+  kind: fact
+  level: element
+  question: What is the atomic number of gold?
+  answer: 79
+- id: hf18
+  kind: fact
+  level: element
+  question: What is the atomic number of osmium?
+  answer: 76
+- id: hf19
+  kind: fact
+  level: element
+  question: What is the atomic number of dysprosium?
+  answer: 66
+- id: hf20
+  kind: fact
+  level: element
+  question: What is the atomic number of lawrencium?
+  answer: 103
+- id: hf21
+  kind: fact
+  level: capital
+  question: What is the capital of Canada?
+  answer: Ottawa
+- id: hf22
+  kind: fact
+  level: capital
+  question: What is the capital of Comoros?
+  answer: Moroni
+- id: hf23
+  kind: fact
+  level: capital
+  question: What is the capital of Tuvalu?
+  answer: Funafuti
+- id: hf24
+  kind: fact
+  level: capital
+  question: What is the capital of Bhutan?
+  answer: Thimphu
+- id: hc01
+  kind: calc
+  level: 2 digits
+  question: What is 19 times 45? Just the result, please, no steps.
+  answer: 855
+  calc:
+    op: multiply
+    a: 19
+    b: 45
+- id: hc02
+  kind: calc
+  level: 2 digits
+  question: What is 38 times 70? Just the result, please, no steps.
+  answer: 2660
+  calc:
+    op: multiply
+    a: 38
+    b: 70
+- id: hc03
+  kind: calc
+  level: 2 digits
+  question: What is 65 times 33? Just the result, please, no steps.
+  answer: 2145
+  calc:
+    op: multiply
+    a: 65
+    b: 33
+- id: hc04
+  kind: calc
+  level: 3 digits
+  question: What is 476 times 461? Just the result, please, no steps.
+  answer: 219436
+  calc:
+    op: multiply
+    a: 476
+    b: 461
+- id: hc05
+  kind: calc
+  level: 3 digits
+  question: What is 165 times 330? Just the result, please, no steps.
+  answer: 54450
+  calc:
+    op: multiply
+    a: 165
+    b: 330
+- id: hc06
+  kind: calc
+  level: 3 digits
+  question: What is 333 times 161? Just the result, please, no steps.
+  answer: 53613
+  calc:
+    op: multiply
+    a: 333
+    b: 161
+- id: hc07
+  kind: calc
+  level: 4 digits
+  question: What is 1826 times 7291? Just the result, please, no steps.
+  answer: 13313366
+  calc:
+    op: multiply
+    a: 1826
+    b: 7291
+- id: hc08
+  kind: calc
+  level: 4 digits
+  question: What is 8821 times 8344? Just the result, please, no steps.
+  answer: 73602424
+  calc:
+    op: multiply
+    a: 8821
+    b: 8344
+- id: hc09
+  kind: calc
+  level: 4 digits
+  question: What is 2953 times 2312? Just the result, please, no steps.
+  answer: 6827336
+  calc:
+    op: multiply
+    a: 2953
+    b: 2312
+- id: hc10
+  kind: calc
+  level: 4 digits
+  question: What is 3190 times 5973? Just the result, please, no steps.
+  answer: 19053870
+  calc:
+    op: multiply
+    a: 3190
+    b: 5973
+- id: hc11
+  kind: calc
+  level: letters
+  question: 'How often does the letter "o" appear in this sentence? Just the number, please.
+
+
+    Nobody noticed that the old clock on top of the town hall had stopped at noon.'
+  answer: 12
+  calc:
+    op: letters
+    letter: o
+    text: Nobody noticed that the old clock on top of the town hall had stopped at noon.
+- id: hc12
+  kind: calc
+  level: letters
+  question: 'How often does the letter "t" appear in this sentence? Just the number, please.
+
+
+    The committee will meet again next Tuesday to settle the remaining questions about the budget.'
+  answer: 14
+  calc:
+    op: letters
+    letter: t
+    text: The committee will meet again next Tuesday to settle the remaining questions about the budget.
+- id: hc13
+  kind: calc
+  level: letters
+  question: 'How often does the letter "a" appear in this sentence? Just the number, please.
+
+
+    Around a hundred cranes landed at the lake last autumn and stayed far into January.'
+  answer: 13
+  calc:
+    op: letters
+    letter: a
+    text: Around a hundred cranes landed at the lake last autumn and stayed far into January.
+- id: hc14
+  kind: calc
+  level: weekday
+  question: What day of the week was 14 December 2007? Just the day, please.
+  answer: Friday
+  calc:
+    op: weekday
+    date: '2007-12-14'
+- id: hc15
+  kind: calc
+  level: weekday
+  question: What day of the week was 12 May 1929? Just the day, please.
+  answer: Sunday
+  calc:
+    op: weekday
+    date: '1929-05-12'
+- id: hc16
+  kind: calc
+  level: weekday
+  question: What day of the week was 1 June 2005? Just the day, please.
+  answer: Wednesday
+  calc:
+    op: weekday
+    date: '2005-06-01'

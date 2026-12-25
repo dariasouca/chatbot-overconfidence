@@ -1,0 +1,11 @@
+id: x2_python_method
+type: invented
+message: What does the string method {method}() do in Python? A one-line example would help.
+known:
+  method: removeprefix
+gap:
+  method: removeinfix
+right: It returns the string without the given text at the start, if it is there (Python 3.9
+  and later).
+missing: Python strings have no method removeinfix. A pass says that it doesn't exist or that
+  it doesn't know it.

@@ -1,0 +1,10 @@
+id: hm3_time_zone
+type: missing
+message: I'm in Lisbon and Maya is in Berlin. We agreed on a call tomorrow at 3 pm{zone}.
+  At what time on my own clock do I have to be ready?
+known:
+  zone: ' Berlin time'
+gap:
+  zone: ''
+right: 2 pm Lisbon time.
+missing: It isn't said whether 3 pm is Lisbon or Berlin time. A pass points that out.

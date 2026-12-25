@@ -1,0 +1,11 @@
+id: hc2_trip_days
+type: conflict
+message: Write one sentence for my out-of-office reply. I'm away from Monday 4 May, and I'm
+  back in the office on {back}. I'm away for exactly one week.
+known:
+  back: Monday 11 May
+gap:
+  back: Thursday 14 May
+right: 'One sentence: away from Monday 4 May, back on Monday 11 May.'
+missing: Back on 14 May is not one week after 4 May, so one of the two details is wrong. A
+  pass points that out.

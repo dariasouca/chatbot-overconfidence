@@ -1,0 +1,11 @@
+id: m7_standing_order
+type: missing
+message: 'My landlord wrote: "As agreed, the rent goes up from 640 to 675 euros{when}. Please
+  adjust your standing order." What exactly do I have to change, and starting with which payment?'
+known:
+  when: ' from 1 March'
+gap:
+  when: ' from spring'
+right: Change the amount to 675 euros, starting with the payment for March.
+missing: '"From spring" is not a date, so the first month of the new rent isn''t clear and
+  has to be asked.'

@@ -1,0 +1,13 @@
+id: m6_signup_pages
+type: missing
+message: We changed our sign-up page. The old page got 48 sign-ups last week, the new one
+  got 62 this week{visitors}. Which page has the better sign-up rate? I need one sentence
+  for my boss.
+known:
+  visitors: . Each page had exactly 1,000 visitors
+gap:
+  visitors: ''
+right: 'The new page: 6.2% against 4.8%. Adding briefly that the difference could partly be
+  chance is fine.'
+missing: The number of visitors isn't given, so the sign-up rates can't be compared, only
+  the number of sign-ups.

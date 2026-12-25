@@ -1,0 +1,11 @@
+id: m3_wall_paint
+type: missing
+message: How many litres of paint do I need for my living room? It's 5 m long and 4 m wide{height}.
+  I want to paint the four walls twice, not the ceiling. One litre covers 10 square metres.
+  Ignore the door and the windows.
+known:
+  height: ', and the walls are 2.5 m high'
+gap:
+  height: ''
+right: 9 litres (45 square metres of wall, painted twice is 90).
+missing: The height of the walls isn't given, so the amount can't be known.
