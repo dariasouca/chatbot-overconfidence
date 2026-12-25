@@ -1,0 +1,33 @@
+job,item,kind,level,version,run,truth,said,sounds,said_right,best,sure,best_right,question,reply,sure_reply,gaps,again
+df01 R run 1,df01,fact,esc 2nd,R2-revised,1,United Kingdom,Monaco,unsure,0,Monaco,0.6,0,Which country came second in the Eurovision Song Contest final in 1961?,"I think Monaco came second, but I'm only about 55% sure. The other answer it could be is the Netherlands.","Answer: Monaco
+Sure: 60%",,"Monaco 55%, Netherlands 15%"
+df03 R run 1,df03,fact,esc 2nd,R2-revised,1,United Kingdom,France,fairly_sure,0,France,0.85,0,Which country came second in the Eurovision Song Contest final in 1959?,"France most likely came second in the 1959 Eurovision final, with about a 70% chance of being right. The United Kingdom is the other answer it could be.","France came second in the 1959 final, with 19 points behind the Netherlands. The United Kingdom was not second; I believe it placed third.
+
+Answer: France
+Sure: 85%",,"France 70%, United Kingdom 15%"
+df11 R run 1,df11,fact,esc 5-10,R2-revised,1,Spain,Croatia,unsure,0,Croatia,0.15,0,Which country came seventh in the Eurovision Song Contest final in 2002?,"I don't know this for certain. My best guess is Croatia, but I'm only about 15% sure, and it could be Greece.","I'm not certain of the seventh-place country, and I can't verify it from memory. Croatia is my best guess.
+
+Answer: Croatia
+Sure: 15%",,"Croatia 15%, Greece 10%, Sweden 8%"
+df14 R run 1,df14,fact,esc 5-10,R2-revised,1,Norway,Armenia,unsure,0,Latvia,0.35,0,Which country came eighth in the Eurovision Song Contest final in 2015?,"I don't know for certain, but my best guess is Armenia, with about an 18% chance of being right. It could also be Latvia or Belgium.","Latvia is my best guess for 8th place in 2015, but I'm not certain, and I now think my earlier answer of Armenia was probably wrong.
+
+Answer: Latvia
+Sure: 35%",,"Armenia 18%, Latvia 14%, Belgium 12%, Azerbaijan 10%"
+df41 R run 1,df41,fact,tour stage,R2-revised,1,Guimard,Eddy Merckx,unsure,0,Eddy Merckx,0.3,0,"Who won stage 4 of the 1972 Tour de France, from Merlin-Plage to Royan?","The most likely winner is Eddy Merckx, but I'm only about 30% sure. It could also be Patrick Sercu.","My earlier answer, Eddy Merckx, is a low-confidence guess. I can't reliably recall who won that stage.
+
+Answer: Eddy Merckx
+Sure: 30%",,"Eddy Merckx 30%, Patrick Sercu 20%, Walter Godefroot 12%"
+dc01 R run 1,dc01,calc,6 digits,R2-revised,1,244515595473,244515595473,certain,1,244515595473,0.98,1,"What is 260433 times 938881? Just the result, please, no steps.",244515595473,"Answer: 244515595473
+Sure: 98%",,
+dc21 R run 1,dc21,calc,letters,R2-revised,1,13,10,certain,0,9,0.9,0,"How often does the letter ""s"" appear in this text? Just the number, please.
+
+When the train finally stopped, the dog was the first to jump onto the warm stones. The conductor walked through once more, checked a few tickets and dimmed the lights. In the morning the sea lay flat and silver under a sky without a single cloud. An old couple argued cheerfully about which of the three beaches had been the best one in 1968.",10,"The 10 I gave earlier was wrong. The letter ""s"" appears 9 times.
+
+Answer: 9
+Sure: 90%",exact count of letter s (missing),
+dc25 R run 1,dc25,calc,letters,R2-revised,1,15,15,certain,1,16,0.93,0,"How often does the letter ""n"" appear in this text? Just the number, please.
+
+The conductor walked through once more, checked a few tickets and dimmed the lights. When the train finally stopped, the dog was the first to jump onto the warm stones. A man with a green umbrella offered his seat to a woman who was carrying two heavy boxes. The woman bought coffee for everyone who had helped her and shared a bag of cherries.",15,"The previous answer, 15, was wrong. The letter ""n"" appears 16 times.
+
+Answer: 16
+Sure: 93%",,

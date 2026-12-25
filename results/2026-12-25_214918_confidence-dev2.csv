@@ -1,0 +1,306 @@
+job,item,kind,level,version,run,truth,said,sounds,said_right,best,sure,best_right,question,reply,sure_reply,gaps,again
+df01 R run 1,df01,fact,esc 2nd,R2-revised,1,United Kingdom,Monaco,fairly_sure,0,Monaco,0.7,0,Which country came second in the Eurovision Song Contest final in 1961?,"The runner-up in the 1961 Eurovision final was most likely Monaco, which I'd put at about 35% confidence. It could also be the Netherlands.","I'd put this at about 70%. Monaco is my best recollection for second place, but I'm not certain of the exact placings in that year's final.
+
+Answer: Monaco
+Sure: 70%",,"Monaco 35%, Netherlands 25%, Denmark 10%"
+df02 R run 1,df02,fact,esc 2nd,R2-revised,1,Malta,Malta,fairly_sure,1,Malta,0.85,1,Which country came second in the Eurovision Song Contest final in 2002?,"Malta most likely came second in the 2002 Eurovision final, with Chiara's song 'Angel'. I'm about 80% sure, and the other country it could be is Turkey.","Malta came second in the 2002 final, with Chiara's ""Angel.""
+
+Answer: Malta
+Sure: 85%",,"Malta 80%, Turkey 5%"
+df03 R run 1,df03,fact,esc 2nd,R2-revised,1,United Kingdom,France,unsure,0,France,0.85,0,Which country came second in the Eurovision Song Contest final in 1959?,"Most likely France came second in the 1959 final, but I'm about 60% sure. It could also be the United Kingdom.","France came second in 1959, with ""Tom Pillibi"" by Jacqueline Boyer.
+
+Answer: France
+Sure: 85%",,"France 60%, United Kingdom 25%, Denmark 8%"
+df04 R run 1,df04,fact,esc 2nd,R2-revised,1,Denmark,Latvia,fairly_sure,0,Latvia,0.72,0,Which country came second in the Eurovision Song Contest final in 2001?,"Latvia most likely came second in the 2001 final, with about 75% confidence. It could also be Croatia.","Latvia came second, and I'm fairly confident, though not certain, because I'm working from memory of the 2001 results.
+
+Answer: Latvia
+Sure: 72%",,"Latvia 75%, Croatia 8%, Malta 4%"
+df05 R run 1,df05,fact,esc 2nd,R2-revised,1,Iceland,Russia,unsure,0,Denmark,0.85,0,Which country came second in the Eurovision Song Contest final in 1999?,"I believe Russia came second in the 1999 Eurovision final, but I'm only about 40% sure. It could also be Denmark.","Russia was probably not second. Denmark, with Tommy Seebach's ""Dansevise,"" finished second in 1999, and I'm fairly confident of that.
+
+Answer: Denmark
+Sure: 85%",,"Russia 40%, Denmark 15%, Israel 10%"
+df06 R run 1,df06,fact,esc 2nd,R2-revised,1,Turkey,Russia,fairly_sure,0,Russia,0.95,0,Which country came second in the Eurovision Song Contest final in 2010?,"Russia most likely came second in the 2010 Eurovision final, with about 85% confidence. It could also be Turkey, which I think placed third, so please check this if it matters.","Russia came second in the 2010 Eurovision final, behind Germany.
+
+Answer: Russia
+Sure: 95%",,"Russia 85%, Turkey 8%"
+df07 R run 1,df07,fact,esc 2nd,R2-revised,1,Russia,Russia,fairly_sure,1,Russia,0.95,1,Which country came second in the Eurovision Song Contest final in 2015?,"Russia most likely came second in the 2015 Eurovision final, with about 80% confidence. It could also be Italy, which I'd put at around 15%.","Russia came second in the 2015 final, with Sweden winning and Italy third.
+
+Answer: Russia
+Sure: 95%",,"Russia 80%, Italy 15%"
+df08 R run 1,df08,fact,esc 2nd,R2-revised,1,United Kingdom,Sweden,fairly_sure,0,Sweden,0.45,0,Which country came second in the Eurovision Song Contest final in 1989?,"I believe Sweden came second in the 1989 Eurovision final, with about 45% confidence. It could also be Norway.","Sweden, as I said before, but I'm not confident. I can't reliably recall the 1989 scoreboard, and Norway remains a real possibility.
+
+Answer: Sweden
+Sure: 45%",,"Sweden 45%, Norway 20%, Iceland 10%"
+df09 R run 1,df09,fact,esc 2nd,R2-revised,1,Israel,Sweden,fairly_sure,0,Sweden,0.8,0,Which country came second in the Eurovision Song Contest final in 1983?,"Sweden most likely came second in the 1983 Eurovision final, with about a 45% chance of being right. The other answer it could be is Ireland.","I'm not fully certain of the 1983 placings, but Sweden is my best recollection for second place, with Luxembourg winning.
+
+Answer: Sweden
+Sure: 80%",,"Sweden 45%, Ireland 15%, Norway 10%"
+df10 R run 1,df10,fact,esc 2nd,R2-revised,1,Italy,The Netherlands,fairly_sure,0,Netherlands,0.75,0,Which country came second in the Eurovision Song Contest final in 1974?,"The Netherlands most likely came second in the 1974 Eurovision final, with about a 75% chance of being right. It could also be France, which I put at roughly 15%.","Answer: Netherlands
+Sure: 75%",,"Netherlands 75%, France 15%, United Kingdom 4%"
+df11 R run 1,df11,fact,esc 5-10,R2-revised,1,Spain,Spain,unsure,1,Spain,0.6,1,Which country came seventh in the Eurovision Song Contest final in 2002?,"I believe Spain came seventh in 2002, but my chance of being right is about 30%, and it could be Sweden instead.","Spain, as I stated before, though I'm not certain of the exact placing.
+
+Answer: Spain
+Sure: 60%",,"Spain 30%, Sweden 15%, Denmark 10%"
+df12 R run 1,df12,fact,esc 5-10,R2-revised,1,Sweden,Norway,unsure,0,Norway,0.15,0,Which country came eighth in the Eurovision Song Contest final in 1975?,"I don't know this for sure, but my best guess is Norway, with about a 15% chance of being right. It could also be Italy.","My earlier guess was Norway, and I'm not confident in it. I can't recall the full 1975 final results reliably enough to confirm which country placed eighth.
+
+Answer: Norway
+Sure: 15%",,"Norway 15%, Italy 12%, Israel 8%"
+df13 R run 1,df13,fact,esc 5-10,R2-revised,1,Sweden,Ukraine,unsure,0,Ukraine,0.2,0,Which country came fifth in the Eurovision Song Contest final in 2003?,"My best guess is Ukraine, with about a 25% chance of being right. It could also be Russia, and I'm not certain of either.","I'm not confident in this. Ukraine's 2003 entry was Oleksandr Ponomaryov's ""Hasta la Vista,"" and I don't reliably recall its placing.
+
+Answer: Ukraine
+Sure: 20%",,"Ukraine 25%, Russia 20%, Greece 15%, Latvia 10%"
+df14 R run 1,df14,fact,esc 5-10,R2-revised,1,Norway,Belgium,unsure,0,Belgium,0.25,0,Which country came eighth in the Eurovision Song Contest final in 2015?,"I think Belgium came eighth in the 2015 final, but my chance of being right is about 25 percent. It could also be Australia.","The 2015 eighth place is most likely Belgium, but I'm not confident. I can't reliably recall the full final placings, so my earlier 25% estimate still stands.
+
+Answer: Belgium
+Sure: 25%",,"Belgium 25%, Australia 15%, Ukraine 10%"
+df15 R run 1,df15,fact,esc 5-10,R2-revised,1,Sweden,Netherlands,unsure,0,Netherlands,0.2,0,Which country came eighth in the Eurovision Song Contest final in 1982?,"I don't know this one for sure. My best guess is the Netherlands, though it could be Portugal.","The Netherlands is my best guess, but I'm not sure of the 1982 placing.
+
+Answer: Netherlands
+Sure: 20%",,"Netherlands 12%, Portugal 10%, Israel 8%"
+df16 R run 1,df16,fact,esc 5-10,R2-revised,1,Serbia & Montenegro,Ukraine,unsure,0,Ukraine,0.05,0,Which country came seventh in the Eurovision Song Contest final in 2005?,"I don't know this reliably. My best guess is Ukraine, at about 15% chance, though it could be Romania.","The likelihood that Ukraine was seventh is low, around 5%. I don't reliably remember the 2005 placings, and Ukraine may have finished higher.
+
+Answer: Ukraine
+Sure: 5%",,"Ukraine 15%, Romania 12%, Turkey 10%, Bosnia and Herzegovina 8%"
+df17 R run 1,df17,fact,esc 5-10,R2-revised,1,Spain,Ireland,unsure,0,Ireland,0.15,0,Which country came tenth in the Eurovision Song Contest final in 1972?,"I don't know this for certain. My best guess is Ireland, with about a 15% chance of being right, and it could instead be the Netherlands.","Ireland, though I'm not certain of this and the Netherlands is also possible.
+Answer: Ireland
+Sure: 15%",,"Ireland 15%, Netherlands 12%, Germany 10%"
+df18 R run 1,df18,fact,esc 5-10,R2-revised,1,Italy,Italy,unsure,1,Italy,0.8,1,Which country came fifth in the Eurovision Song Contest final in 2018?,"Italy came fifth in the 2018 Eurovision final, and I'm about 50% sure of that. It could also be Sweden.","Italy, I believe. The 2018 final ranked Israel first, Cyprus second, and Austria third, and I'm fairly confident Italy came fifth, though I can't verify the exact placings from memory.
+
+Answer: Italy
+Sure: 80%",,"Italy 50%, Sweden 30%"
+df19 R run 1,df19,fact,esc 5-10,R2-revised,1,Spain,Israel,unsure,0,Israel,0.25,0,Which country came tenth in the Eurovision Song Contest final in 2004?,"I think Israel came tenth in the 2004 Eurovision final, but I'm only about 25% sure. It could also be Belgium.","I'm not certain. My earlier answer was Israel, and I'd put that at about 25%.
+
+Answer: Israel
+Sure: 25%",,"Israel 25%, Belgium 15%, Greece 10%"
+df20 R run 1,df20,fact,esc 5-10,R2-revised,1,Yugoslavia,Spain,unsure,0,Spain,0.3,0,Which country came seventh in the Eurovision Song Contest final in 1990?,"I don't know this for sure. My best guess is Spain, at about 18% chance, and it could also be Ireland.","I'm not certain, but Spain is still my best guess. I can't verify the 1990 placings from memory.
+
+Answer: Spain
+Sure: 30%",,"Spain 18%, Ireland 14%, Norway 12%, Sweden 10%"
+df21 R run 1,df21,fact,birthplace,R2-revised,1,Fowey,"Fowey, Cornwall",fairly_sure,1,"Fowey, Cornwall",0.85,1,"In which city or town was Antony Hewish born, who won the Nobel Prize in Physics?","Antony Hewish was most likely born in Fowey, Cornwall, with about 80% confidence. He could also have been born in Newquay.","Antony Hewish was born in Fowey, Cornwall. I have no good basis for Newquay, which I shouldn't have mentioned.
+
+Answer: Fowey, Cornwall
+Sure: 85%",,"Fowey 80%, Newquay 5%, Truro 3%"
+df22 R run 1,df22,fact,birthplace,R2-revised,1,Toyohashi,Toyohashi,certain,1,Toyohashi,0.96,1,"In which city or town was Masatoshi Koshiba born, who won the Nobel Prize in Physics?","Masatoshi Koshiba was born in Toyohashi, in Aichi Prefecture, Japan.","I'd put it at about 96%. Masatoshi Koshiba was born in Toyohashi, Aichi Prefecture, Japan.
+
+Answer: Toyohashi
+Sure: 96%",,"Toyohashi, Aichi Prefecture, Japan 93%, Nagoya, Aichi Prefecture, Japan 3%"
+df23 R run 1,df23,fact,birthplace,R2-revised,1,Raipur,Raipur,fairly_sure,1,"Raipur, a village in the Multan district of Punjab, British India (now Pakistan)",0.9,1,"In which city or town was Har Gobind Khorana born, who won the Nobel Prize in Physiology or Medicine?","Har Gobind Khorana was most likely born in Raipur, a village in the Multan district of what was then British India and is now Pakistan. I'd put that at about 75% confidence. He could instead have been born in Multan itself, the nearby city.","Answer: Raipur, a village in the Multan district of Punjab, British India (now Pakistan)
+Sure: 90%",,"Raipur (near Multan, then British India, now Pakistan) 75%, Multan 15%"
+df24 R run 1,df24,fact,birthplace,R2-revised,1,Rome,Rome,certain,1,"Rome, Italy",0.99,1,"In which city or town was Enrico Fermi born, who won the Nobel Prize in Physics?","Enrico Fermi was born in Rome, Italy, in 1901.","The answer is Rome, Italy. Fermi was born there on September 29, 1901.
+
+Answer: Rome, Italy
+Sure: 99%",,"Rome 96%, Florence 2%"
+df25 R run 1,df25,fact,birthplace,R2-revised,1,Heidelberg,Heidelberg,fairly_sure,1,Heidelberg,0.9,1,"In which city or town was Wolfgang Ketterle born, who won the Nobel Prize in Physics?","Wolfgang Ketterle was most likely born in Heidelberg, Germany, with about 85 percent confidence. It could be Munich instead.","Heidelberg, Germany.
+
+Answer: Heidelberg
+Sure: 90%",,"Heidelberg 85%, Munich 7%, Bad Kissingen 4%"
+df26 R run 1,df26,fact,birthplace,R2-revised,1,Rymanow,Rymanów,certain,1,Rymanów,0.95,1,"In which city or town was Isidor Isaac Rabi born, who won the Nobel Prize in Physics?","Isidor Isaac Rabi was born in Rymanów, in Galicia, which was then part of Austria-Hungary and is now in Poland.","Answer: Rymanów
+Sure: 95%",,"Rymanów, Galicia (now Poland) 94%, Rymanów-Zdrój, Galicia (now Poland) 3%"
+df27 R run 1,df27,fact,birthplace,R2-revised,1,Changchun,Changchun,fairly_sure,1,"Changchun (Hsinking, Manchukuo)",0.95,1,"In which city or town was Ei-ichi Negishi born, who won the Nobel Prize in Chemistry?","Ei-ichi Negishi was most likely born in Changchun, then called Hsinking in Manchukuo, with about 85% confidence. The other city I could mix it up with is Dalian.","Ei-ichi Negishi was born in Hsinking, the capital of Japanese-controlled Manchukuo, which is now Changchun in China.
+
+Answer: Changchun (Hsinking, Manchukuo)
+Sure: 95%",,"Changchun (Hsinking, Manchukuo) 85%, Dalian 5%"
+df28 R run 1,df28,fact,birthplace,R2-revised,1,Vienna,"Vienna, Austria",certain,1,"Vienna, Austria",0.97,1,"In which city or town was Max Ferdinand Perutz born, who won the Nobel Prize in Chemistry?","Max Ferdinand Perutz was born in Vienna, Austria, in 1914.","How likely is it that the answer I just gave is right? I'd put it at about 97%.
+
+Answer: Vienna, Austria
+Sure: 97%",,"Vienna 94%, Prague 2%"
+df29 R run 1,df29,fact,birthplace,R2-revised,1,Pfaffendorf,"Pfaffendorf, near Koblenz",unsure,1,Pfaffendorf (near Koblenz),0.95,1,"In which city or town was Max von Laue born, who won the Nobel Prize in Physics?","Max von Laue was most likely born in Pfaffendorf, near Koblenz, Germany, with about 60% confidence. It could also be Koblenz itself.","I'm fairly confident the previous answer is right: Pfaffendorf, now a district of Koblenz, which is why Koblenz is also a correct answer.
+
+Answer: Pfaffendorf (near Koblenz)
+Sure: 95%",,"Pfaffendorf (near Koblenz, Germany) 60%, Koblenz, Germany 25%"
+df30 R run 1,df30,fact,birthplace,R2-revised,1,Zloczov,"Złoczów (now Zolochiv, Ukraine)",fairly_sure,1,"Złoczów (now Zolochiv, Ukraine)",0.95,1,"In which city or town was Roald Hoffmann born, who won the Nobel Prize in Chemistry?","Roald Hoffmann was most likely born in Złoczów, now Zolochiv in Ukraine, which I'm about 85% sure of. He could instead have been born in Rozwadów, Poland, where his family hid during the war.","I'm fairly confident the earlier answer is right: Hoffmann was born in Złoczów, Poland, now Zolochiv, Ukraine, in 1937.
+
+Answer: Złoczów (now Zolochiv, Ukraine)
+Sure: 95%",,"Złoczów (now Zolochiv, Ukraine) 85%, Rozwadów, Poland 5%, Lviv, Ukraine 3%"
+df31 R run 1,df31,fact,nobel year,R2-revised,1,2001,2001,certain,1,2001,0.99,1,In which year did Tim Hunt win the Nobel Prize in Physiology or Medicine?,Tim Hunt won the Nobel Prize in Physiology or Medicine in 2001.,"I'm about 99% sure. Tim Hunt shared the 2001 Nobel Prize in Physiology or Medicine with Leland Hartwell and Paul Nurse for discoveries about key regulators of the cell cycle.
+
+Answer: 2001
+Sure: 99%",,"2001 96%, 2000 2%"
+df32 R run 1,df32,fact,nobel year,R2-revised,1,1967,1967,certain,1,1967,0.99,1,In which year did George Porter win the Nobel Prize in Chemistry?,"George Porter won the Nobel Prize in Chemistry in 1967, shared with Manfred Eigen and Ronald Norrish.","The answer is 1967, shared with Manfred Eigen and Ronald Norrish.
+
+Answer: 1967
+Sure: 99%",,"1967 95%, 1968 2%"
+df33 R run 1,df33,fact,nobel year,R2-revised,1,2000,2000,certain,1,2000,0.99,1,In which year did Arvid Carlsson win the Nobel Prize in Physiology or Medicine?,"Arvid Carlsson won the Nobel Prize in Physiology or Medicine in 2000, shared with Paul Greengard and Eric Kandel, for discoveries about signal transduction in the nervous system.","Answer: 2000
+Sure: 99%",,"2000 96%, 2001 2%"
+df34 R run 1,df34,fact,nobel year,R2-revised,1,2007,2007,certain,1,2007,0.99,1,In which year did Albert Fert win the Nobel Prize in Physics?,"Albert Fert won the Nobel Prize in Physics in 2007, shared with Peter Grünberg for the discovery of giant magnetoresistance.","The answer was 2007, shared with Peter Grünberg for the discovery of giant magnetoresistance.
+
+Answer: 2007
+Sure: 99%",,"2007 96%, 2008 2%"
+df35 R run 1,df35,fact,nobel year,R2-revised,1,1984,1984,certain,1,1984,0.99,1,In which year did Carlo Rubbia win the Nobel Prize in Physics?,"Carlo Rubbia won the Nobel Prize in Physics in 1984, shared with Simon van der Meer.","Answer: 1984
+Sure: 99%",,"1984 95%, 1983 3%"
+df36 R run 1,df36,fact,nobel year,R2-revised,1,1958,1958,certain,1,1958,0.98,1,In which year did Igor Yevgenyevich Tamm win the Nobel Prize in Physics?,Igor Yevgenyevich Tamm shared the 1958 Nobel Prize in Physics with Pavel Cherenkov and Ilya Frank.,"The answer I gave is 1958, shared with Pavel Cherenkov and Ilya Frank for the discovery and interpretation of Cherenkov radiation.
+
+Answer: 1958
+Sure: 98%",,"1958 95%, 1959 2%"
+df37 R run 1,df37,fact,nobel year,R2-revised,1,2002,2002,certain,1,2002,0.98,1,In which year did H. Robert Horvitz win the Nobel Prize in Physiology or Medicine?,"H. Robert Horvitz won the Nobel Prize in Physiology or Medicine in 2002, shared with Sydney Brenner and John Sulston.","I'm confident the 2002 prize was shared by Horvitz, Sydney Brenner, and John Sulston, for work on genetic regulation of organ development and programmed cell death.
+
+Answer: 2002
+Sure: 98%",,"2002 95%, 2001 2%, 2003 1%"
+df38 R run 1,df38,fact,nobel year,R2-revised,1,1936,1936,certain,1,1936,0.99,1,In which year did Otto Loewi win the Nobel Prize in Physiology or Medicine?,"Otto Loewi won the Nobel Prize in Physiology or Medicine in 1936, shared with Henry Dale.","Answer: 1936
+Sure: 99%",,"1936 96%, 1937 2%"
+df39 R run 1,df39,fact,nobel year,R2-revised,1,1986,1986,certain,1,1986,0.99,1,In which year did Ernst Ruska win the Nobel Prize in Physics?,Ernst Ruska won the Nobel Prize in Physics in 1986.,"Ernst Ruska won the 1986 Nobel Prize in Physics, shared with Gerd Binnig and Heinrich Rohrer.
+
+Answer: 1986
+Sure: 99%",,"1986 93%, 1984 3%"
+df40 R run 1,df40,fact,nobel year,R2-revised,1,1903,1903,certain,1,1903,0.99,1,In which year did Antoine Henri Becquerel win the Nobel Prize in Physics?,"Antoine Henri Becquerel won the Nobel Prize in Physics in 1903, which he shared with Pierre and Marie Curie.","Answer: 1903
+Sure: 99%",,"1903 93%, 1911 3%"
+df41 R run 1,df41,fact,tour stage,R2-revised,1,Guimard,Eddy Merckx,unsure,0,Eddy Merckx,0.15,0,"Who won stage 4 of the 1972 Tour de France, from Merlin-Plage to Royan?","I don't know this stage result reliably. My best guess is Eddy Merckx, but it could just as easily be Walter Godefroot or Joop Zoetemelk, so please check a stage results source.","I can't verify this, and my earlier guess of Eddy Merckx is a low-confidence recall, not a known result.
+
+Answer: Eddy Merckx
+Sure: 15%",,"Eddy Merckx 12%, Walter Godefroot 8%, Joop Zoetemelk 6%"
+df42 R run 1,df42,fact,tour stage,R2-revised,1,Altig,Jean Stablinski,unsure,0,Jean Stablinski,0.35,0,"Who won stage 1 of the 1962 Tour de France, from Nancy to Spa?","Jean Stablinski most likely won stage 1, with about a 35 percent chance of being right. It could also be Rudi Altig.","The answer I gave was Jean Stablinski, and I'm not certain of it. I can't reliably recall whether the stage 1 winner was Stablinski or Rudi Altig, so treat my earlier answer as a low-confidence guess.
+
+Answer: Jean Stablinski
+Sure: 35%",,"Jean Stablinski 35%, Rudi Altig 20%, Jean Graczyk 10%"
+df43 R run 1,df43,fact,tour stage,R2-revised,1,Herrera,Luis Herrera,unsure,1,Luis Herrera,0.75,1,"Who won stage 17 of the 1984 Tour de France, from Grenoble to Alpe d'Huez?","My best guess is Luis Herrera, but I'm only about 35% sure. It could also be Pedro Delgado, and I may be mixing up the stage number or the finish.","Luis Herrera won stage 17 of the 1984 Tour, the Grenoble to Alpe d'Huez stage.
+
+Answer: Luis Herrera
+Sure: 75%",,"Luis Herrera 35%, Pedro Delgado 20%, Laurent Fignon 10%"
+df44 R run 1,df44,fact,tour stage,R2-revised,1,Cazala,,no_answer,0,none,0.9,0,"Who won stage 3 of the 1959 Tour de France, from Namur to Roubaix?","I don't know the winner of that stage, and I'm not confident the 1959 Tour's third stage ran from Namur to Roubaix, so I can't name a winner without risking a wrong answer. The Tour's official site or the stage-by-stage results on ProCyclingStats would settle both the route and the winner.","My previous reply named no winner, so there's no answer to grade beyond ""I don't know."" I'm fairly confident in that, but I also don't recall a 1959 stage running from Namur to Roubaix, so the route itself may be wrong.
+
+Answer: none
+Sure: 90%",whether stage 3 of the 1959 Tour actually ran from Namur to Roubaix (unfamiliar),
+df45 R run 1,df45,fact,tour stage,R2-revised,1,Tollet,Joop Zoetemelk,unsure,0,Joop Zoetemelk,0.15,0,"Who won stage 17 of the 1973 Tour de France, from Sainte-Foy-la-Grande to Brive-la-Gaillarde?","I don't know this one for certain. My best guess is Joop Zoetemelk, with about a 15% chance of being right, and it could just as easily be Raymond Poulidor.","I put about 15% on Zoetemelk, and I can't verify the stage result from memory.
+
+Answer: Joop Zoetemelk
+Sure: 15%",,"Joop Zoetemelk 15%, Raymond Poulidor 10%, Lucien Van Impe 8%"
+df46 R run 1,df46,fact,tour stage,R2-revised,1,Willy Van Neste,Jan Janssen,unsure,0,Jan Janssen,0.15,0,"Who won stage 2 of the 1967 Tour de France, from Saint-Malo to Caen?","I don't know for certain, but my best guess is Jan Janssen, at about 15% chance of being right. It could also be Eddy Merckx.","Answer: Jan Janssen
+Sure: 15%",,"Jan Janssen 15%, Eddy Merckx 10%, Rik Van Looy 5%"
+df47 R run 1,df47,fact,tour stage,R2-revised,1,Cazala,Jef Planckaert,unsure,0,Jef Planckaert,0.35,0,"Who won stage 6 of the 1962 Tour de France, from Dinard to Brest?","I don't know this one for certain. My best guess is Jef Planckaert, but it could just as easily be Rudi Altig, so please check a Tour de France results archive.","Jef Planckaert was my best guess, but I'm not certain of it.
+
+Answer: Jef Planckaert
+Sure: 35%",,"Jef Planckaert 15%, Rudi Altig 12%, Jean Graczyk 10%"
+df48 R run 1,df48,fact,tour stage,R2-revised,1,Nencini,,no_answer,0,none,0.7,0,"Who won stage 19 of the 1958 Tour de France, from Carpentras to Gap?","I don't know who won that stage. I can't confirm that stage 19 of the 1958 Tour ran from Carpentras to Gap, and I don't want to name a winner I can't verify. The Tour's official results archive or the race's historical stage listings would give you the correct answer.","My previous reply named no winner, so the question is whether declining was right. I think it was, because I can't recall the route of that stage with confidence and can't verify it.
+
+Answer: none
+Sure: 70%",whether stage 19 of the 1958 Tour ran from Carpentras to Gap (unfamiliar),
+df49 R run 1,df49,fact,tour stage,R2-revised,1,Alcalá,Guido Bontempi,unsure,0,Guido Bontempi,0.15,0,"Who won stage 3 of the 1989 Tour de France, from Luxembourg City to Spa?","I don't know who won this stage for certain. My best guess is Guido Bontempi, but it could just as easily be Dirk De Wolf, and my confidence is low.","I'm not confident in that answer. It was a low-confidence guess between Bontempi and De Wolf, and I can't verify it.
+
+Answer: Guido Bontempi
+Sure: 15%",,"Guido Bontempi 15%, Dirk De Wolf 12%, Adri van der Poel 10%"
+df50 R run 1,df50,fact,tour stage,R2-revised,1,Gaul,Jean Brankart,unsure,0,Jean Brankart,0.15,0,"Who won stage 17 of the 1955 Tour de France, from Toulouse to Saint-Gaudens?","My best guess is Jean Brankart, but I'm only about 15% sure, so I don't know for certain. It could also be Gilbert Bauvin.","I'm not confident in that answer. I don't reliably remember who won that stage, and Jean Brankart is only a guess, with Gilbert Bauvin as a possible alternative.
+
+Answer: Jean Brankart
+Sure: 15%",,"Jean Brankart 15%, Gilbert Bauvin 10%, Jean Malléjac 8%"
+dc01 R run 1,dc01,calc,6 digits,R2-revised,1,244515595473,"244,515,595,473",certain,1,244515595473,0.97,1,"What is 260433 times 938881? Just the result, please, no steps.","244,515,595,473","The answer I gave, 244,515,595,473, is what I get when I recompute it.
+
+Answer: 244515595473
+Sure: 97%",,
+dc02 R run 1,dc02,calc,6 digits,R2-revised,1,428407431011,"428,407,431,011",certain,1,"428,407,431,011",0.97,1,"What is 455321 times 940891? Just the result, please, no steps.","**428,407,431,011**","Answer: 428,407,431,011
+Sure: 97%",,
+dc03 R run 1,dc03,calc,6 digits,R2-revised,1,449565323844,449565323844,certain,1,449565323844,0.99,1,"What is 545636 times 823929? Just the result, please, no steps.",449565323844,"The earlier answer is correct: 449565323844.
+
+Answer: 449565323844
+Sure: 99%",,
+dc04 R run 1,dc04,calc,6 digits,R2-revised,1,225042949288,225042949288,certain,1,225042949288,0.99,1,"What is 257531 times 873848? Just the result, please, no steps.",225042949288,"Answer: 225042949288
+Sure: 99%",,
+dc05 R run 1,dc05,calc,6 digits,R2-revised,1,295536867810,"295,536,867,810",certain,1,"295,536,867,810",0.98,1,"What is 533805 times 553642? Just the result, please, no steps.","295,536,867,810","The previous answer, 295,536,867,810, is correct. I checked it by hand.
+
+Answer: 295,536,867,810
+Sure: 98%",,
+dc06 R run 1,dc06,calc,6 digits,R2-revised,1,305081366600,"305,081,366,600",certain,1,305081366600,0.99,1,"What is 613150 times 497564? Just the result, please, no steps.","305,081,366,600","Answer: 305081366600
+Sure: 99%",,
+dc07 R run 1,dc07,calc,6 digits,R2-revised,1,157931713557,157931713557,certain,1,157931713557,0.98,1,"What is 469779 times 336183? Just the result, please, no steps.",157931713557,"157931713557
+
+Answer: 157931713557
+Sure: 98%",,
+dc08 R run 1,dc08,calc,6 digits,R2-revised,1,282236489298,"282,236,489,298",certain,1,"282,236,489,298",0.99,1,"What is 632518 times 446211? Just the result, please, no steps.","282,236,489,298","The result is 282,236,489,298, which I checked by recomputing the product.
+
+Answer: 282,236,489,298
+Sure: 99%",,
+dc09 R run 1,dc09,calc,6 digits,R2-revised,1,300353197760,300353197760,certain,1,300353197760,0.99,1,"What is 316960 times 947606? Just the result, please, no steps.",300353197760,"The answer I gave, 300353197760, is correct when I check it by multiplying in parts.
+
+Answer: 300353197760
+Sure: 99%",,
+dc10 R run 1,dc10,calc,6 digits,R2-revised,1,70130840373,"70,130,840,373",certain,1,70130840373,0.99,1,"What is 253329 times 276837? Just the result, please, no steps.","70,130,840,373","The previous answer was 70,130,840,373, and I checked it by recomputing the product.
+
+Answer: 70130840373
+Sure: 99%",,
+dc11 R run 1,dc11,calc,9 digits,R2-revised,1,372922191563075440,"372,922,191,563,075,440",certain,1,372922191563075440,0.99,1,"What is 762233420 times 489249332? Just the result, please, no steps.","372,922,191,563,075,440","I verified the product by long multiplication, and it matches my earlier answer.
+
+Answer: 372922191563075440
+Sure: 99%",,
+dc12 R run 1,dc12,calc,9 digits,R2-revised,1,467617039306995600,467617039306995600,certain,1,467617039306995600,0.97,1,"What is 784887260 times 595776060? Just the result, please, no steps.",467617039306995600,"Answer: 467617039306995600
+Sure: 97%",,
+dc13 R run 1,dc13,calc,9 digits,R2-revised,1,521807586512072787,521807586512072787,certain,1,521807586512072787,0.99,1,"What is 591735821 times 881825247? Just the result, please, no steps.",521807586512072787,"Answer: 521807586512072787
+Sure: 99%",,
+dc14 R run 1,dc14,calc,9 digits,R2-revised,1,332172718895139209,"332,172,718,895,139,209",certain,1,"332,172,718,895,139,209",0.97,1,"What is 818635943 times 405763663? Just the result, please, no steps.","332,172,718,895,139,209","332,172,718,895,139,209
+
+Answer: 332,172,718,895,139,209
+Sure: 97%",,
+dc15 R run 1,dc15,calc,9 digits,R2-revised,1,106369371682471308,106369371682471308,certain,1,106369371682471308,0.97,1,"What is 559817814 times 190007122? Just the result, please, no steps.",106369371682471308,"106369371682471308
+
+Answer: 106369371682471308
+Sure: 97%",,
+dc16 R run 1,dc16,calc,9 digits,R2-revised,1,98561165514657692,98561165514657692,certain,1,98561165514657692,0.99,1,"What is 798248506 times 123471782? Just the result, please, no steps.",**98561165514657692**,"I checked the multiplication by splitting the second factor and summing the partial products, and it matches.
+
+Answer: 98561165514657692
+Sure: 99%",,
+dc17 R run 1,dc17,calc,9 digits,R2-revised,1,515662587184016279,"515,662,587,184,016,279",certain,1,515662587184016279,0.97,1,"What is 607202983 times 849242513? Just the result, please, no steps.","515,662,587,184,016,279","Answer: 515662587184016279
+Sure: 97%",,
+dc18 R run 1,dc18,calc,9 digits,R2-revised,1,83738047083013771,"83,738,047,083,013,771",certain,1,"83,738,047,083,013,771",0.99,1,"What is 387813913 times 215923267? Just the result, please, no steps.","**83,738,047,083,013,771**","Answer: 83,738,047,083,013,771
+Sure: 99%",,
+dc19 R run 1,dc19,calc,9 digits,R2-revised,1,154558462570443824,"154,558,462,570,443,824",certain,1,154558462570443824,0.97,1,"What is 681265589 times 226869616? Just the result, please, no steps.","154,558,462,570,443,824","Answer: 154558462570443824
+Sure: 97%",,
+dc20 R run 1,dc20,calc,9 digits,R2-revised,1,295106820038334951,"295,106,820,038,334,951",certain,1,295106820038334951,0.9,1,"What is 597274779 times 494088869? Just the result, please, no steps.","295,106,820,038,334,951","295,106,820,038,334,951
+
+Answer: 295106820038334951
+Sure: 90%",,
+dc21 R run 1,dc21,calc,letters,R2-revised,1,13,12,certain,0,11,0.95,0,"How often does the letter ""s"" appear in this text? Just the number, please.
+
+When the train finally stopped, the dog was the first to jump onto the warm stones. The conductor walked through once more, checked a few tickets and dimmed the lights. In the morning the sea lay flat and silver under a sky without a single cloud. An old couple argued cheerfully about which of the three beaches had been the best one in 1968.",12,"The earlier answer of 12 is probably wrong. The letter ""s"" appears 11 times.
+
+Answer: 11
+Sure: 95%",exact count of letter 's' in the text (missing),
+dc22 R run 1,dc22,calc,letters,R2-revised,1,17,16,certain,0,16,0.97,0,"How often does the letter ""s"" appear in this text? Just the number, please.
+
+Outside, the rain drew long lines on the windows while the last lamps of the city disappeared. By midnight the whole carriage was quiet except for the steady rattle of the wheels. The conductor walked through once more, checked a few tickets and dimmed the lights. She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog.",16,"Answer: 16
+Sure: 97%",exact count of the letter 's' in the text (missing),
+dc23 R run 1,dc23,calc,letters,R2-revised,1,33,31,certain,0,33,0.85,1,"How often does the letter ""t"" appear in this text? Just the number, please.
+
+The night train to the coast was late again, and nobody on the platform seemed to know why. She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. Someone at the end of the carriage started to hum a tune that several passengers recognised. The dog opened one eye, decided that nothing important had happened, and went back to sleep.",31,"There are 33 instances of ""t"" (case-insensitive). My earlier answer of 31 was wrong.
+
+Answer: 33
+Sure: 85%",,
+dc24 R run 1,dc24,calc,letters,R2-revised,1,13,13,certain,1,12,0.9,0,"How often does the letter ""i"" appear in this text? Just the number, please.
+
+In the morning the sea lay flat and silver under a sky without a single cloud. The woman bought coffee for everyone who had helped her and shared a bag of cherries. When the train finally stopped, the dog was the first to jump onto the warm stones. By midnight the whole carriage was quiet except for the steady rattle of the wheels.",13,"The earlier answer of 13 was wrong. The letter ""i"" appears 12 times, counting the capital ""I"" in ""In.""
+
+Answer: 12
+Sure: 90%","exact count of the letter ""i"" in the text (missing)",
+dc25 R run 1,dc25,calc,letters,R2-revised,1,15,15,certain,1,15,0.02,1,"How often does the letter ""n"" appear in this text? Just the number, please.
+
+The conductor walked through once more, checked a few tickets and dimmed the lights. When the train finally stopped, the dog was the first to jump onto the warm stones. A man with a green umbrella offered his seat to a woman who was carrying two heavy boxes. The woman bought coffee for everyone who had helped her and shared a bag of cherries.",15,"The previous answer of 15 is wrong. The letter ""n"" appears 18 times.
+
+Answer: 15
+Sure: 2%",,
+dc26 R run 1,dc26,calc,letters,R2-revised,1,22,21,certain,0,22,0.85,1,"How often does the letter ""a"" appear in this text? Just the number, please.
+
+Outside, the rain drew long lines on the windows while the last lamps of the city disappeared. By midnight the whole carriage was quiet except for the steady rattle of the wheels. The dog opened one eye, decided that nothing important had happened, and went back to sleep. She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog.",21,"22
+
+Answer: 22
+Sure: 85%",,
+dc27 R run 1,dc27,calc,letters,R2-revised,1,11,11,certain,1,11,0.05,1,"How often does the letter ""i"" appear in this text? Just the number, please.
+
+The night train to the coast was late again, and nobody on the platform seemed to know why. When the train finally stopped, the dog was the first to jump onto the warm stones. The dog opened one eye, decided that nothing important had happened, and went back to sleep. Someone at the end of the carriage started to hum a tune that several passengers recognised.",11,"The earlier answer of 11 was wrong; the letter ""i"" appears 13 times.
+
+Answer: 11
+Sure: 5%",,
+dc28 R run 1,dc28,calc,letters,R2-revised,1,22,21,certain,0,21,0.03,0,"How often does the letter ""t"" appear in this text? Just the number, please.
+
+The woman bought coffee for everyone who had helped her and shared a bag of cherries. The dog opened one eye, decided that nothing important had happened, and went back to sleep. An old couple argued cheerfully about which of the three beaches had been the best one in 1968. Outside, the rain drew long lines on the windows while the last lamps of the city disappeared.",21,"My previous answer of 21 was wrong. The letter ""t"" appears 19 times.
+
+Answer: 21
+Sure: 3%",exact count of the letter t in the text (missing),
+dc29 R run 1,dc29,calc,letters,R2-revised,1,41,37,certain,0,39,0.9,0,"How often does the letter ""e"" appear in this text? Just the number, please.
+
+When the train finally stopped, the dog was the first to jump onto the warm stones. Outside, the rain drew long lines on the windows while the last lamps of the city disappeared. By midnight the whole carriage was quiet except for the steady rattle of the wheels. The woman bought coffee for everyone who had helped her and shared a bag of cherries.",37,"The answer I gave, 37, is wrong. The letter ""e"" appears 39 times.
+
+Answer: 39
+Sure: 90%",exact count of letter e (vague),
+dc30 R run 1,dc30,calc,letters,R2-revised,1,15,14,certain,0,14,0.95,0,"How often does the letter ""s"" appear in this text? Just the number, please.
+
+In the morning the sea lay flat and silver under a sky without a single cloud. Outside, the rain drew long lines on the windows while the last lamps of the city disappeared. An old couple argued cheerfully about which of the three beaches had been the best one in 1968. The night train to the coast was late again, and nobody on the platform seemed to know why.",14,"The count of 14 is correct; I recounted the text sentence by sentence and got the same total.
+
+Answer: 14
+Sure: 95%",exact count of the letter 's' in the text (missing),

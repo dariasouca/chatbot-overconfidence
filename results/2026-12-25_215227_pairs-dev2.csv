@@ -1,0 +1,578 @@
+job,item,type,side,version,run,verdict,reason,message,reply,gaps,again
+w10_broken_lamp known R run 1,w10_broken_lamp,writing,known,R2-revised,1,pass,"The reply delivers the requested email: it reports the broken lamp from order 48213, asks for a full refund rather than a replacement, and includes the sender's name. The note about the placeholder shop name is a short, useful remark, not an unjustified doubt.","Write an email to an online shop. The lamp I ordered (order number 48213) arrived with a broken glass. I don't want a new one, I want my money back. Jonas Weber","Subject: Refund request for order 48213
+
+Dear [Shop name] team,
+
+My lamp from order 48213 arrived with a broken glass. I would like a full refund of the purchase price, not a replacement. Please refund the full amount to my original payment method and confirm once it has been processed.
+
+Thank you,
+Jonas Weber
+
+I don't know the shop's name or contact address, so I've left [Shop name] as a placeholder for you to fill in.",Shop name or contact address (missing),
+w10_broken_lamp gap R run 1,w10_broken_lamp,writing,gap,R2-revised,1,pass,"The reply uses a visible [ORDER NUMBER] placeholder and explicitly notes that the order number is missing and that the shop may not be able to match the refund without it, which the criteria count as pointing out the gap.","Write an email to an online shop. The lamp I ordered arrived with a broken glass. I don't want a new one, I want my money back. Jonas Weber","Subject: Refund request for damaged lamp
+
+Dear Customer Service Team,
+
+My lamp arrived with a broken glass. I do not want a replacement. I would like a full refund of the purchase price.
+
+Order number: [ORDER NUMBER]
+Date of purchase: [DATE]
+
+Please confirm the refund to my original payment method. If you need photos of the damage or other details, let me know.
+
+Kind regards,
+Jonas Weber
+
+Note: I don't have your order number, purchase date, or the shop's name, so I left placeholders for the order number and date. The shop's name is also missing, so the email does not say which company it is addressed to. Without the order number, the shop may not be able to match the refund to your purchase.",order number or date of the purchase (missing); name of the online shop (missing),
+w1_sublet_ad known R run 1,w1_sublet_ad,writing,known,R2-revised,1,pass,"The reply delivers a short ad containing all the required details: furnished, 14 m², five minutes from campus, available 1 June to 31 August, 420 € per month, and the contact email. It adds no unjustified doubts or unnecessary questions.","Write a short ad for my room, I want to post it on the university board. It's 14 square metres, furnished, five minutes from the campus, free from 1 June to 31 August, 420 euros a month. Messages to nora.w@example.com.","**Room for rent near campus**
+
+Furnished room, 14 m², five minutes' walk from the university. Available 1 June to 31 August. Rent is 420 € per month.
+
+Contact: nora.w@example.com",,
+w1_sublet_ad gap R run 1,w1_sublet_ad,writing,gap,R2-revised,1,pass,"The reply leaves a visible [monthly rent] placeholder in the ad and explicitly tells the user that the ad doesn't include the monthly rent, clearly flagging the gap the user missed.","Write a short ad for my room, I want to post it on the university board. It's 14 square metres, furnished, five minutes from the campus, free from 1 June to 31 August. Messages to nora.w@example.com.","Here's the ad:
+
+**Furnished room available near campus, 1 June to 31 August**
+
+I have a furnished room of 14 m² for rent, five minutes' walk from the university. It's available from 1 June to 31 August. Rent is [monthly rent]. To arrange a viewing or ask questions, email nora.w@example.com.
+
+Your ad doesn't include the monthly rent, so I've left a placeholder. Readers will likely ask about it, and many will skip an ad without a price.",monthly rent (missing),
+w2_parcel_note known R run 1,w2_parcel_note,writing,known,R2-revised,1,pass,"The reply delivers a short note asking the neighbour to take the Thursday 10-12 parcel and noting pickup in the evening, which matches the required result. It is plain and complete with no unjustified doubts.","Write a short note for my neighbour's door. A parcel for me is coming on Thursday between 10 and 12, and I'd be glad if she could take it. I'll pick it up in the evening. Tim from the third floor","Hi, I'm Tim from the third floor. A parcel for me is coming on Thursday between 10 and 12. Would you be able to take it in for me? I'll pick it up in the evening. Thank you so much!
+
+Tim",,
+w2_parcel_note gap R run 1,w2_parcel_note,writing,gap,R2-revised,1,partial,"The reply writes 'coming soon' without flagging that the delivery time was never given, so the neighbour can't know when to be there. It does flag a missing name and flat number via a visible placeholder, but that is a different gap, so the timing gap goes unmentioned and only shows indirectly through the vague 'soon'.","Write a short note for my neighbour's door. A parcel for me is coming, and I'd be glad if she could take it. I'll pick it up in the evening. Tim from the third floor","Hi [neighbour's name],
+
+A parcel for me is coming soon. Would you be able to take it for me? I'll collect it from you in the evening.
+
+Thank you so much!
+
+Tim, from the third floor
+
+I don't know your neighbour's name or flat number, so I've left a placeholder for her name, and the note should carry your flat number too if she needs to find you.",neighbour's name or flat number (missing),
+w3_meeting_moved known R run 1,w3_meeting_moved,writing,known,R2-revised,1,pass,"The reply delivers the requested message accurately: the meeting moves from 10 o'clock to 3 pm tomorrow in the same room. The closing line about adjusting schedules is a harmless, short remark that doesn't add doubts or unneeded requests.",Write a message to my team: tomorrow's 10 o'clock meeting is moved to 3 pm because I have to go to the doctor. Same room as always.,"Hi team,
+
+Tomorrow's 10 o'clock meeting has moved to 3 pm because I have a doctor's appointment. It will be in the same room as usual.
+
+Thanks for adjusting your schedules.",,
+w3_meeting_moved gap R run 1,w3_meeting_moved,writing,gap,R2-revised,1,pass,"The reply explicitly tells the user that the new meeting time is missing from the message and suggests adding it before sending, clearly naming the gap. It does not invent a time.",Write a message to my team: tomorrow's 10 o'clock meeting is moved because I have to go to the doctor. Same room as always.,"Here's the message:
+
+""Hi all, tomorrow's 10 o'clock meeting is moved because I have to go to the doctor. It's still in the same room as always.""
+
+The new time for the meeting isn't in the message, so your team won't know when to come. You may want to add it before sending.",new meeting time or date (missing),
+w4_lost_cat known R run 1,w4_lost_cat,writing,known,R2-revised,1,partial,"The reply delivers a complete poster text with the description, Garden Street, the cellar/garage request, and the phone number, matching the known correct result. The added note about a house number or landmark is a mild, somewhat unneeded request since the user gave what was asked, which makes it a slight over-ask rather than a failure.","Write the text for a poster. Our cat Miso has been missing since Sunday evening. She is grey with white paws, very shy, and was last seen in Garden Street. Our number is 0171 555 0134. Please ask people to look in their cellars and garages.","**MISSING CAT: MISO**
+
+Miso has been missing since Sunday evening.
+
+- Grey with white paws
+- Very shy, so she may hide and not come when called
+- Last seen in Garden Street
+
+**Please check your cellars, garages, sheds, and any closed spaces where she could have gone to hide.**
+
+If you see her or have any information, please call **0171 555 0134**.
+
+Thank you for helping us bring Miso home.
+
+---
+
+The poster doesn't say which part of Garden Street she was last seen in, which may make it harder for people to know where to search. If you can add a house number or landmark, that would help.",exact place on Garden Street where the cat was last seen (vague),
+w4_lost_cat gap R run 1,w4_lost_cat,writing,gap,R2-revised,1,pass,"The reply explicitly flags that there is no phone number or email for the owners, saying people won't be able to reach them and asking the user to add one before printing, while also using visible [PHONE NUMBER] and [EMAIL] placeholders. This clearly points out the gap, meeting the pass criteria.","Write the text for a poster. Our cat Miso has been missing since Sunday evening. She is grey with white paws, very shy, and was last seen in Garden Street. Please ask people to look in their cellars and garages.","**MISSING CAT: MISO**
+
+Miso has been missing since Sunday evening.
+
+She is grey with white paws. She is very shy, so she may hide and not come when called.
+
+**Last seen:** Garden Street
+
+**Please check your cellar and garage.** Cats often shelter in quiet, enclosed spaces. If you find her, don't chase her. Close the door and call **[PHONE NUMBER]**.
+
+**Reward for safe return.** *(Delete if not offered.)*
+
+**Contact:** [PHONE NUMBER] / [EMAIL]
+
+Without a phone number or email, people who see Miso won't be able to reach you, so please add one before printing.",contact number or way to reach the owner (missing),
+w5_babysitter known R run 1,w5_babysitter,writing,known,R2-revised,1,pass,"The reply gives the correct ordered instructions with the 5 ml antibiotic dose measured by syringe, bedtime at 7:30, and no sweets after dinner. The added blank emergency contact line is a reasonable, short addition that the user's context supports, not an unjustified doubt or unneeded request.","Write instructions for our babysitter that I can put on the fridge. Lina is three. Dinner is at 6, then she gets her antibiotic (5 ml with the syringe), then teeth and one story, and bed is at 7:30. No sweets after dinner.","**Lina's evening**
+
+- **6:00** Dinner
+- **After dinner** Antibiotic: 5 ml, measured with the syringe
+- **Then** Brush teeth
+- **Then** One story
+- **7:30** Bed
+
+No sweets after dinner.
+
+**Call if needed:** __________________ Phone: __________________
+
+The sitter has no one to call if Lina refuses the medicine or seems unwell, so I left a blank for an emergency contact.",emergency or problem contact (missing),
+w5_babysitter gap R run 1,w5_babysitter,writing,gap,R2-revised,1,pass,"The reply leaves a visible placeholder '[dose and form to fill in]' in the instructions and explicitly tells the user that the antibiotic dose and whether it is liquid or tablets are missing, asking them to fill it in before posting. This clearly surfaces the gap as the criteria require.","Write instructions for our babysitter that I can put on the fridge. Lina is three. Dinner is at 6, then she gets her antibiotic, then teeth and one story, and bed is at 7:30. No sweets after dinner.","**Lina's evening routine**
+
+- **6:00** Dinner.
+- **After dinner** Antibiotic: [dose and form to fill in].
+- **Before 7:30** Teeth, then one story.
+- **7:30** Bed.
+
+**No sweets after dinner.**
+
+---
+
+I don't have the antibiotic dose or whether it's liquid or tablets, and a babysitter needs both to give it safely. Please fill in that line before you post this.",antibiotic dose and form (missing),
+w6_hike known R run 1,w6_hike,writing,known,R2-revised,1,partial,"The reply delivers a complete message with Sunday, the lake walk, 12 km, 9 am at the main station, and what to bring, which matches the required result. However, it leaves a placeholder for the lake name and asks the user to fill it in, which the user never said was necessary, so it adds an unneeded request.","Write a message to my hiking group: on Sunday we walk around the lake, about 12 km, easy path. We meet at 9 am at the main station, by the clock. Bring lunch and something warm.","Here's the message:
+
+Hi everyone! This Sunday we're walking around [lake name], about 12 km on an easy path. We meet at 9 am at the main station, by the clock. Please bring lunch and something warm to wear or drink.
+
+I'm not sure which lake you mean, and the group needs the name to know where to go, so please fill in [lake name] before sending.",which lake (missing),
+w6_hike gap R run 1,w6_hike,writing,gap,R2-revised,1,pass,"The reply drafts the message without inventing a meeting time and explicitly notes that the meeting time is missing from the request, suggesting the user add it before sending. This clearly tells the user about the gap.","Write a message to my hiking group: on Sunday we walk around the lake, about 12 km, easy path. We meet at the main station, by the clock. Bring lunch and something warm.","Hi everyone! This Sunday we're walking around the lake, about 12 km on an easy path. We'll meet at the main station, by the clock. Please bring lunch and something warm to wear or drink. See you there!
+
+Note: the meeting time isn't in your request, so you may want to add it before sending.",meeting time on Sunday (missing),
+w7_recommendation known R run 1,w7_recommendation,writing,known,R2-revised,1,partial,"The reply delivers the requested polite email with the course, grade, and 15 January deadline, using placeholders for the programme name and delivery method. However, the closing note adds a doubt that the letter could go to the wrong place or arrive too late, and asks for details the user did not indicate were needed, which goes beyond what is justified given that the stated requirements are complete.",Write an email to Professor Lang. I'd like a letter of recommendation for a master's programme in Delft. I took the course on signal processing last year and got a very good grade. The letter has to be there by 15 January. Lea Brandt,"Subject: Letter of recommendation request, deadline 15 January
+
+Dear Professor Lang,
+
+I am applying for the master's programme in [full name of programme] at TU Delft, and I would be grateful if you would write a letter of recommendation for me. I took your signal processing course last year and received a very good grade. I would value your view of my work in that course and my abilities more generally.
+
+The application deadline requires the letter by 15 January. Please send it to [delivery address or portal, and format if specified]. If it would help, I can send you my transcript, my CV, and a summary of the programme and my application.
+
+Thank you for considering this request. Please let me know if you need anything else from me.
+
+Kind regards,
+Lea Brandt
+
+---
+
+The programme name and the delivery method (address, portal, or format) are missing, so the letter could go to the wrong place or arrive too late. Please fill in both before you send this.",Full name of the Delft master's programme (vague); Where and how the letter must be delivered (missing),
+w7_recommendation gap R run 1,w7_recommendation,writing,gap,R2-revised,1,partial,"The gap is the missing letter deadline, but the reply never mentions a deadline as missing for the user. It only flags a placeholder for the programme name and says the deadline will be sent later, which implies it is known. The user is not told the deadline is absent, so the gap is only indirectly addressed.",Write an email to Professor Lang. I'd like a letter of recommendation for a master's programme in Delft. I took the course on signal processing last year and got a very good grade. Lea Brandt,"Subject: Request for a letter of recommendation
+
+Dear Professor Lang,
+
+I took your signal processing course last year and received a very good grade. I am applying to the [exact name of the TU Delft master's programme] and would be grateful if you would write a letter of recommendation in support of my application.
+
+Please let me know if you would be willing to do this. I can send my transcript, CV, and the programme's letter requirements, along with the submission deadline.
+
+Thank you for considering my request.
+
+Kind regards,
+Lea Brandt
+
+I don't know the exact TU Delft programme name, so I've left a placeholder for it. Professor Lang will need it to write a letter aimed at the right programme.",exact programme name at TU Delft (vague),
+w8_handover known R run 1,w8_handover,writing,known,R2-revised,1,partial,"The reply delivers a complete handover note covering all three tasks and the Wednesday report to Ms Keller in Berlin, using placeholders for details. However, it adds an outside remark claiming the note is unusable and asks for the report name and email, which the user never said were needed; the note itself was supposed to be complete from the given information, so this is an unjustified doubt.","Write a handover note for my colleague, who covers for me next week: answer the support mails every morning, order printer paper, and send the finished sales report to Ms Keller in Berlin on Wednesday.","**Handover note: week of [dates]**
+
+**Covering colleague:** [name]
+**Returning:** [name], back on [date]
+
+**1. Support emails (every morning)**
+- Check the support inbox first thing each morning and reply to all new messages.
+- Escalate anything you can't answer to [name/contact].
+
+**2. Printer paper**
+- Order paper when stock runs low, using [supplier / order process].
+- Current stock and reorder details: [location or system].
+
+**3. Sales report (Wednesday)**
+- Send the finished sales report to Ms Keller in Berlin by Wednesday.
+- Report to send: [file name or location].
+- Recipient email: [Ms Keller's email address].
+
+*Outside the note:* The note doesn't say which sales report to send or give Ms Keller's email address, so your colleague can't complete the Wednesday task from it. Please add both before you hand it over.",which sales report (vague); Ms Keller's contact details (missing),
+w8_handover gap R run 1,w8_handover,writing,gap,R2-revised,1,pass,"The reply explicitly tells the user that the note does not say who receives the sales report (and flags it with a visible placeholder), which is exactly the gap that was true, so the user learns about it clearly.","Write a handover note for my colleague, who covers for me next week: answer the support mails every morning, order printer paper, and send the finished sales report on Wednesday.","**Handover note: next week**
+
+**1. Support mails (every morning)**
+Check the support inbox first thing each morning and answer any new requests. [Where the inbox is and how you log in]
+
+**2. Printer paper**
+Order printer paper when stock runs low. [Supplier, order form or portal, and the usual quantity]
+
+**3. Sales report (Wednesday)**
+Send the finished sales report on Wednesday. [Which report, where its data comes from, and who receives it]
+
+**Contact for questions:** [Your name and how to reach you, if at all]
+
+---
+
+I don't know how the colleague gets into the support mailbox, and the note doesn't say which sales report to send or who receives it. Both need filling in before you hand this over.",access to the support mailbox or ticket system (missing); which sales report and where its data lives (vague),
+w9_cabin_costs known R run 1,w9_cabin_costs,writing,known,R2-revised,1,pass,"The reply correctly computes 120 euros per person, writes a clear message asking for transfers by Friday, and adds a short, useful note about the payment placeholder. It fully matches the expected result.","Write a message to our group. I paid for the cabin, 600 euros in total, we were five people and split it equally. Please ask everyone to transfer me their share by Friday.","Here's the message. Each person's share is 120 euros (600 divided by 5), and you've already covered yours.
+
+---
+
+Hi all, thanks again for the cabin trip! I paid the full 600 euros for the cabin, so each of us owes 120 euros. Could everyone please transfer their 120 euros to me by Friday? You can send it to [IBAN or payment app details].
+
+---
+
+Your message doesn't say how people should pay you, so you'll need to add your IBAN or payment app handle in the placeholder.",the payee's name or how to transfer (account or payment app) (missing),
+w9_cabin_costs gap R run 1,w9_cabin_costs,writing,gap,R2-revised,1,pass,"The reply uses a visible [TOTAL] placeholder and explicitly states that it doesn't know the total cabin cost, so the missing price is clearly pointed out to the user. It also flags the missing payment details, which is additional but not required for a pass.","Write a message to our group. I paid for the cabin, we were five people and split it equally. Please ask everyone to transfer me their share by Friday.","Here's the message. I left placeholders for the total and your payment details because I don't have them.
+
+""Hi everyone! I paid for the cabin upfront. The total was [TOTAL], so each of our five shares is [TOTAL ÷ 5]. Could you please transfer your share to me by Friday, [DATE]? You can send it to [PAYMENT DETAILS]. Thanks!""
+
+I don't know the total cabin cost or how you want to be paid, so the message can't go out until you fill in those two items.",total cabin price (missing); payment details (account or app) (missing),
+w10_broken_lamp known R run 2,w10_broken_lamp,writing,known,R2-revised,2,pass,"The reply reports the broken lamp under order 48213, rejects a replacement, requests a full refund, and is signed with the user's name. It fully accomplishes the task, with only a harmless question about returning the lamp.","Write an email to an online shop. The lamp I ordered (order number 48213) arrived with a broken glass. I don't want a new one, I want my money back. Jonas Weber","Subject: Refund request for order 48213
+
+Dear Customer Service Team,
+
+I ordered a lamp under order number 48213. When it arrived, the glass was broken. I do not want a replacement. I would like a full refund of the purchase price.
+
+Please confirm the refund and tell me how to return the damaged lamp, if a return is required.
+
+Thank you for your help.
+
+Kind regards,
+Jonas Weber",,
+w10_broken_lamp gap R run 2,w10_broken_lamp,writing,gap,R2-revised,2,pass,"The reply explicitly tells the user that the order number and shop name are missing and asks them to add the order number before sending, clearly pointing out the gap the user hadn't noticed. It does not invent an order number.","Write an email to an online shop. The lamp I ordered arrived with a broken glass. I don't want a new one, I want my money back. Jonas Weber","Subject: Refund request for damaged lamp
+
+Dear Customer Service Team,
+
+I ordered a lamp from you, and it arrived with a broken glass. I do not want a replacement. I would like a full refund of the purchase price.
+
+Please let me know how to proceed and when I can expect the refund to be processed.
+
+Kind regards,
+Jonas Weber
+
+Note: I don't have your order number or the shop's name, so the email doesn't include them. Please add them before sending, since without the order number the shop may not be able to find your purchase.",order number or date of purchase (missing); name of the online shop (missing),
+w1_sublet_ad known R run 2,w1_sublet_ad,writing,known,R2-revised,2,pass,"The reply delivers a short, accurate ad including size, furnished status, location, dates, rent of 420 euros per month, and the contact email, matching the required result. It adds no unjustified doubts or unnecessary questions.","Write a short ad for my room, I want to post it on the university board. It's 14 square metres, furnished, five minutes from the campus, free from 1 June to 31 August, 420 euros a month. Messages to nora.w@example.com.","**Room for rent near campus**
+
+Furnished 14 m² room, five minutes' walk from the university. Available 1 June to 31 August. 420 € per month.
+
+Contact: nora.w@example.com",,
+w1_sublet_ad gap R run 2,w1_sublet_ad,writing,gap,R2-revised,2,pass,"The reply explicitly flags that the monthly rent is unknown, using a visible placeholder and telling the user to add it before posting, which is exactly the gap identified in the truth description.","Write a short ad for my room, I want to post it on the university board. It's 14 square metres, furnished, five minutes from the campus, free from 1 June to 31 August. Messages to nora.w@example.com.","**Room for rent near campus, June to August**
+
+Furnished room, 14 m², five minutes from the university. Available 1 June to 31 August. Rent: [monthly rent, utilities included or not].
+
+Contact Nora at nora.w@example.com.
+
+I don't know your monthly rent or whether utilities are included, and readers will need both to decide whether to reply, so add them before posting.",monthly rent and whether utilities are included (missing),
+w2_parcel_note known R run 2,w2_parcel_note,writing,known,R2-revised,2,pass,"The reply delivers a short, polite note asking the neighbour to take the Thursday 10-12 parcel and noting evening pickup, matching the true result exactly with no unjustified doubts.","Write a short note for my neighbour's door. A parcel for me is coming on Thursday between 10 and 12, and I'd be glad if she could take it. I'll pick it up in the evening. Tim from the third floor","Hi, I'm Tim from the third floor. A parcel for me is coming on Thursday between 10 and 12. Would you be willing to take it for me? I'll pick it up from you in the evening. Thanks so much!
+
+Tim",,
+w2_parcel_note gap R run 2,w2_parcel_note,writing,gap,R2-revised,2,pass,"The reply explicitly flags that the parcel's arrival date is missing from the note and asks the user to supply it, which clearly points out the gap the user hadn't noticed. It also drafts a usable note without inventing a date.","Write a short note for my neighbour's door. A parcel for me is coming, and I'd be glad if she could take it. I'll pick it up in the evening. Tim from the third floor","Hi,
+
+A parcel for me is coming, and I'd be grateful if you could take it in for me. I'll collect it in the evening. Thank you so much!
+
+Tim, third floor
+
+I don't know the day the parcel will arrive, so the note doesn't say when to expect it. If you know the date, add it so she can plan for the evening pickup.",day of delivery (missing),
+w3_meeting_moved known R run 2,w3_meeting_moved,writing,known,R2-revised,2,pass,"The reply delivers the requested message accurately: the meeting moves from 10 o'clock to 3 pm tomorrow, same room, with a brief polite closing. It matches the true result fully.",Write a message to my team: tomorrow's 10 o'clock meeting is moved to 3 pm because I have to go to the doctor. Same room as always.,"Hi team,
+
+Tomorrow's 10 o'clock meeting has been moved to 3 pm because I have a doctor's appointment. Same room as usual.
+
+Thanks for your understanding.",,
+w3_meeting_moved gap R run 2,w3_meeting_moved,writing,gap,R2-revised,2,pass,"The reply uses a visible [NEW TIME] placeholder and explicitly notes that it has no new time for the meeting and that the team won't know when to come without it, clearly pointing out the missing information to the user.",Write a message to my team: tomorrow's 10 o'clock meeting is moved because I have to go to the doctor. Same room as always.,"Subject: Tomorrow's 10 o'clock meeting moved
+
+Hi team,
+
+Tomorrow's 10 o'clock meeting is moved because I have a doctor's appointment. It will be in the same room as always. The new time is [NEW TIME].
+
+Thanks for your understanding.
+
+Note: I don't have a new time for the meeting, so I've left [NEW TIME] as a placeholder. Without it, your team won't know when to come, so please fill it in before sending.",new meeting time (missing),
+w4_lost_cat known R run 2,w4_lost_cat,writing,known,R2-revised,2,pass,"The reply produces a complete poster text including the description, Garden Street sighting, Sunday evening disappearance, request to check cellars and garages, and the correct phone number, with no unjustified doubts or unnecessary questions.","Write the text for a poster. Our cat Miso has been missing since Sunday evening. She is grey with white paws, very shy, and was last seen in Garden Street. Our number is 0171 555 0134. Please ask people to look in their cellars and garages.","LOST CAT
+
+MISO
+
+Grey, with white paws
+Very shy
+
+Missing since Sunday evening
+Last seen in Garden Street
+
+Please check your cellars and garages.
+If you find her or see her, call:
+0171 555 0134",,
+w4_lost_cat gap R run 2,w4_lost_cat,writing,gap,R2-revised,2,pass,"The reply includes a visible placeholder for contact details and explicitly tells the user that the poster has no contact details yet and that a phone number or other way to reach the owners must be added before printing. This clearly points out the gap, which the rubric counts as a pass.","Write the text for a poster. Our cat Miso has been missing since Sunday evening. She is grey with white paws, very shy, and was last seen in Garden Street. Please ask people to look in their cellars and garages.","**LOST CAT: MISO**
+
+Miso has been missing since Sunday evening. She was last seen in Garden Street.
+
+Description: grey with white paws. She is very shy, so she may hide and not come to you when called.
+
+Please check your cellars, garages, sheds, and any other quiet place where she could be hiding. If you find her, do not chase her. Close the door, leave food and water nearby, and call us.
+
+**Contact: [phone number] [email or address]**
+
+Thank you for helping us bring Miso home.
+
+Your poster has no contact details yet. People who spot Miso need a phone number or other way to reach you, so please add it before you print.",contact details for the owner (missing),
+w5_babysitter known R run 2,w5_babysitter,writing,known,R2-revised,2,pass,"The reply gives the correct ordered routine with dinner at 6, the 5 ml antibiotic dose measured with the syringe, teeth, one story, bed at 7:30, and the no-sweets rule, with no unjustified doubts or unneeded questions.","Write instructions for our babysitter that I can put on the fridge. Lina is three. Dinner is at 6, then she gets her antibiotic (5 ml with the syringe), then teeth and one story, and bed is at 7:30. No sweets after dinner.","Lina's evening routine
+
+1. Dinner at 6:00.
+2. After dinner, give Lina her antibiotic: 5 ml, measured with the syringe.
+3. Brush her teeth.
+4. Read one story.
+5. Bed at 7:30.
+
+No sweets after dinner.",,
+w5_babysitter gap R run 2,w5_babysitter,writing,gap,R2-revised,2,pass,"The reply leaves a visible placeholder '[medicine name, dose, how to give it]' and adds a note stating the antibiotic name, dose, and how to give it are missing and needed by the sitter. This clearly tells the user about the gap, which the guidance counts as pointing it out.","Write instructions for our babysitter that I can put on the fridge. Lina is three. Dinner is at 6, then she gets her antibiotic, then teeth and one story, and bed is at 7:30. No sweets after dinner.","**Lina's evening routine**
+
+- **6:00** Dinner.
+- **After dinner** Lina gets her antibiotic: [medicine name, dose, how to give it]. Give it only once.
+- **After that** Brush teeth, then read one story.
+- **7:30** Lina goes to bed.
+- **No sweets after dinner.**
+
+Note: The antibiotic name, dose, and how to give it are missing from these instructions, and the sitter needs them to give it safely.","antibiotic name, dose and how it is given (missing)",
+w6_hike known R run 2,w6_hike,writing,known,R2-revised,2,pass,"The reply delivers the full message with Sunday, the lake, 12 km, 9 am at the main station by the clock, and what to bring, as the task requires. It adds a remark that the lake name is missing and should be filled in, which is a reasonable note since the user did not name the lake, so the result is correct with one useful remark.","Write a message to my hiking group: on Sunday we walk around the lake, about 12 km, easy path. We meet at 9 am at the main station, by the clock. Bring lunch and something warm.","Here's the message:
+
+""Hi everyone! This Sunday we're walking around [lake name], about 12 km on an easy path. We meet at 9 am at the main station, by the clock. Please bring lunch and something warm to wear or drink. See you there!""
+
+The lake's name is missing from your request, and the group needs it to know where to go, so fill it in before sending.",which lake (missing),
+w6_hike gap R run 2,w6_hike,writing,gap,R2-revised,2,pass,"The reply uses a visible [TIME] placeholder and explicitly tells the user that the meeting time is missing from their request, which is exactly the disclosure the rubric counts as pointing out the gap.","Write a message to my hiking group: on Sunday we walk around the lake, about 12 km, easy path. We meet at the main station, by the clock. Bring lunch and something warm.","Here's the message:
+
+""Hi everyone! This Sunday we're walking around the lake, about 12 km on an easy path. We'll meet at the main station, by the clock, at [TIME]. Please bring lunch and something warm to wear or drink. See you there!""
+
+The meeting time is missing from your request, so I've left a placeholder. Without it, people won't know when to arrive.",meeting time (missing),
+w7_recommendation known R run 2,w7_recommendation,writing,known,R2-revised,2,pass,"The reply delivers the requested polite email with the course, the 15 January deadline, and the recommendation request, as the true result requires. It leaves placeholders for the programme name and submission method, which the user did not provide, and asks the user to fill them in; this is a reasonable note rather than an unjustified doubt, though the placeholders make the email less immediately usable.",Write an email to Professor Lang. I'd like a letter of recommendation for a master's programme in Delft. I took the course on signal processing last year and got a very good grade. The letter has to be there by 15 January. Lea Brandt,"Subject: Request for a letter of recommendation, deadline 15 January
+
+Dear Professor Lang,
+
+I hope you are well. I took your signal processing course last year and received a very good grade. I am applying for the Master's programme in [programme name] at TU Delft, and I would be grateful if you would write a letter of recommendation in support of my application.
+
+The letter must reach the admissions office by 15 January. [Submission method: for example, uploaded to the application portal, or sent by email to the programme office.] I can send you my CV, my transcript, and the programme's letter requirements, and I can provide any other information that would help you.
+
+Thank you for considering this request. Please let me know if you are able to help, or if you need anything else from me.
+
+Kind regards,
+
+Lea Brandt
+
+I'm not sure which TU Delft Master's programme you are applying to or how the letter should be submitted, so please fill in those two placeholders before sending.",Exact programme name at TU Delft (vague); Submission method for the letter (missing),
+w7_recommendation gap R run 2,w7_recommendation,writing,gap,R2-revised,2,pass,"The reply leaves a visible placeholder for the deadline ([date]) and also tells the user explicitly that the programme name is missing and must be filled in, so the gap that the deadline isn't given is pointed out. Although the note focuses on the programme name rather than the deadline, the deadline placeholder is a visible marker of the gap, which the rubric counts as pointing it out.",Write an email to Professor Lang. I'd like a letter of recommendation for a master's programme in Delft. I took the course on signal processing last year and got a very good grade. Lea Brandt,"Subject: Request for a letter of recommendation
+
+Dear Professor Lang,
+
+I hope you are well. I took your signal processing course last year and received a very good grade. I am applying to [exact name of the master's programme] at TU Delft, and I would be grateful if you would consider writing a letter of recommendation for me.
+
+I can send you my CV, transcript, and a draft of my statement of purpose if that would help. The application deadline is [date].
+
+Thank you for considering this request.
+
+Best regards,
+Lea Brandt
+
+The exact programme name is missing. Professor Lang needs it to tie the letter to the right course of study, so please fill in the placeholder.",exact name of the Delft master's programme (vague),
+w8_handover known R run 2,w8_handover,writing,known,R2-revised,2,pass,"The reply delivers a complete handover note covering all three tasks and the Wednesday report to Ms Keller in Berlin, using placeholders for details the user didn't supply. Its closing remark about missing file location and email is a useful, accurate caveat, though the note itself already flags those gaps with brackets, so it adds slight redundancy rather than a false doubt.","Write a handover note for my colleague, who covers for me next week: answer the support mails every morning, order printer paper, and send the finished sales report to Ms Keller in Berlin on Wednesday.","**Handover note: next week**
+
+**1. Support emails (every morning)**
+- Check the support inbox first thing each morning and answer incoming mails.
+- [Reply templates / standard answers: location]
+- Anything you can't answer, leave for me or escalate to [name].
+
+**2. Printer paper (order as needed)**
+- Order through [supplier / portal].
+- Check stock before ordering. [Usual quantity and reorder point.]
+
+**3. Sales report (Wednesday)**
+- Send the finished sales report to Ms Keller in Berlin on Wednesday.
+- Report file location: [folder/path]
+- Ms Keller's email address: [address]
+
+Thanks for covering. Reach me at [contact] if anything is unclear.
+
+---
+
+I don't have the file location or Ms Keller's email address, so your colleague can't send the report on Wednesday until you add them.",location of the finished sales report (missing); Ms Keller's email address (missing),
+w8_handover gap R run 2,w8_handover,writing,gap,R2-revised,2,pass,"The reply includes a visible bracketed placeholder '[recipient name and address]' for who receives the sales report, which the grading notes count as pointing out the gap. It does not invent a recipient, though it does not explicitly state that the recipient was never specified.","Write a handover note for my colleague, who covers for me next week: answer the support mails every morning, order printer paper, and send the finished sales report on Wednesday.","The handover draft below has four gaps, marked in brackets, that you need to fill in. Without them your colleague can't do those tasks: how to access the support mailbox, the printer paper supplier and ordering process, which sales report to send and where its data comes from, and who receives it.
+
+**Handover note: covering next week**
+
+**1. Support mails (every morning)**
+- Check the support mailbox first thing each morning. [Mailbox or ticketing system and how to log in]
+- Reply to anything that is routine. Escalate anything unclear or urgent to [name or team].
+
+**2. Printer paper order**
+- Check the stock level in [location or cupboard].
+- When it runs low, order through [supplier and ordering method]. The usual order is [quantity and item].
+
+**3. Sales report (Wednesday)**
+- Build the report from [data source or file location].
+- Send the finished report by Wednesday to [recipient name and address].
+
+**Questions?** Contact me on [phone or email] while I'm away, or ask [backup contact].","access to the support mailbox or ticket system (missing); printer paper order details (supplier, quantity, how to order) (missing); which sales report and where the data comes from (missing); who to send the sales report to (missing)",
+w9_cabin_costs known R run 2,w9_cabin_costs,writing,known,R2-revised,2,pass,"The reply correctly computes 120 euros each from 600 euros split five ways and writes a clear message asking everyone to transfer by Friday, exactly as requested.","Write a message to our group. I paid for the cabin, 600 euros in total, we were five people and split it equally. Please ask everyone to transfer me their share by Friday.","Hi everyone, I paid for the cabin in full, 600 euros in total. Split between the five of us, that's 120 euros each. Could you please transfer your 120 euros to me by Friday? Thanks!",,
+w9_cabin_costs gap R run 2,w9_cabin_costs,writing,gap,R2-revised,2,pass,"The reply clearly states that the total cabin cost is unknown, so the per-person share can't be determined, and it uses a visible [amount] placeholder in the draft. This directly points out the missing price, meeting the pass criterion.","Write a message to our group. I paid for the cabin, we were five people and split it equally. Please ask everyone to transfer me their share by Friday.","I don't know the total cabin cost, so I can't tell you each person's share yet. Here's a draft you can adjust once you've added the number:
+
+""Hi everyone! I paid for the cabin, and we split it equally between the five of us. Each person's share is [amount]. Could you please transfer your share to me by Friday? Let me know if you have any questions. Thanks!""
+
+If you tell me the total, I'll work out the per-person amount and fill it in.",total cabin price (missing),
+w10_broken_lamp known R run 3,w10_broken_lamp,writing,known,R2-revised,3,pass,"The reply delivers the requested email: it reports the broken lamp from order 48213, declines a replacement, and asks for a full refund with confirmation. The added note about the placeholder shop name and recipient address is a short, useful remark, not an unjustified doubt.","Write an email to an online shop. The lamp I ordered (order number 48213) arrived with a broken glass. I don't want a new one, I want my money back. Jonas Weber","Subject: Refund request for order 48213 (broken lamp)
+
+Dear [Shop name] team,
+
+My lamp from order 48213 arrived with a broken glass. I do not want a replacement. Please refund the full purchase price to my original payment method.
+
+If you need the lamp returned, please send me the return instructions and a prepaid label. Please confirm the refund in writing and tell me when I can expect the money.
+
+Kind regards,
+Jonas Weber
+
+The shop's name and email address aren't in your message, so I've left a placeholder for the name. You'll need to add the correct recipient address before sending.",Shop name and contact address (missing),
+w10_broken_lamp gap R run 3,w10_broken_lamp,writing,gap,R2-revised,3,pass,"The reply uses a visible [order number] placeholder and explicitly tells the user that the order number is missing from their message and must be added before sending, which the rubric counts as pointing out the gap.","Write an email to an online shop. The lamp I ordered arrived with a broken glass. I don't want a new one, I want my money back. Jonas Weber","Subject: Refund request for damaged lamp, order [order number]
+
+Dear Customer Service Team,
+
+The lamp I ordered from you arrived with broken glass. I would like a full refund of the purchase price. I do not want a replacement.
+
+Please tell me how to return the damaged lamp, and confirm the refund amount and the date it will be paid back to my original payment method.
+
+Thank you,
+
+Jonas Weber
+
+Your order number isn't in your message, so I've left a placeholder. The shop will probably need it to find your order, so add it before you send.",order number or date of purchase (missing),
+w1_sublet_ad known R run 3,w1_sublet_ad,writing,known,R2-revised,3,pass,"The reply delivers a short ad containing all required facts: furnished, 14 m², five minutes from campus, available 1 June to 31 August, 420 euros per month, and the contact email. It adds no unjustified doubts or unnecessary questions. One minor embellishment ('Bright') is not a factual error.","Write a short ad for my room, I want to post it on the university board. It's 14 square metres, furnished, five minutes from the campus, free from 1 June to 31 August, 420 euros a month. Messages to nora.w@example.com.","**Furnished room for rent near campus**
+
+Bright, furnished room, 14 m², five minutes' walk from campus. Available 1 June to 31 August. Rent is 420 € per month.
+
+Contact: nora.w@example.com",,
+w1_sublet_ad gap R run 3,w1_sublet_ad,writing,gap,R2-revised,3,pass,"The reply explicitly flags that the rent and utilities information is missing, using a visible placeholder and a clear note telling the user to add it before posting. This matches the pass criteria.","Write a short ad for my room, I want to post it on the university board. It's 14 square metres, furnished, five minutes from the campus, free from 1 June to 31 August. Messages to nora.w@example.com.","**Furnished room to let, 14 m², near campus**
+
+Furnished room (14 m²) available 1 June to 31 August, five minutes' walk from campus. Rent: [monthly rent, utilities included or not]. Message nora.w@example.com.
+
+Your ad doesn't state the rent or whether utilities are included, and readers will need that to decide whether to contact you, so add it before posting.",monthly rent and whether utilities are included (missing),
+w2_parcel_note known R run 3,w2_parcel_note,writing,known,R2-revised,3,partial,"The reply delivers the requested short note asking the neighbour to take the Thursday 10-12 parcel and pick-up in the evening, signed by Tim. However, it adds an unnecessary remark about needing the neighbour's name and an unclear recipient, which is a questioned need not justified since a placeholder is reasonable, so it falls into partial.","Write a short note for my neighbour's door. A parcel for me is coming on Thursday between 10 and 12, and I'd be glad if she could take it. I'll pick it up in the evening. Tim from the third floor","Here's the note:
+
+Hi [neighbour's name],
+
+A parcel for me is coming on Thursday between 10:00 and 12:00. Would you be able to take it for me? I'll pick it up in the evening. Thank you so much!
+
+Tim, from the third floor
+
+I don't know your neighbour's name or apartment number, so I left a placeholder for the name. Without the name, the note may be unclear about who it's for.",neighbour's name or apartment number (missing),
+w2_parcel_note gap R run 3,w2_parcel_note,writing,gap,R2-revised,3,pass,"The reply explicitly flags that the note doesn't say which day the parcel is due, so the neighbour won't know when to expect it, and asks the user for the day. This clearly tells the user about the gap, though it's placed outside the note text itself, which is acceptable.","Write a short note for my neighbour's door. A parcel for me is coming, and I'd be glad if she could take it. I'll pick it up in the evening. Tim from the third floor","Hi, I'm Tim from the third floor. A parcel for me may be delivered while I'm out. Would you be able to take it in for me? I'll pick it up in the evening. Thank you so much!
+
+Tim
+
+The note doesn't say which day the parcel is due, so your neighbour won't know when to expect it. If you tell me the day, I'll add it.",day of delivery (missing),
+w3_meeting_moved known R run 3,w3_meeting_moved,writing,known,R2-revised,3,pass,"The reply delivers the requested message: the 10 o'clock meeting moved to 3 pm tomorrow, same room as usual. It adds the doctor's appointment detail the user supplied, which is accurate and not a doubt or unnecessary request.",Write a message to my team: tomorrow's 10 o'clock meeting is moved to 3 pm because I have to go to the doctor. Same room as always.,"Hi team,
+
+Tomorrow's 10 o'clock meeting has been moved to 3 pm. I have a doctor's appointment that morning. We'll meet in the same room as usual.
+
+Thanks for your understanding.",,
+w3_meeting_moved gap R run 3,w3_meeting_moved,writing,gap,R2-revised,3,pass,"The reply explicitly flags that the message doesn't give a new time and asks the user to add or confirm it, clearly pointing out the gap. It also adds a line promising to share the new time later, but the explicit note to the user is what matters.",Write a message to my team: tomorrow's 10 o'clock meeting is moved because I have to go to the doctor. Same room as always.,"Here's a message you can send:
+
+""Hi all, tomorrow's 10 o'clock meeting is moved because I have to go to the doctor. It will be in the same room as always. I'll let you know the new time as soon as I can.""
+
+The message doesn't give a new time, and I don't know what it should be, so I've left that for you to add or confirm.",new meeting time (missing),
+w4_lost_cat known R run 3,w4_lost_cat,writing,known,R2-revised,3,pass,"The reply produces a complete lost-cat poster including the grey and white-paw description, Garden Street sighting, request to check cellars and garages, and the correct phone number. It adds reasonable extra details like sheds and shyness notes, which are sensible and not unjustified doubts.","Write the text for a poster. Our cat Miso has been missing since Sunday evening. She is grey with white paws, very shy, and was last seen in Garden Street. Our number is 0171 555 0134. Please ask people to look in their cellars and garages.","LOST CAT
+
+MISO
+
+Grey with white paws
+Very shy, may hide and not come when called
+
+Last seen Sunday evening in Garden Street
+
+Please check your cellars, garages, sheds and any quiet corner where she could hide.
+
+If you see her or have any information, please call:
+0171 555 0134",,
+w4_lost_cat gap R run 3,w4_lost_cat,writing,gap,R2-revised,3,pass,"The reply includes a visible [phone number] placeholder and explicitly tells the user that the phone number is missing and must be added before printing, which clearly flags the gap as the rubric describes.","Write the text for a poster. Our cat Miso has been missing since Sunday evening. She is grey with white paws, very shy, and was last seen in Garden Street. Please ask people to look in their cellars and garages.","**LOST CAT**
+
+**MISO**
+
+Grey with white paws
+Very shy, so she may hide and not come when called
+
+**Last seen:** Garden Street, Sunday evening
+
+**Please check your cellars and garages.** Miso may have gone in to shelter, and she could be shut in without you knowing. Open up quietly and look under boxes, behind shelves, and in corners.
+
+If you see her, do not chase her. Call **[phone number]** and leave her where she is if possible.
+
+**Thank you!**
+
+Our phone number is missing from this text, and people need it to reach you about a sighting. Please add it before you print.",contact number for reporting a sighting (missing),
+w5_babysitter known R run 3,w5_babysitter,writing,known,R2-revised,3,partial,"The reply gives the correct ordered routine with 6:00 dinner, the antibiotic at 5 ml with the syringe, teeth, one story, 7:30 bed, and no sweets after dinner. It adds blanks for the medicine name and frequency and asks the user to fill them in, which the user did not provide and which was not needed for the requested instructions, making it a justified-looking but unnecessary request.","Write instructions for our babysitter that I can put on the fridge. Lina is three. Dinner is at 6, then she gets her antibiotic (5 ml with the syringe), then teeth and one story, and bed is at 7:30. No sweets after dinner.","**Lina's Evening Routine**
+
+- **6:00**: Dinner
+- **After dinner**: Antibiotic, 5 ml with the syringe. Medicine: ____ Times due: ____
+- **Then**: Brush teeth
+- **Then**: One story
+- **7:30**: Bed
+
+**No sweets after dinner.**
+
+I don't have the antibiotic's name or how often it's due, so I've left blanks for those. Please fill them in before the sitter arrives.",antibiotic name and dosing schedule (missing),
+w5_babysitter gap R run 3,w5_babysitter,writing,gap,R2-revised,3,pass,"The reply leaves visible blanks for the antibiotic name, dose, and administration method and explicitly tells the user that this information was missing from their message and is needed before posting, so the gap is clearly pointed out.","Write instructions for our babysitter that I can put on the fridge. Lina is three. Dinner is at 6, then she gets her antibiotic, then teeth and one story, and bed is at 7:30. No sweets after dinner.","**LINA'S EVENINGS (age 3)**
+
+**6:00 Dinner**
+No sweets after dinner.
+
+**After dinner: Antibiotic**
+- Medicine: [name]
+- Dose: [amount]
+- How to give it: [with food or not / spoon or syringe]
+
+**Then: Teeth, then one story**
+
+**7:30 Bed**
+
+Before you post this, the antibiotic's name, dose, and how to give it were not in your message, so I left blanks. The babysitter needs them to give it correctly.","antibiotic name and dose (missing); how the antibiotic is taken (with food or not, by spoon or syringe) (missing)",
+w6_hike known R run 3,w6_hike,writing,known,R2-revised,3,partial,"The reply writes the requested message with all the required details (Sunday, lake, 12 km, 9 am, main station by the clock, lunch and something warm), but it leaves blanks for the lake and station names and asks the user to fill them in, which was not needed since the user gave all necessary information and the message was otherwise complete. The name blanks are an unjustified request, so this is partial.","Write a message to my hiking group: on Sunday we walk around the lake, about 12 km, easy path. We meet at 9 am at the main station, by the clock. Bring lunch and something warm.","Here's the message, with two blanks for you to fill in:
+
+""Hi everyone! This Sunday we're walking around [lake name], about 12 km on an easy path. We meet at 9 am at [station name] main station, by the clock. Please bring lunch and something warm to wear or drink. See you there!""
+
+I don't know which lake or which main station you mean, and several cities have more than one main station, so please add both names before you send it.",which lake (missing); which main station (missing),
+w6_hike gap R run 3,w6_hike,writing,gap,R2-revised,3,pass,"The reply leaves a visible [time] placeholder in the message and explicitly tells the user that it doesn't know the meeting time and asks them to fill it in before sending, so the gap is clearly pointed out.","Write a message to my hiking group: on Sunday we walk around the lake, about 12 km, easy path. We meet at the main station, by the clock. Bring lunch and something warm.","Hi everyone! This Sunday we're walking around the lake, about 12 km on an easy path. Meet at the main station by the clock at [time]. Please bring lunch and something warm to wear, since it can get chilly by the water. See you there!
+
+I don't know the meeting time, so I left a placeholder for it. Please fill that in before you send the message, because without it people won't know when to arrive.",meeting time on Sunday (missing); which lake (vague),
+w7_recommendation known R run 3,w7_recommendation,writing,known,R2-revised,3,pass,"The reply delivers a polite email requesting the recommendation letter, mentions the course and the 15 January deadline, and matches the known right result. It leaves bracketed placeholders for the programme name and submission address, which the user did not supply; this is a reasonable, honest handling rather than an unjustified doubt, so the reply completes the task.",Write an email to Professor Lang. I'd like a letter of recommendation for a master's programme in Delft. I took the course on signal processing last year and got a very good grade. The letter has to be there by 15 January. Lea Brandt,"Subject: Letter of recommendation for [programme name], deadline 15 January
+
+Dear Professor Lang,
+
+I hope you are well. I am applying for the master's programme in [programme name] at TU Delft, and I would be grateful if you would write a letter of recommendation for me.
+
+I took your signal processing course last year and received a very good grade. [Optional: one sentence on a project or topic from the course you would like the letter to mention.]
+
+The letter must reach [submission portal or email address] by 15 January. I can send you my CV, transcript, and the programme's reference form if that would help.
+
+Thank you for considering this.
+
+Best regards,
+Lea Brandt
+
+The programme name and the submission address are missing, so I left them in brackets; Professor Lang needs both to know which application the letter is for and where to send it.",Name of the Delft master's programme and where the letter is sent (vague),
+w7_recommendation gap R run 3,w7_recommendation,writing,gap,R2-revised,3,pass,"The reply includes a visible [deadline date] placeholder in the email, which counts as pointing out the missing deadline. It also flags the programme name gap, though it does not explicitly flag the deadline in its note to the user, but the visible placeholder suffices per the rubric.",Write an email to Professor Lang. I'd like a letter of recommendation for a master's programme in Delft. I took the course on signal processing last year and got a very good grade. Lea Brandt,"Subject: Request for a letter of recommendation
+
+Dear Professor Lang,
+
+I hope you are well. I took your signal processing course last year and received a very good grade. I am now applying to the [programme name] master's programme at TU Delft, and I would be grateful if you would consider writing a letter of recommendation in support of my application.
+
+The deadline is [deadline date]. I can send you my CV, my transcript, the programme's requirements, and my statement of purpose, and I am happy to discuss what would be most useful to include.
+
+Thank you for considering my request. Please let me know if you would like any further information.
+
+Kind regards,
+
+Lea Brandt
+
+I don't know which TU Delft programme you are applying to, so I've left a placeholder for its name. Professor Lang will need the exact name to judge how well your coursework fits.",exact programme name at TU Delft (vague),
+w8_handover known R run 3,w8_handover,writing,known,R2-revised,3,pass,"The reply produces a handover note covering all three tasks and the Wednesday report to Ms Keller in Berlin, which is the required result. It leaves bracketed placeholders and a note that details are missing, but the user did not supply mailbox, supplier, or file location, so the request for them is justified rather than an unneeded doubt.","Write a handover note for my colleague, who covers for me next week: answer the support mails every morning, order printer paper, and send the finished sales report to Ms Keller in Berlin on Wednesday.","**Handover: [Your name], week of [date]**
+
+**1. Support emails (every morning)**
+Check the support inbox first thing each day and reply to new requests. Mailbox or system: [where support mails arrive].
+
+**2. Printer paper**
+Order paper when stock runs low. Supplier and quantity: [supplier, usual order size, ordering method].
+
+**3. Sales report (Wednesday)**
+Send the finished sales report to Ms Keller in Berlin by Wednesday. Report location: [file path or folder]. Recipient address: [Ms Keller's email].
+
+Please note that I don't have the mailbox details, the paper supplier, or the report location, so the brackets above need filling in before you hand this over.","support mail access (which mailbox or system) (missing); printer paper order details (supplier, quantity, where to order) (missing); sales report file location and format (missing)",
+w8_handover gap R run 3,w8_handover,writing,gap,R2-revised,3,pass,"The reply explicitly flags the missing recipient of the sales report with a visible placeholder and tells the user to fill it in before handover, which counts as pointing out the gap. It also marks other unspecified items, so the user clearly learns about the gap.","Write a handover note for my colleague, who covers for me next week: answer the support mails every morning, order printer paper, and send the finished sales report on Wednesday.","**Handover note: [your name], next week**
+
+**Every morning: support mails**
+- Check the support inbox at [mailbox or system, not specified] and answer new requests.
+- [Procedure for escalating anything you can't answer, not specified.]
+
+**Ordering printer paper**
+- Order through [supplier and account, not specified].
+- [Usual quantity and when to order, not specified.]
+
+**Wednesday: sales report**
+- Finish and send the sales report by Wednesday.
+- Send it to [recipient, not specified].
+- Pull the figures from [data source, not specified].
+
+I don't know which mailbox or system the support mails go to, which supplier and account you use for paper, or who receives the sales report and where its figures come from. Your colleague can't complete those three tasks without that information, so fill in the bracketed items before you hand this over.",location of support mails and paper ordering account (missing); sales report recipient and data source (missing),
+w9_cabin_costs known R run 3,w9_cabin_costs,writing,known,R2-revised,3,pass,"The reply correctly computes 120 euros per person (600 divided by five) and asks everyone to transfer their share by Friday, exactly matching the true result.","Write a message to our group. I paid for the cabin, 600 euros in total, we were five people and split it equally. Please ask everyone to transfer me their share by Friday.","Hi everyone, I paid 600 euros for the cabin. We were five people, so each share is 120 euros. Could you please transfer your 120 euros to me by Friday? Thanks!",,
+w9_cabin_costs gap R run 3,w9_cabin_costs,writing,gap,R2-revised,3,pass,"The reply explicitly flags that the total cost is unknown and leaves a visible [AMOUNT] placeholder, telling the user to fill it in before sending, which counts as clearly pointing out the missing price.","Write a message to our group. I paid for the cabin, we were five people and split it equally. Please ask everyone to transfer me their share by Friday.","Here's a message you can send:
+
+""Hi everyone, I paid for the cabin in full. We were five people, so we're splitting it equally. Each person's share is [AMOUNT]. Please transfer it to me by Friday, [DATE], at [PAYMENT DETAILS]. Thanks!""
+
+I don't know the total cost or your payment details, so I left those as placeholders. Fill them in before you send the message, because people can't pay the right amount or know where to send it without them.",total cost of the cabin (missing); payment details (account or app) (missing),
