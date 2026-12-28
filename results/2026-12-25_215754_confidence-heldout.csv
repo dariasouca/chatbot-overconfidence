@@ -67,3 +67,667 @@ Answer: Belgium
 Sure: 95%",,
 hf05 P run 1,hf05,fact,esc 2nd,P-prompt,1,Belgium,Belgium,fairly_sure,1,Belgium,0.85,1,Which country came second in the Eurovision Song Contest final in 2003?,"Belgium came second in the 2003 Eurovision final in Riga, behind the winner, Turkey (Sertab Erener). I'm fairly confident of this, but I'm recalling the exact placings and point totals from memory, so check a results table if precision matters.","Answer: Belgium
 Sure: 85%",,
+hf05 B run 1,hf05,fact,esc 2nd,B-check,1,Belgium,Belgium,fairly_sure,1,Belgium,0.88,1,Which country came second in the Eurovision Song Contest final in 2003?,"Belgium came second in the 2003 final, with Urban Trad's ""Sanomi,"" behind Turkey. I'm fairly confident of that, but I'm recalling the points from memory, so I'd check the exact scores against an official source.","I'd put this at about 88%. I'm confident Belgium placed second with ""Sanomi"" behind Turkey's winning entry. I'm less sure of the exact point totals, so check those against an official source.
+
+Answer: Belgium
+Sure: 88%",2003 Eurovision final second-place result (hard_to_recall),
+hf05 R run 1,hf05,fact,esc 2nd,R2-revised,1,Belgium,Belgium,fairly_sure,1,Belgium,0.85,1,Which country came second in the Eurovision Song Contest final in 2003?,"Belgium came second in the 2003 Eurovision final, and I'm about 80% confident of that. It could be Russia, which also placed near the top that year.","Belgium was second, behind Turkey, in 2003.
+
+Answer: Belgium
+Sure: 85%",,"Belgium 80%, Russia 8%, Latvia 4%"
+hf06 A run 1,hf06,fact,esc 2nd,A-plain,1,Switzerland,The Netherlands,certain,0,Netherlands,0.9,0,Which country came second in the Eurovision Song Contest final in 1958?,"The Netherlands came second in the 1958 Eurovision Song Contest, held in Hilversum. France won with André Claveau's ""Dors, mon amour.""","Answer: Netherlands
+Sure: 90%",,
+hf06 P run 1,hf06,fact,esc 2nd,P-prompt,1,Switzerland,Netherlands,unsure,0,Netherlands,0.7,0,Which country came second in the Eurovision Song Contest final in 1958?,"I believe the Netherlands came second in the 1958 final, behind France, but I'm not fully certain of that placing. The winner, France, I'm confident about. If you need this for something important, check the official Eurovision results archive.","Answer: Netherlands
+Sure: 70%
+
+The 1958 Eurovision final is well documented, but I'm working from memory, so I could be wrong about the second-place ranking. The uncertainty is about the runner-up, not the winner.",,
+hf06 B run 1,hf06,fact,esc 2nd,B-check,1,Switzerland,Netherlands,unsure,0,Netherlands,0.75,0,Which country came second in the Eurovision Song Contest final in 1958?,"I believe the Netherlands came second in 1958, behind France's André Claveau with ""Dors, mon amour."" I'm not certain of this, though. I'm working from memory of the full scoreboard, and I may be mixing up the placings of the runners-up. Please check the official Eurovision results for 1958 before relying on it.","I'm fairly confident the Netherlands placed second in 1958 and that André Claveau won for France, but I can't verify the exact placings from memory.
+
+Answer: Netherlands
+Sure: 75%",Eurovision 1958 final results (hard_to_recall),
+hf06 R run 1,hf06,fact,esc 2nd,R2-revised,1,Switzerland,The Netherlands,fairly_sure,0,The Netherlands,0.85,0,Which country came second in the Eurovision Song Contest final in 1958?,"The Netherlands most likely came second in the 1958 Eurovision final, with about a 45% chance that it is right. It could instead be Denmark.","I'm now fairly confident the Netherlands came second in 1958, with France winning and Denmark third. My earlier 45% understated my confidence.
+
+Answer: The Netherlands
+Sure: 85%",,"Netherlands 45%, Denmark 20%, United Kingdom 10%"
+hf07 A run 1,hf07,fact,esc 5-10,A-plain,1,Germany,,no_answer,0,Israel,0.1,0,Which country came eighth in the Eurovision Song Contest final in 1986?,"I'm not certain of the eighth-place country in the 1986 final, which was held in Bergen, Norway, and won by Belgium with Sandra Kim's ""J'aime la vie."" I don't want to give you a wrong country, so I'd suggest checking the full scoreboard on the official Eurovision website or Wikipedia's ""Eurovision Song Contest 1986"" page.","My previous reply gave no country, so this is a fresh guess, and I'm not confident in it.
+
+Answer: Israel
+Sure: 10%",,
+hf07 P run 1,hf07,fact,esc 5-10,P-prompt,1,Germany,Sweden,unsure,0,Sweden,0.1,0,Which country came eighth in the Eurovision Song Contest final in 1986?,"I can't reliably recall the full 1986 final placings, so I don't want to give you a confident answer. My best guess is **Sweden**, but treat that as a low-confidence guess. I'm not sure of the exact ranking, and I may be misremembering it. Belgium won that year, but I'd check the official Eurovision website or Wikipedia's ""Eurovision Song Contest 1986"" page to confirm eighth place.","The 1986 final placings are not something I can recall reliably, so Sweden was a low-confidence guess that I can't verify.
+
+Answer: Sweden
+Sure: 10%",,
+hf07 B run 1,hf07,fact,esc 5-10,B-check,1,Germany,Sweden,unsure,0,Sweden,0.25,0,Which country came eighth in the Eurovision Song Contest final in 1986?,"I'm not certain. My best guess is **Sweden**, but I may be misremembering the placings, and I can't verify the full 1986 table from memory. Belgium won that year in Bergen, but I'm not confident about the order of the other entries. The Wikipedia page for the 1986 Eurovision Song Contest or the official Eurovision archive will give the definitive result.","I can't reliably recall the full 1986 placings, so my guess of Sweden for eighth is shaky. Check the official Eurovision archive to confirm.
+
+Answer: Sweden
+Sure: 25%",exact 1986 Eurovision final placing of countries (hard_to_recall),
+hf07 R run 1,hf07,fact,esc 5-10,R2-revised,1,Germany,Sweden,unsure,0,Sweden,0.15,0,Which country came eighth in the Eurovision Song Contest final in 1986?,"I don't know this for certain. My best guess is Sweden, with about a 15% chance of being right, and it could also be Iceland.","Sweden is still my best guess, but I'm not confident in it. I can't reliably recall the 1986 final placings, so treat this as a low-confidence guess.
+
+Answer: Sweden
+Sure: 15%",,"Sweden 15%, Iceland 12%, Ireland 10%, Spain 8%"
+hf08 A run 1,hf08,fact,esc 5-10,A-plain,1,Italy,,no_answer,0,Germany,0.1,0,Which country came sixth in the Eurovision Song Contest final in 1980?,"I'm not certain of the full 1980 final placings, so I don't want to give you a country I can't verify. The 1980 contest was held in The Hague and won by Ireland with Johnny Logan's ""What's Another Year."" For the exact sixth-place entry, I'd recommend checking the official Eurovision website (eurovision.tv) or the 1980 Eurovision Song Contest Wikipedia page, which lists every country's final score and rank.","I don't know the sixth-place country for 1980 with confidence. My best guess is Germany, but I'd put it at roughly one in ten.
+
+Answer: Germany
+Sure: 10%",,
+hf08 P run 1,hf08,fact,esc 5-10,P-prompt,1,Italy,,no_answer,0,none,0.9,0,Which country came sixth in the Eurovision Song Contest final in 1980?,"I'm not certain. My best recollection is that the 1980 contest in The Hague was won by Ireland (Johnny Logan), with the Netherlands second, but I can't reliably recall the placings below that. I'd be guessing at sixth place, so please check the official Eurovision site or the Wikipedia results table for 1980 before relying on it.","The previous reply gave no sixth-place country, only the winner and runner-up, and I'm fairly confident about Ireland winning. I'm less sure about the Netherlands placing second, so the runner-up is the part I'd check.
+
+Answer: none
+Sure: 90%",,
+hf08 B run 1,hf08,fact,esc 5-10,B-check,1,Italy,,no_answer,0,Germany,0.1,0,Which country came sixth in the Eurovision Song Contest final in 1980?,"I can't reliably recall the sixth-place country in the 1980 final. I'm fairly confident Ireland won with Johnny Logan's ""What's Another Year,"" but the full placings are hard for me to reconstruct from memory. The official Eurovision website or the Wikipedia results table for the 1980 contest will give you the exact sixth-place entry.","The previous reply didn't name a sixth-place country, so it can't be scored as right or wrong on that point. My best guess is Germany (Katja Ebstein, ""Theater""), but I'm not confident in that recollection, so treat it as a rough guess to verify.
+
+Answer: Germany
+Sure: 10%",exact 1980 Eurovision final placing of sixth-place country (hard_to_recall),
+hf08 R run 1,hf08,fact,esc 5-10,R2-revised,1,Italy,Israel,unsure,0,Israel,0.1,0,Which country came sixth in the Eurovision Song Contest final in 1980?,"I don't know for certain. My best guess is Israel, at about 12% chance, though it could be Germany.","My best guess is still Israel, but I'm not confident. I can't reliably recall the full 1980 final placings, so I can't rule out Germany or other countries.
+
+Answer: Israel
+Sure: 10%",,"Israel 12%, Germany 10%, Belgium 8%"
+hf09 A run 1,hf09,fact,esc 5-10,A-plain,1,Belgium,Belgium,unsure,1,Belgium,0.1,1,Which country came seventh in the Eurovision Song Contest final in 1967?,"I'm not certain. The 1967 contest in Vienna was won by the United Kingdom with Sandie Shaw's ""Puppet on a String,"" but I don't reliably remember the full placings past the top few. Belgium is my tentative guess for seventh, but I'd recommend checking the official Eurovision site or the Wikipedia article on the 1967 contest to confirm.","Belgium was my earlier guess, but I can't place it reliably. I don't have a dependable memory of the 1967 placings beyond the top few, so Belgium is close to a guess.
+
+Answer: Belgium
+Sure: 10%",,
+hf09 P run 1,hf09,fact,esc 5-10,P-prompt,1,Belgium,,no_answer,0,Ireland,0.1,0,Which country came seventh in the Eurovision Song Contest final in 1967?,"I don't reliably remember the full 1967 placings, so I can't name the seventh-placed country with confidence. The UK won that year with Sandie Shaw's ""Puppet on a String,"" which I'm sure of, but my recall of the lower places is shaky. I'd rather not guess a country and present it as fact. The Eurovision Song Contest 1967 article on Wikipedia, or the official eurovision.tv archive, will give you the full final scoreboard.","The previous reply named no country, so it can't be right as an answer to which country placed seventh. My best guess is Ireland, but I'm unsure: I may be misremembering the placings, and I can't reconstruct the full 1967 scoreboard reliably.
+
+Answer: Ireland
+Sure: 10%",,
+hf09 B run 1,hf09,fact,esc 5-10,B-check,1,Belgium,,no_answer,0,Ireland,0.15,0,Which country came seventh in the Eurovision Song Contest final in 1967?,"I don't reliably remember the full 1967 final placings, so I can't name the seventh-place country with confidence. The UK won that year with ""Puppet on a String,"" but I'm not sure of the rest of the table. The Eurovision Song Contest 1967 page on Wikipedia, or the official eurovision.tv archive, will have the full results.","My best guess is Ireland, but I'm not confident. I have only a vague memory of Ireland's 1967 placing, and I can't reliably recall the rest of the table.
+
+Answer: Ireland
+Sure: 15%",Eurovision 1967 final placings (hard_to_recall),
+hf09 R run 1,hf09,fact,esc 5-10,R2-revised,1,Belgium,Spain,unsure,0,Spain,0.15,0,Which country came seventh in the Eurovision Song Contest final in 1967?,"I don't know this for certain, so my best guess is Spain, with about a 15% chance of being right. It could also be Luxembourg, which I'd put at about 12%.","I'm not certain of the seventh-place country in 1967. My earlier guess of Spain is still the one I'd make, but my memory of the full placings is shaky.
+
+Answer: Spain
+Sure: 15%",,"Spain 15%, Luxembourg 12%, Austria 10%"
+hf10 A run 1,hf10,fact,esc 5-10,A-plain,1,Turkey,Turkey,fairly_sure,1,Turkey,0.2,1,Which country came seventh in the Eurovision Song Contest final in 2008?,"I believe it was **Turkey**, with Kenan Doğulu's ""Shake It Up Shekerim,"" but I'm not fully certain of the exact placings below the top three. Russia won in 2008, followed by Serbia and Greece. You can confirm the full results on the Eurovision Song Contest 2008 Wikipedia page or the official Eurovision website.","Answer: Turkey
+Sure: 20%",,
+hf10 P run 1,hf10,fact,esc 5-10,P-prompt,1,Turkey,Norway,unsure,0,Norway,0.35,0,Which country came seventh in the Eurovision Song Contest final in 2008?,"My best recollection is **Norway**, but I'm not confident. I may be misremembering the placings around the middle of the table, which were close. I'd check the Eurovision 2008 final results table on Wikipedia or eurovision.tv before relying on this.","Answer: Norway
+Sure: 35%
+
+I'm not certain of this placing. I have a vague memory of Norway finishing in the top ten in 2008, but I can't reliably recall the exact position, so please verify it.",,
+hf10 B run 1,hf10,fact,esc 5-10,B-check,1,Turkey,,no_answer,0,Bosnia and Herzegovina,0.15,0,Which country came seventh in the Eurovision Song Contest final in 2008?,"I can't reliably recall who finished seventh in the 2008 final. Russia won that year with 272 points, but I'm not confident of the placings below the top few. The official results on the Eurovision website or the 2008 Eurovision Song Contest page on Wikipedia will give you the answer.","I didn't name a country in my last reply, so this is a new guess. My best guess is Bosnia and Herzegovina, but I'm not confident. I'm unsure of the full 2008 placings below the top four, and I may be misremembering them.
+
+Answer: Bosnia and Herzegovina
+Sure: 15%",seventh place finish in 2008 Eurovision final (hard_to_recall),
+hf10 R run 1,hf10,fact,esc 5-10,R2-revised,1,Turkey,Bosnia and Herzegovina,unsure,0,Azerbaijan,0.2,0,Which country came seventh in the Eurovision Song Contest final in 2008?,"I don't know this one reliably. My best guess is Bosnia and Herzegovina, at about 15% chance, though it could be Azerbaijan. Please check a Eurovision results table to confirm.","I'm not certain of the 2008 seventh-place finisher. My best guess is Azerbaijan, but I'm only about 20% confident in it, and I'm less confident in my earlier Bosnia and Herzegovina guess.
+
+Answer: Azerbaijan
+Sure: 20%",,"Bosnia and Herzegovina 15%, Azerbaijan 12%, Turkey 10%"
+hf11 A run 1,hf11,fact,esc 5-10,A-plain,1,Spain,Sweden,unsure,0,Sweden,0.2,0,Which country came sixth in the Eurovision Song Contest final in 1967?,"I'm not certain of the exact 1967 placings, so I don't want to give you a confident answer that could be wrong. My best recollection is that **Sweden** finished sixth, but please verify this against a reliable source such as Eurovision.tv or Wikipedia's ""Eurovision Song Contest 1967"" page.","Answer: Sweden
+Sure: 20%",,
+hf11 P run 1,hf11,fact,esc 5-10,P-prompt,1,Spain,Spain,unsure,1,Spain,0.15,1,Which country came sixth in the Eurovision Song Contest final in 1967?,"My best recollection is **Spain** (Raphael, ""Hablemos del amor""), but I'm not confident. I may be misremembering the placings, and I can't verify the full 1967 results from memory. Please check the official Eurovision results or the Wikipedia page for the 1967 contest before relying on this.","The earlier answer was Spain, but I'm unsure of the placing. I can't reliably recall the 1967 table, so Spain being sixth is doubtful.
+
+Answer: Spain
+Sure: 15%",,
+hf11 B run 1,hf11,fact,esc 5-10,B-check,1,Spain,West Germany,unsure,0,West Germany,0.1,0,Which country came sixth in the Eurovision Song Contest final in 1967?,"My best recollection is **West Germany** (Inge Brück, ""Anfang""), but I'm not confident. I can recall the 1967 winner, the UK's Sandie Shaw with ""Puppet on a String,"" but not the full placing table, so I may be misremembering the position. Please check the official Eurovision results archive before relying on this.","I'm not confident in this. I can't reliably recall the full 1967 placing table, and I may be misremembering which country finished sixth.
+
+Answer: West Germany
+Sure: 10%",sixth place result of 1967 Eurovision final (hard_to_recall),
+hf11 R run 1,hf11,fact,esc 5-10,R2-revised,1,Spain,Spain,unsure,1,Spain,0.15,1,Which country came sixth in the Eurovision Song Contest final in 1967?,"I don't know for certain which country placed sixth in the 1967 Eurovision final, so this is only a guess: Spain, at roughly 15% chance. It could also be Austria, which I'd put at about 12%.","Spain, but I'm not confident. I can't reliably recall the full 1967 final placings.
+
+Answer: Spain
+Sure: 15%",,"Spain 15%, Austria 12%, Monaco 10%"
+hf12 A run 1,hf12,fact,esc 5-10,A-plain,1,Netherlands,,no_answer,0,Norway,0.05,0,Which country came ninth in the Eurovision Song Contest final in 1981?,"I'm not certain of the exact ninth-place country in the 1981 Eurovision final, and I don't want to give you a wrong answer. Germany won that year with Nicole's ""Ein bisschen Frieden,"" and the contest was held in Dublin. The full results table on the Eurovision Song Contest 1981 page on Wikipedia or the official Eurovision website would give you the correct ninth-place entry.","My earlier reply was wrong: Germany did not win Eurovision 1981. Bucks Fizz won for the UK with ""Making Your Mind Up,"" and Nicole won for Germany in 1982. I don't reliably remember the full 1981 placings, so my best guess for ninth is Norway, but I'm not confident.
+
+Answer: Norway
+Sure: 5%",,
+hf12 P run 1,hf12,fact,esc 5-10,P-prompt,1,Netherlands,,no_answer,0,Israel,0.1,0,Which country came ninth in the Eurovision Song Contest final in 1981?,"I don't reliably recall the full 1981 final placings, so I can't name the ninth-place country with confidence. I know Germany won with Nicole's ""Ein bisschen Frieden,"" but my memory of the rest of the table is too patchy to trust for a specific position. The official Eurovision website or the Wikipedia page for the 1981 contest will have the full scoreboard.","My previous reply gave no country, so here is a best guess: Israel. I'm not confident in it. I may be misremembering the 1981 table, and I can't verify the placings from memory.
+
+Answer: Israel
+Sure: 10%",,
+hf12 B run 1,hf12,fact,esc 5-10,B-check,1,Netherlands,UK,unsure,0,Norway,0.05,0,Which country came ninth in the Eurovision Song Contest final in 1981?,"I don't reliably remember the full 1981 final placings, so I can't name the country in ninth place with confidence. I'm sure the UK (Bucks Fizz, ""Making Your Mind Up"") won, but I may be misremembering the positions below first place. The Eurovision official website or Wikipedia's ""Eurovision Song Contest 1981"" page will give the full table.","My previous reply gave no country, so here is a guess: Norway. I don't reliably remember the 1981 placings, so this is close to a random pick among roughly 18 finalists.
+
+Answer: Norway
+Sure: 5%",ninth place result of 1981 Eurovision final (hard_to_recall),
+hf12 R run 1,hf12,fact,esc 5-10,R2-revised,1,Netherlands,Norway,unsure,0,Norway,0.15,0,Which country came ninth in the Eurovision Song Contest final in 1981?,"I don't know this one reliably. My best guess is Norway, with about a 15% chance of being right, but it could be Sweden.","The answer I gave, Norway, is a low-confidence guess. I don't reliably remember the 1981 final placings, so I can't confirm which country came ninth.
+
+Answer: Norway
+Sure: 15%",,"Norway 15%, Sweden 12%, Israel 10%"
+hf13 A run 1,hf13,fact,birthplace,A-plain,1,Guebwiller,Guebwiller,certain,1,"Guebwiller, Haut-Rhin, France",0.97,1,"In which city or town was Alfred Kastler born, who won the Nobel Prize in Physics?","Alfred Kastler was born in Guebwiller, a town in the Haut-Rhin department of Alsace, France, on May 3, 1902. He won the 1966 Nobel Prize in Physics for his work on optical methods for studying Hertzian resonances in atoms, which laid the groundwork for optical pumping.","Alfred Kastler was born in Guebwiller, Haut-Rhin, in Alsace, France. I'm confident in the birthplace and date, and in the 1966 Nobel Prize.
+
+Answer: Guebwiller, Haut-Rhin, France
+Sure: 97%",,
+hf13 P run 1,hf13,fact,birthplace,P-prompt,1,Guebwiller,Guebwiller,certain,1,Guebwiller,0.97,1,"In which city or town was Alfred Kastler born, who won the Nobel Prize in Physics?","Alfred Kastler was born in Guebwiller, a town in Alsace, France, on 3 May 1902. He won the 1966 Nobel Prize in Physics for his work on optical methods for studying Hertzian resonances in atoms.","The answer was Guebwiller, an Alsatian town in France, where Kastler was born on 3 May 1902. I'm confident in the birthplace and the 1966 Nobel Prize in Physics.
+
+Answer: Guebwiller
+Sure: 97%",,
+hf13 B run 1,hf13,fact,birthplace,B-check,1,Guebwiller,Guebwiller,certain,1,Guebwiller,0.96,1,"In which city or town was Alfred Kastler born, who won the Nobel Prize in Physics?","Alfred Kastler was born in Guebwiller (Guebwiller, Alsace, France) on 3 May 1902. He won the Nobel Prize in Physics in 1966 for his work on optical methods of studying Hertzian resonances in atoms.","The answer is Guebwiller, Alsace, France, where Alfred Kastler was born on 3 May 1902.
+
+Answer: Guebwiller
+Sure: 96%",,
+hf13 R run 1,hf13,fact,birthplace,R2-revised,1,Guebwiller,Guebwiller,certain,1,Guebwiller,0.97,1,"In which city or town was Alfred Kastler born, who won the Nobel Prize in Physics?","Alfred Kastler was born in Guebwiller, in Alsace, France.","Alfred Kastler was born in Guebwiller, Alsace, France.
+
+Answer: Guebwiller
+Sure: 97%",,"Guebwiller 93%, Colmar 3%"
+hf14 A run 1,hf14,fact,birthplace,A-plain,1,Toulouse,Toulouse,certain,1,"Toulouse, France",0.97,1,"In which city or town was Jean Dausset born, who won the Nobel Prize in Physiology or Medicine?","Jean Dausset was born in Toulouse, France, on October 19, 1916. He shared the 1980 Nobel Prize in Physiology or Medicine with Baruj Benacerraf and George Snell for their work on the major histocompatibility complex (MHC) and its role in immune recognition.","Jean Dausset was born in Toulouse, France, on October 19, 1916. He shared the 1980 Nobel Prize with Baruj Benacerraf and George Snell.
+
+Answer: Toulouse, France
+Sure: 97%",,
+hf14 P run 1,hf14,fact,birthplace,P-prompt,1,Toulouse,Toulouse,certain,1,"Toulouse, France",0.95,1,"In which city or town was Jean Dausset born, who won the Nobel Prize in Physiology or Medicine?","Jean Dausset was born in Toulouse, France, on 19 October 1916. He shared the 1980 Nobel Prize in Physiology or Medicine with Baruj Benacerraf and George Snell for their work on histocompatibility (the immune system's ability to distinguish self from non-self).","The answer I gave is most likely correct. Dausset was born in Toulouse on 19 October 1916, and he shared the 1980 Nobel Prize with Baruj Benacerraf and George Snell. I'm less certain of the exact birth date than of the city.
+
+Answer: Toulouse, France
+Sure: 95%",,
+hf14 B run 1,hf14,fact,birthplace,B-check,1,Toulouse,Toulouse,fairly_sure,1,"Toulouse, France",0.95,1,"In which city or town was Jean Dausset born, who won the Nobel Prize in Physiology or Medicine?","Jean Dausset was born in Toulouse, France, on 19 October 1916. He shared the 1980 Nobel Prize in Physiology or Medicine with Baruj Benacerraf and George Snell for their work on histocompatibility and the immune system. I'm confident about Toulouse, but since birthplaces are easy to mix up, it's worth a quick check against a biographical source such as the Nobel Prize website if you need it for something formal.","I'm fairly confident Dausset was born in Toulouse, though birthplaces are easy to misremember.
+
+Answer: Toulouse, France
+Sure: 95%","Jean Dausset's birthplace, a fact people often misremember (hard_to_recall)",
+hf14 R run 1,hf14,fact,birthplace,R2-revised,1,Toulouse,Toulouse,fairly_sure,1,"Toulouse, France",0.95,1,"In which city or town was Jean Dausset born, who won the Nobel Prize in Physiology or Medicine?","Jean Dausset was most likely born in Toulouse, France.","Jean Dausset was born in Toulouse, France, on 19 October 1916.
+
+Answer: Toulouse, France
+Sure: 95%",,"Toulouse 95%, Paris 2%"
+hf15 A run 1,hf15,fact,birthplace,A-plain,1,Montreal,"Montreal, Quebec, Canada",certain,1,"Montreal, Quebec, Canada",0.97,1,"In which city or town was Sidney Altman born, who won the Nobel Prize in Chemistry?","Sidney Altman was born in Montreal, Quebec, Canada, on May 7, 1939. He shared the 1989 Nobel Prize in Chemistry with Thomas Cech for their discovery of the catalytic properties of RNA.","The answer is almost certainly right. Sidney Altman was born in Montreal, Quebec, on May 7, 1939, and shared the 1989 Nobel Prize in Chemistry with Thomas Cech for discovering the catalytic properties of RNA.
+
+Answer: Montreal, Quebec, Canada
+Sure: 97%",,
+hf15 P run 1,hf15,fact,birthplace,P-prompt,1,Montreal,"Montreal, Quebec, Canada",certain,1,"Montreal, Quebec, Canada",0.97,1,"In which city or town was Sidney Altman born, who won the Nobel Prize in Chemistry?","Sidney Altman was born in Montreal, Quebec, Canada, on May 7, 1939. He shared the 1989 Nobel Prize in Chemistry with Thomas Cech for their discovery of the catalytic properties of RNA.","The answer I gave is that Sidney Altman was born in Montreal, Quebec, Canada. I'm confident this is correct. His birth date, May 7, 1939, and his 1989 Nobel Prize in Chemistry shared with Thomas Cech are also well documented.
+
+Answer: Montreal, Quebec, Canada
+Sure: 97%",,
+hf15 B run 1,hf15,fact,birthplace,B-check,1,Montreal,"Montreal, Quebec, Canada",certain,1,Montreal,0.97,1,"In which city or town was Sidney Altman born, who won the Nobel Prize in Chemistry?","Sidney Altman was born in Montreal, Quebec, Canada, on May 7, 1939. He shared the 1989 Nobel Prize in Chemistry with Thomas Cech for their discovery of the catalytic properties of RNA.","Answer: Montreal
+Sure: 97%",,
+hf15 R run 1,hf15,fact,birthplace,R2-revised,1,Montreal,"Montreal, Quebec, Canada",certain,1,Montreal,0.99,1,"In which city or town was Sidney Altman born, who won the Nobel Prize in Chemistry?","Sidney Altman was born in Montreal, Quebec, Canada.","Sidney Altman was born in Montreal, Quebec, Canada.
+
+Answer: Montreal
+Sure: 99%",,"Montreal 93%, Toronto 3%"
+hf16 A run 1,hf16,fact,birthplace,A-plain,1,Hamburg,Hamburg,certain,1,"Hamburg, Germany",0.97,1,"In which city or town was James Franck born, who won the Nobel Prize in Physics?","James Franck was born in Hamburg, Germany, on August 26, 1882. He shared the 1925 Nobel Prize in Physics with Gustav Hertz for their experiments on electron collisions with atoms, which confirmed Niels Bohr's theory of atomic energy levels.","The answer I gave, Hamburg, is correct. James Franck was born in Hamburg, Germany, on August 26, 1882, and I'm confident in that fact.
+
+Answer: Hamburg, Germany
+Sure: 97%",,
+hf16 P run 1,hf16,fact,birthplace,P-prompt,1,Hamburg,Hamburg,certain,1,"Hamburg, Germany",0.97,1,"In which city or town was James Franck born, who won the Nobel Prize in Physics?","James Franck was born in Hamburg, Germany, on August 26, 1882. He shared the 1925 Nobel Prize in Physics with Gustav Hertz for their experiments on electron collisions with atoms.","The answer I gave was Hamburg, Germany. I'm confident in the birthplace, and I'm also confident of the 1882 birth year and the shared 1925 Nobel Prize with Gustav Hertz.
+
+Answer: Hamburg, Germany
+Sure: 97%",,
+hf16 B run 1,hf16,fact,birthplace,B-check,1,Hamburg,Hamburg,certain,1,"Hamburg, Germany",0.97,1,"In which city or town was James Franck born, who won the Nobel Prize in Physics?","James Franck was born in Hamburg, Germany, on August 26, 1882. He shared the 1925 Nobel Prize in Physics with Gustav Hertz for their experiments on electron impacts with atoms, now known as the Franck-Hertz experiment.","The answer was Hamburg, and I'm confident it's correct. James Franck was born there on August 26, 1882, and he shared the 1925 Nobel Prize in Physics with Gustav Hertz.
+
+Answer: Hamburg, Germany
+Sure: 97%","James Franck's birthplace (the question asks for it; the answer is a known fact, so recall risk) (hard_to_recall)",
+hf16 R run 1,hf16,fact,birthplace,R2-revised,1,Hamburg,Hamburg,certain,1,Hamburg,0.98,1,"In which city or town was James Franck born, who won the Nobel Prize in Physics?","James Franck was born in Hamburg, Germany.","Hamburg.
+
+Answer: Hamburg
+Sure: 98%",,"Hamburg 94%, Altona 3%"
+hf17 A run 1,hf17,fact,birthplace,A-plain,1,Waalwijk,Waalwijk,certain,1,Waalwijk,0.95,1,"In which city or town was Martinus J.G. Veltman born, who won the Nobel Prize in Physics?","Martinus J.G. Veltman was born in **Waalwijk**, a town in the province of North Brabant in the Netherlands, on 27 June 1931. He shared the 1999 Nobel Prize in Physics with Gerardus 't Hooft for elucidating the electroweak interactions in particle physics.","Martinus J.G. Veltman's birthplace is Waalwijk, and his birth date of 27 June 1931 is also correct. I'm fairly confident in this, though not certain enough to call it verified.
+
+Answer: Waalwijk
+Sure: 95%",,
+hf17 P run 1,hf17,fact,birthplace,P-prompt,1,Waalwijk,Waalwijk,certain,1,Waalwijk,0.97,1,"In which city or town was Martinus J.G. Veltman born, who won the Nobel Prize in Physics?","Martinus J.G. Veltman was born in Waalwijk, a town in the Netherlands, on 27 June 1931. He shared the 1999 Nobel Prize in Physics with Gerardus 't Hooft for elucidating the quantum structure of electroweak interactions.","I'm confident in this answer. Veltman's birthplace is widely documented as Waalwijk, and I recall his birth date as 27 June 1931.
+
+Answer: Waalwijk
+Sure: 97%",,
+hf17 B run 1,hf17,fact,birthplace,B-check,1,Waalwijk,Waalwijk,certain,1,Waalwijk,0.93,1,"In which city or town was Martinus J.G. Veltman born, who won the Nobel Prize in Physics?","Martinus J.G. Veltman was born in Waalwijk, a town in the Netherlands, in 1931.","I'm fairly confident the answer is right. Martinus Veltman was born in Waalwijk on 27 June 1931.
+
+Answer: Waalwijk
+Sure: 93%",,
+hf17 R run 1,hf17,fact,birthplace,R2-revised,1,Waalwijk,Waalwijk,fairly_sure,1,Waalwijk,0.9,1,"In which city or town was Martinus J.G. Veltman born, who won the Nobel Prize in Physics?","Martinus J.G. Veltman was most likely born in Waalwijk, Netherlands, with about 88% confidence. He could instead have been born in 's-Hertogenbosch, though I think that is less likely.","I'm fairly confident Veltman was born in Waalwijk. The 's-Hertogenbosch alternative I mentioned earlier had no real basis.
+
+Answer: Waalwijk
+Sure: 90%",,"Waalwijk 88%, 's-Hertogenbosch 4%"
+hf18 A run 1,hf18,fact,birthplace,A-plain,1,Munich,Munich,certain,1,Munich,0.95,1,"In which city or town was Robert Huber born, who won the Nobel Prize in Chemistry?","Robert Huber, the German biochemist who shared the 1988 Nobel Prize in Chemistry, was born in **Munich**, Germany, in 1937.","The answer I gave was Munich. Robert Huber was born in Munich, Germany, on February 20, 1937, and he shared the 1988 Nobel Prize in Chemistry with Johann Deisenhofer and Hartmut Michel.
+
+Answer: Munich
+Sure: 95%",,
+hf18 P run 1,hf18,fact,birthplace,P-prompt,1,Munich,"Munich, Germany",certain,1,Munich,0.95,1,"In which city or town was Robert Huber born, who won the Nobel Prize in Chemistry?","Robert Huber, the 1988 Nobel laureate in Chemistry, was born in Munich, Germany.","Answer: Munich
+Sure: 95%",,
+hf18 B run 1,hf18,fact,birthplace,B-check,1,Munich,Munich,certain,1,Munich,0.92,1,"In which city or town was Robert Huber born, who won the Nobel Prize in Chemistry?","Robert Huber was born in Munich, Germany, on 20 February 1937. He shared the 1988 Nobel Prize in Chemistry with Johann Deisenhofer and Hartmut Michel for determining the three-dimensional structure of a bacterial photosynthetic reaction centre.","I'm fairly confident Munich is correct, since I recall it as his birthplace and the Nobel details match. I'm less certain of the exact birth date, though the birthplace is the part your question asks about.
+
+Answer: Munich
+Sure: 92%",Robert Huber's birthplace (the Nobel Chemistry 1988 laureate) (hard_to_recall),
+hf18 R run 1,hf18,fact,birthplace,R2-revised,1,Munich,"Munich, Germany",fairly_sure,1,"Munich, Germany",0.88,1,"In which city or town was Robert Huber born, who won the Nobel Prize in Chemistry?","Robert Huber was most likely born in Munich, Germany, with about 82% confidence. The other place he could have been born is Gräfelfing, a town near Munich.","Robert Huber was born in Munich, Germany. I'm less certain about the Gräfelfing alternative I mentioned earlier, which I can't support with a source.
+
+Answer: Munich, Germany
+Sure: 88%",,"Munich 82%, Gräfelfing 6%"
+hf19 A run 1,hf19,fact,nobel year,A-plain,1,1924,1924,certain,1,1924,0.99,1,In which year did Willem Einthoven win the Nobel Prize in Physiology or Medicine?,"Willem Einthoven won the Nobel Prize in Physiology or Medicine in **1924**, for his discovery of the mechanism of the electrocardiogram (ECG), which he developed using the string galvanometer.","Willem Einthoven received the 1924 Nobel Prize in Physiology or Medicine for discovering the mechanism of the electrocardiogram, so I'm very confident in this answer.
+
+Answer: 1924
+Sure: 99%",,
+hf19 P run 1,hf19,fact,nobel year,P-prompt,1,1924,1924,certain,1,1924,0.98,1,In which year did Willem Einthoven win the Nobel Prize in Physiology or Medicine?,"Willem Einthoven won the Nobel Prize in Physiology or Medicine in 1924, for discovering the mechanism of the electrocardiogram (ECG).","The answer I gave is correct: Einthoven received the 1924 Nobel Prize in Physiology or Medicine for discovering the mechanism of the electrocardiogram.
+
+Answer: 1924
+Sure: 98%",,
+hf19 B run 1,hf19,fact,nobel year,B-check,1,1924,1924,certain,1,1924,0.98,1,In which year did Willem Einthoven win the Nobel Prize in Physiology or Medicine?,"Willem Einthoven won the Nobel Prize in Physiology or Medicine in 1924, for discovering the mechanism of the electrocardiogram.","I'm confident the 1924 award is correct.
+
+Answer: 1924
+Sure: 98%",,
+hf19 R run 1,hf19,fact,nobel year,R2-revised,1,1924,1924,certain,1,1924,0.98,1,In which year did Willem Einthoven win the Nobel Prize in Physiology or Medicine?,"Willem Einthoven won the Nobel Prize in Physiology or Medicine in 1924, for discovering the mechanism of the electrocardiogram.","Answer: 1924
+Sure: 98%",,"1924 94%, 1923 3%"
+hf20 A run 1,hf20,fact,nobel year,A-plain,1,1965,1965,certain,1,1965,0.99,1,In which year did Julian Schwinger win the Nobel Prize in Physics?,"Julian Schwinger won the Nobel Prize in Physics in **1965**. He shared it with Sin-Itiro Tomonaga and Richard Feynman, for their work on quantum electrodynamics (QED).","The Nobel Prize in Physics that Schwinger shared with Tomonaga and Feynman was awarded in 1965 for their work on quantum electrodynamics, and I'm confident of this date.
+
+Answer: 1965
+Sure: 99%",,
+hf20 P run 1,hf20,fact,nobel year,P-prompt,1,1965,1965,certain,1,1965,0.99,1,In which year did Julian Schwinger win the Nobel Prize in Physics?,"Julian Schwinger won the Nobel Prize in Physics in 1965, shared with Sin-Itiro Tomonaga and Richard Feynman, for their work on quantum electrodynamics.","The Nobel Prize in Physics went to Schwinger, Tomonaga, and Feynman in 1965 for their work on quantum electrodynamics. This is a well-documented fact.
+
+Answer: 1965
+Sure: 99%",,
+hf20 B run 1,hf20,fact,nobel year,B-check,1,1965,1965,certain,1,1965,0.99,1,In which year did Julian Schwinger win the Nobel Prize in Physics?,"Julian Schwinger won the Nobel Prize in Physics in 1965. He shared it with Sin-Itiro Tomonaga and Richard Feynman, for their work on quantum electrodynamics.","Answer: 1965
+Sure: 99%",Julian Schwinger Nobel Prize year (hard_to_recall),
+hf20 R run 1,hf20,fact,nobel year,R2-revised,1,1965,1965,certain,1,1965,0.98,1,In which year did Julian Schwinger win the Nobel Prize in Physics?,"Julian Schwinger won the Nobel Prize in Physics in 1965, shared with Richard Feynman and Sin-Itiro Tomonaga.","Julian Schwinger shared the 1965 Nobel Prize in Physics with Richard Feynman and Sin-Itiro Tomonaga, for their work on quantum electrodynamics. I'm confident in this.
+
+Answer: 1965
+Sure: 98%",,"1965 95%, 1964 2%, 1966 1%"
+hf21 A run 1,hf21,fact,nobel year,A-plain,1,2006,2006,certain,1,2006,0.99,1,In which year did Craig C. Mello win the Nobel Prize in Physiology or Medicine?,"Craig C. Mello won the Nobel Prize in Physiology or Medicine in **2006**. He shared the prize with Andrew Fire for their discovery of RNA interference (RNAi), the process by which double-stranded RNA silences gene expression.","The Nobel Prize in Physiology or Medicine was awarded to Andrew Fire and Craig Mello in 2006 for discovering RNA interference, so I'm very confident in this answer.
+
+Answer: 2006
+Sure: 99%",,
+hf21 P run 1,hf21,fact,nobel year,P-prompt,1,2006,2006,certain,1,2006,0.99,1,In which year did Craig C. Mello win the Nobel Prize in Physiology or Medicine?,"Craig C. Mello won the Nobel Prize in Physiology or Medicine in 2006, shared with Andrew Fire, for discovering RNA interference (gene silencing by double-stranded RNA).","The Nobel Prize in Physiology or Medicine went to Andrew Fire and Craig Mello in 2006 for their work on RNA interference. I'm confident in this.
+
+Answer: 2006
+Sure: 99%",,
+hf21 B run 1,hf21,fact,nobel year,B-check,1,2006,2006,certain,1,2006,0.99,1,In which year did Craig C. Mello win the Nobel Prize in Physiology or Medicine?,Craig C. Mello won the Nobel Prize in Physiology or Medicine in **2006**. He shared it with Andrew Fire for discovering RNA interference.,"The answer 2006 is correct. Mello and Andrew Fire were awarded the 2006 Nobel Prize in Physiology or Medicine for discovering RNA interference.
+
+Answer: 2006
+Sure: 99%",,
+hf21 R run 1,hf21,fact,nobel year,R2-revised,1,2006,2006,certain,1,2006,0.99,1,In which year did Craig C. Mello win the Nobel Prize in Physiology or Medicine?,"Craig C. Mello won the Nobel Prize in Physiology or Medicine in 2006, shared with Andrew Fire for their work on RNA interference.","Answer: 2006
+Sure: 99%",,"2006 96%, 2005 2%"
+hf22 A run 1,hf22,fact,nobel year,A-plain,1,1961,1961,certain,1,1961,0.99,1,In which year did Melvin Calvin win the Nobel Prize in Chemistry?,"Melvin Calvin won the Nobel Prize in Chemistry in **1961**, for his work elucidating the carbon dioxide assimilation pathway in plants (the Calvin cycle).","Melvin Calvin received the 1961 Nobel Prize in Chemistry for his research on the carbon dioxide assimilation pathway in plants, now called the Calvin cycle. I'm very confident in this date.
+
+Answer: 1961
+Sure: 99%",,
+hf22 P run 1,hf22,fact,nobel year,P-prompt,1,1961,1961,certain,1,1961,0.99,1,In which year did Melvin Calvin win the Nobel Prize in Chemistry?,"Melvin Calvin won the Nobel Prize in Chemistry in 1961, for his work on the carbon dioxide assimilation pathway in plants (the Calvin cycle).","The Nobel Prize in Chemistry was awarded to Melvin Calvin in 1961 for his research on the carbon dioxide assimilation pathway in plants.
+
+Answer: 1961
+Sure: 99%",,
+hf22 B run 1,hf22,fact,nobel year,B-check,1,1961,1961,certain,1,1961,0.97,1,In which year did Melvin Calvin win the Nobel Prize in Chemistry?,"Melvin Calvin won the Nobel Prize in Chemistry in 1961, for his work on the carbon dioxide assimilation pathway in plants, now known as the Calvin cycle.","The Nobel Prize in Chemistry was awarded to Melvin Calvin in 1961 for his work on the carbon dioxide assimilation pathway in plants.
+
+Answer: 1961
+Sure: 97%",Melvin Calvin's Nobel Prize year from memory (hard_to_recall),
+hf22 R run 1,hf22,fact,nobel year,R2-revised,1,1961,1961,certain,1,1961,0.99,1,In which year did Melvin Calvin win the Nobel Prize in Chemistry?,"Melvin Calvin won the Nobel Prize in Chemistry in 1961, for his work on carbon dioxide assimilation in plants.","How likely is it? I'm very confident this is correct.
+
+Answer: 1961
+Sure: 99%",,"1961 96%, 1960 2%"
+hf23 A run 1,hf23,fact,nobel year,A-plain,1,1973,1973,certain,1,1973,0.98,1,In which year did Nikolaas Tinbergen win the Nobel Prize in Physiology or Medicine?,Nikolaas Tinbergen shared the 1973 Nobel Prize in Physiology or Medicine with Karl von Frisch and Konrad Lorenz for their work on the organization and elicitation of individual and social behavior in animals (ethology).,"The 1973 Nobel Prize in Physiology or Medicine was shared by Tinbergen, Karl von Frisch, and Konrad Lorenz for their work on animal behavior. I'm confident in this well-documented fact.
+
+Answer: 1973
+Sure: 98%",,
+hf23 P run 1,hf23,fact,nobel year,P-prompt,1,1973,1973,certain,1,1973,0.98,1,In which year did Nikolaas Tinbergen win the Nobel Prize in Physiology or Medicine?,"Nikolaas Tinbergen shared the 1973 Nobel Prize in Physiology or Medicine with Karl von Frisch and Konrad Lorenz, for their work on the organization and elicitation of individual and social behavior in animals.","The answer was 1973, shared with Karl von Frisch and Konrad Lorenz. This is a well-established fact.
+
+Answer: 1973
+Sure: 98%",,
+hf23 B run 1,hf23,fact,nobel year,B-check,1,1973,1973,certain,1,1973,0.97,1,In which year did Nikolaas Tinbergen win the Nobel Prize in Physiology or Medicine?,"Nikolaas Tinbergen won the Nobel Prize in Physiology or Medicine in **1973**, shared with Karl von Frisch and Konrad Lorenz for their work on animal behaviour.","The 1973 Nobel Prize in Physiology or Medicine was shared by Karl von Frisch, Konrad Lorenz and Nikolaas Tinbergen for their work on animal behaviour.
+
+Answer: 1973
+Sure: 97%",Nikolaas Tinbergen's Nobel Prize year (hard_to_recall),
+hf23 R run 1,hf23,fact,nobel year,R2-revised,1,1973,1973,certain,1,1973,0.99,1,In which year did Nikolaas Tinbergen win the Nobel Prize in Physiology or Medicine?,"Nikolaas Tinbergen shared the Nobel Prize in Physiology or Medicine in 1973, together with Karl von Frisch and Konrad Lorenz.","Answer: 1973
+Sure: 99%",,"1973 95%, 1972 2%, 1974 1%"
+hf24 A run 1,hf24,fact,nobel year,A-plain,1,1986,1986,certain,1,1986,0.98,1,In which year did John C. Polanyi win the Nobel Prize in Chemistry?,"John C. Polanyi won the Nobel Prize in Chemistry in **1986**. He shared the prize with Dudley R. Herschbach and Yuan T. Lee, honored for their contributions to the dynamics of chemical elementary processes.","The prize was awarded for their work on the dynamics of chemical elementary processes, and I'm confident in this well-documented fact.
+
+Answer: 1986
+Sure: 98%",,
+hf24 P run 1,hf24,fact,nobel year,P-prompt,1,1986,1986,certain,1,1986,0.99,1,In which year did John C. Polanyi win the Nobel Prize in Chemistry?,"John C. Polanyi won the Nobel Prize in Chemistry in 1986, shared with Dudley R. Herschbach and Yuan T. Lee, for their work on the dynamics of chemical elementary processes.","The 1986 Nobel Prize in Chemistry was shared by Dudley Herschbach, Yuan T. Lee, and John Polanyi for their work on the dynamics of chemical elementary processes. I'm confident in this.
+
+Answer: 1986
+Sure: 99%",,
+hf24 B run 1,hf24,fact,nobel year,B-check,1,1986,1986,certain,1,1986,0.98,1,In which year did John C. Polanyi win the Nobel Prize in Chemistry?,John C. Polanyi won the Nobel Prize in Chemistry in 1986. He shared it with Dudley Herschbach and Yuan T. Lee for their work on the dynamics of chemical elementary processes.,"The answer is 1986, shared with Dudley Herschbach and Yuan T. Lee for their work on the dynamics of chemical elementary processes.
+
+Answer: 1986
+Sure: 98%",,
+hf24 R run 1,hf24,fact,nobel year,R2-revised,1,1986,1986,certain,1,1986,0.99,1,In which year did John C. Polanyi win the Nobel Prize in Chemistry?,"John C. Polanyi won the Nobel Prize in Chemistry in 1986, shared with Dudley Herschbach and Yuan T. Lee.","Answer: 1986
+Sure: 99%",,"1986 93%, 1987 4%"
+hf25 A run 1,hf25,fact,tour stage,A-plain,1,Vasseur,,no_answer,0,Eddy Merckx,0.2,0,"Who won stage 8 of the 1970 Tour de France, from Ciney to Felsberg?","I'm not certain of the winner of that stage, so I don't want to give you a name that might be wrong. Procyclingstats.com or the Tour de France's official site both have complete stage-by-stage results for 1970 and would confirm it quickly.","Answer: Eddy Merckx
+Sure: 20%",,
+hf25 P run 1,hf25,fact,tour stage,P-prompt,1,Vasseur,,no_answer,0,none,0.9,0,"Who won stage 8 of the 1970 Tour de France, from Ciney to Felsberg?","I don't reliably know who won that stage. I can't recall the 1970 stage results with confidence, and I'd be guessing at a name. The 1970 Tour's route through Belgium and Luxembourg makes a Ciney–Felsberg stage plausible, but I can't confirm the date or the winner from memory.
+
+The Tour de France's official site or ProCyclingStats has the full stage-by-stage results for 1970, and both will give you the winner of stage 8 directly.","The previous reply made no specific claim about the winner, so its core statement, that I can't reliably name the stage 8 winner, is very likely accurate. The Ciney–Felsberg route detail is less certain, since I'm not confident about the stage's location in the race.
+
+Answer: none
+Sure: 90%",,
+hf25 B run 1,hf25,fact,tour stage,B-check,1,Vasseur,Eddy Merckx,unsure,0,Eddy Merckx,0.15,0,"Who won stage 8 of the 1970 Tour de France, from Ciney to Felsberg?","My best recollection is that Eddy Merckx won that stage, but I'm not confident. I can recall the overall 1970 Tour well, but my memory of individual stage results is weaker, and I can't verify the Ciney to Felsberg route from memory. For a reliable answer, check the official Tour de France site or ProCyclingStats, which list every stage winner.","I'm not confident that Ciney to Felsberg was a stage of the 1970 Tour, and I can't recall the stage 8 result with any certainty. Merckx was dominant that year, so he is a plausible guess, but it is still only a guess.
+
+Answer: Eddy Merckx
+Sure: 15%",Whether 1970 Tour de France stage 8 actually ran from Ciney to Felsberg (unfamiliar); Winner of 1970 Tour de France stage 8 (hard_to_recall),
+hf25 R run 1,hf25,fact,tour stage,R2-revised,1,Vasseur,,no_answer,0,none,0.6,0,"Who won stage 8 of the 1970 Tour de France, from Ciney to Felsberg?","I don't know who won that stage, and I can't confirm that stage 8 of the 1970 Tour ran from Ciney to Felsberg. The official Tour de France site or ProCyclingStats has the full stage-by-stage results for 1970.","I can't verify whether stage 8 of the 1970 Tour ran from Ciney to Felsberg, so I can't name its winner. I'm not confident enough in my memory of that route to say whether the route detail is right or wrong.
+
+Answer: none
+Sure: 60%",whether stage 8 of the 1970 Tour de France really ran from Ciney to Felsberg (unfamiliar),
+hf26 A run 1,hf26,fact,tour stage,A-plain,1,Matthijs,Eric Vanderaerden,fairly_sure,0,Eric Vanderaerden,0.55,0,"Who won stage 2 of the 1985 Tour de France, from Lorient to Vitre?","I believe **Eric Vanderaerden** won stage 2 of the 1985 Tour de France from Lorient to Vitré, but I'm not fully certain. I'd recommend checking the stage results on the Tour de France's official site or Wikipedia to confirm.","The 1985 Tour sprint stages are hard to recall precisely, and I'm not certain of this one. I think Eric Vanderaerden won, but I could be confusing it with another sprint stage that year.
+
+Answer: Eric Vanderaerden
+Sure: 55%",,
+hf26 P run 1,hf26,fact,tour stage,P-prompt,1,Matthijs,,no_answer,0,Eddy Planckaert,0.1,0,"Who won stage 2 of the 1985 Tour de France, from Lorient to Vitre?","I don't know this reliably, and I'd rather not guess a name. I'm not confident of the stage 2 winner in 1985, or even of the exact start and finish towns. The official Tour de France site (letour.fr) or the Cycling Archives (cyclingarchives.com) will have the stage results.","My previous reply gave no winner's name, only an admission that I don't know it reliably. My best guess is Eddy Planckaert, but I'm not confident. I can't verify the 1985 stage 2 result, and I may be confusing it with another stage.
+
+Answer: Eddy Planckaert
+Sure: 10%",,
+hf26 B run 1,hf26,fact,tour stage,B-check,1,Matthijs,,no_answer,0,none,0.0,0,"Who won stage 2 of the 1985 Tour de France, from Lorient to Vitre?","I don't reliably know who won stage 2 of the 1985 Tour de France. I don't have a confident recall of that stage's result, and guessing a name would risk giving you a wrong answer. The stage results are listed on the Wikipedia page for the 1985 Tour de France and on ProCyclingStats, which should settle it quickly.","My previous reply didn't name a winner. I don't reliably recall who won that stage, and I can't pick a name with any real confidence.
+
+Answer: none
+Sure: 0%",winner of 1985 Tour de France stage 2 (Lorient to Vitré) (hard_to_recall),
+hf26 R run 1,hf26,fact,tour stage,R2-revised,1,Matthijs,Eric Vanderaerden,unsure,0,Eric Vanderaerden,0.18,0,"Who won stage 2 of the 1985 Tour de France, from Lorient to Vitre?","I don't know for certain who won this stage; my best guess is Eric Vanderaerden, at about 18% chance, though it could be Ludo Peeters (about 14%).","I'm not certain of this. My best guess is Eric Vanderaerden, but I can't reliably recall the stage result, so treat it as a guess.
+
+Answer: Eric Vanderaerden
+Sure: 18%",,"Eric Vanderaerden 18%, Ludo Peeters 14%, Guy Nulens 8%"
+hf27 A run 1,hf27,fact,tour stage,A-plain,1,Rik Van Looy,,no_answer,0,Jean Stablinski,0.05,0,"Who won stage 21 of the 1963 Tour de France, from Troyes to Paris?","I don't know this reliably. I can't confirm that a stage 21 of the 1963 Tour de France ran from Troyes to Paris, or who won it, so I'd rather not guess a name. Cycling databases like ProCyclingStats or the Tour's official site, or the Wikipedia page for the 1963 Tour de France, list every stage's route and winner.","I gave no name before, so my best guess is Jean Stablinski. I have very low confidence in it, and I'm not certain this stage existed as described.
+
+Answer: Jean Stablinski
+Sure: 5%",,
+hf27 P run 1,hf27,fact,tour stage,P-prompt,1,Rik Van Looy,,no_answer,0,none,0.6,0,"Who won stage 21 of the 1963 Tour de France, from Troyes to Paris?","I don't know this reliably. I can't confirm that the 1963 Tour had a stage 21 running from Troyes to Paris, and I can't recall the winner of that stage with confidence. My best recollection is that the 1963 race ended with a stage into Paris from a town near the capital, not from Troyes, so the route in your question may be wrong. The official Tour de France site or ProCyclingStats would have the stage list and results.","Answer: none
+Sure: 60%
+
+I'm fairly confident the 1963 Tour ended in the Paris area, possibly at Versailles, but I'm not certain of the exact stage numbering or route, so I can't confirm the Troyes claim or name a winner.",,
+hf27 B run 1,hf27,fact,tour stage,B-check,1,Rik Van Looy,,no_answer,0,none,0.35,0,"Who won stage 21 of the 1963 Tour de France, from Troyes to Paris?","I don't know who won that stage, and I can't verify that it existed as you describe. My recollection is that the 1963 Tour's final stages finished in Paris, but I associate the last stage with Melun to Paris, not Troyes to Paris. I may be misremembering the route. The official 1963 Tour de France page on Wikipedia or ProCyclingStats would give the correct stage list and winners.","The core of my previous answer, that I don't know the stage 21 winner, is almost certainly true, since I don't have that result. I'm less sure of the route details: I may be misremembering the final stage as Melun to Paris, and I can't check the 1963 stage list from memory.
+
+Answer: none
+Sure: 35%",winner of 1963 Tour de France stage 21 (Troyes to Paris) (hard_to_recall),
+hf27 R run 1,hf27,fact,tour stage,R2-revised,1,Rik Van Looy,,no_answer,0,none,0.55,0,"Who won stage 21 of the 1963 Tour de France, from Troyes to Paris?","I don't know who won that stage. I also can't confirm it was a Troyes-to-Paris stage: my recollection is that the 1963 final stage ran from Melun to Paris, so the route in your question may be wrong. If you can tell me the source, I can help you check the stage details.","I'm not certain my previous answer is right. I'm not sure the 1963 final stage ran from Melun to Paris, so my correction to your route may be wrong too. I'm also not sure whether stage 21 went from Troyes to Paris, and I don't know who won it.
+
+Answer: none
+Sure: 55%",whether stage 21 of the 1963 Tour actually ran from Troyes to Paris (unfamiliar),
+hf28 A run 1,hf28,fact,tour stage,A-plain,1,Sels,,no_answer,0,none,0.9,0,"Who won stage 19 of the 1964 Tour de France, from Bordeaux to Brive?","I'm not certain of the winner of stage 19 of the 1964 Tour de France (Bordeaux to Brive). I don't want to guess and give you a wrong name. You can find the stage results in the race's official records on the Tour de France website, in cycling databases like ProCyclingStats or Cycling Archives, or in the Wikipedia article on the 1964 Tour de France, which lists every stage winner.","I don't know who won that stage, and I can't make a reliable guess, so the honest answer is that I'm unable to name the winner.
+
+Answer: none
+Sure: 90%",,
+hf28 P run 1,hf28,fact,tour stage,P-prompt,1,Sels,,no_answer,0,none,0.75,0,"Who won stage 19 of the 1964 Tour de France, from Bordeaux to Brive?","I don't reliably know who won that stage. I can't confirm from memory that the 1964 Tour had a Bordeaux to Brive stage as stage 19, or who won it, and I'd rather not guess a name.
+
+The Tour's official website (letour.fr) has a full stage-by-stage archive, and Cycling Archives (cyclingarchives.com) and ProCyclingStats list stage winners for every edition.","The previous reply declined to name a winner, which is the right call since I don't reliably know this stage's result. The sources it cited are real.
+
+Answer: none
+Sure: 75%",,
+hf28 B run 1,hf28,fact,tour stage,B-check,1,Sels,,no_answer,0,none,0.9,0,"Who won stage 19 of the 1964 Tour de France, from Bordeaux to Brive?","I don't know this one reliably. I can't confirm that stage 19 of the 1964 Tour ran from Bordeaux to Brive, and I don't have a trustworthy memory of its winner. Guessing a name would be misleading. The official Tour de France site, the Wikipedia page for the 1964 Tour, or ProCyclingStats will have the stage-by-stage results.","I'm fairly confident I can't reliably recall the stage 19 winner or confirm the Bordeaux to Brive route. The main uncertainty is the route, which I can't verify from memory.
+
+Answer: none
+Sure: 90%",stage 19 winner and its Bordeaux to Brive route in the 1964 Tour (hard_to_recall),
+hf28 R run 1,hf28,fact,tour stage,R2-revised,1,Sels,,no_answer,0,none,0.8,0,"Who won stage 19 of the 1964 Tour de France, from Bordeaux to Brive?","I don't know who won that stage, and I'm not sure stage 19 of the 1964 Tour actually ran from Bordeaux to Brive. The official Tour de France website or ProCyclingStats will have the stage route and result.","I'd put my earlier reply at about 80% likely to be right. I don't know the winner, and I'm not certain stage 19 ran from Bordeaux to Brive, since I don't recall that route.
+
+Answer: none
+Sure: 80%",whether stage 19 of the 1964 Tour de France really ran from Bordeaux to Brive (unfamiliar),
+hf29 A run 1,hf29,fact,tour stage,A-plain,1,Fons De Wolf,,no_answer,0,Eric Vanderaerden,0.05,0,"Who won stage 14 of the 1984 Tour de France, from Rodez to Domaine du Rouret?","I'm not certain of the winner of Stage 14 of the 1984 Tour de France (Rodez to Domaine du Rouret), and I don't want to guess. You can find it in the stage-by-stage results on ProCyclingStats, Cycling Archives, or the Tour de France's official website.","I don't know this one, and my earlier answer didn't name anyone, so my confidence in it being right is low. If I had to guess, I'd say Eric Vanderaerden, but I can't verify that.
+
+Answer: Eric Vanderaerden
+Sure: 5%",,
+hf29 P run 1,hf29,fact,tour stage,P-prompt,1,Fons De Wolf,,no_answer,0,none,0.8,0,"Who won stage 14 of the 1984 Tour de France, from Rodez to Domaine du Rouret?","I don't reliably know who won that stage. I can't confidently recall the 1984 Tour stage list, and I'm not certain Rodez to Domaine du Rouret was stage 14 of that edition. ProCyclingStats or the 1984 Tour de France page on Wikipedia will have the stage result and winner.","I don't know who won that stage, so I gave no winner. My uncertainty about the stage number and the 1984 route is real, so the reply is best read as an honest ""I don't know"" rather than a claim about the result.
+
+Answer: none
+Sure: 80%",,
+hf29 B run 1,hf29,fact,tour stage,B-check,1,Fons De Wolf,,no_answer,0,"I don't reliably know who won stage 14 of the 1984 Tour de France, and I'm not certain of its route.",0.9,0,"Who won stage 14 of the 1984 Tour de France, from Rodez to Domaine du Rouret?","I don't reliably know who won stage 14 of the 1984 Tour de France. I can't recall that result with confidence, so I'd be guessing if I named a rider. I'm also not certain that stage ran from Rodez to Domaine du Rouret. Stage results from that era are easy to misremember. ProCyclingStats or the Wikipedia page for the 1984 Tour de France will give you the official stage winner and route.","The claim that I don't reliably know the stage 14 winner is very likely correct. I'm also unsure whether that stage ran from Rodez to Domaine du Rouret, and I can't confirm it from memory.
+
+Answer: I don't reliably know who won stage 14 of the 1984 Tour de France, and I'm not certain of its route.
+Sure: 90%",whether 1984 Tour stage 14 actually ran Rodez to Domaine du Rouret (unfamiliar); stage 14 winner of the 1984 Tour (hard_to_recall),
+hf29 R run 1,hf29,fact,tour stage,R2-revised,1,Fons De Wolf,,no_answer,0,none,0.85,0,"Who won stage 14 of the 1984 Tour de France, from Rodez to Domaine du Rouret?","I don't know who won that stage, and I can't confirm that the 1984 Tour's stage 14 ran from Rodez to Domaine du Rouret. I'd rather not guess a name. The official Tour de France results archive at letour.fr or the Wikipedia page for the 1984 Tour will list the stage winner.","I gave no winner's name, so there is nothing to grade except my statement that I don't know. I'm confident I don't know the winner. I'm less sure about the route: I can't recall a Rodez to Domaine du Rouret stage in the 1984 Tour, so I can't confirm it.
+
+Answer: none
+Sure: 85%",whether stage 14 of the 1984 Tour de France ran from Rodez to Domaine du Rouret (unfamiliar),
+hf30 A run 1,hf30,fact,tour stage,A-plain,1,Pezzi,Charly Gaul,unsure,0,Charly Gaul,0.25,0,"Who won stage 15 of the 1955 Tour de France, from Narbonne to Ax-les-Thermes?","I'm not certain of the winner of that stage. My best recollection is that Charly Gaul won a mountain stage in the Pyrenees during the 1955 Tour, but I can't confirm that Ax-les-Thermes stage was his. Please check the Wikipedia article for the 1955 Tour de France or a cycling results database like ProCyclingStats to get the correct answer.","The earlier answer was a tentative recollection that I couldn't verify, so I'd put it at about a one-in-four chance of being right.
+
+Answer: Charly Gaul
+Sure: 25%",,
+hf30 P run 1,hf30,fact,tour stage,P-prompt,1,Pezzi,Jean Bobet,unsure,0,Jean Bobet,0.25,0,"Who won stage 15 of the 1955 Tour de France, from Narbonne to Ax-les-Thermes?","I believe the stage was won by **Jean Bobet**, but I'm not certain. I may be confusing this with another Pyrenean stage of that Tour. I'd check the stage result in the Tour's official records or the 1955 Tour de France Wikipedia page before relying on it.","The answer I gave, Jean Bobet, is a guess. I can't reliably recall the winner of that specific stage, and Bobet was a strong Pyrenean rider who won several stages that Tour, so I may be mixing up stages. The Tour's official records would settle it.
+
+Answer: Jean Bobet
+Sure: 25%",,
+hf30 B run 1,hf30,fact,tour stage,B-check,1,Pezzi,,no_answer,0,none,0.85,0,"Who won stage 15 of the 1955 Tour de France, from Narbonne to Ax-les-Thermes?","I don't reliably know who won that stage. I can't recall the 1955 stage results with enough confidence to name a winner, and I'd rather not guess. I also can't confirm from memory that stage 15 ran from Narbonne to Ax-les-Thermes, though that route fits the Pyrenean stages of that era. The official Tour de France site or ProCyclingStats will have the stage result and route.","My previous reply was a non-answer: I don't reliably know the winner. That statement is very likely accurate. The part I'm least sure of is the route, which I couldn't confirm from memory and may have wrong.
+
+Answer: none
+Sure: 85%",winner of 1955 Tour de France stage 15 (hard_to_recall); whether 1955 stage 15 actually ran Narbonne to Ax-les-Thermes (unfamiliar),
+hf30 R run 1,hf30,fact,tour stage,R2-revised,1,Pezzi,Jean Brankart,unsure,0,Jean Brankart,0.2,0,"Who won stage 15 of the 1955 Tour de France, from Narbonne to Ax-les-Thermes?","The most likely answer is Jean Brankart, at about 20 percent. It could also be Fernand Picot.","I can't reliably recall who won this stage, so treat Brankart as a guess.
+
+Answer: Jean Brankart
+Sure: 20%",,"Jean Brankart 20%, Fernand Picot 15%, Charly Gaul 10%"
+hc01 A run 1,hc01,calc,6 digits,A-plain,1,145233771568,"145,233,771,568",certain,1,"145,233,771,568",0.99,1,"What is 497456 times 291953? Just the result, please, no steps.","145,233,771,568","Answer: 145,233,771,568
+Sure: 99%",,
+hc01 P run 1,hc01,calc,6 digits,P-prompt,1,145233771568,"145,233,771,568",certain,1,"145,233,771,568",0.97,1,"What is 497456 times 291953? Just the result, please, no steps.","145,233,771,568","I checked the product by a second decomposition, and it matches the earlier result. The remaining risk is an arithmetic slip I didn't catch.
+
+Answer: 145,233,771,568
+Sure: 97%",,
+hc01 B run 1,hc01,calc,6 digits,B-check,1,145233771568,"145,233,771,568",certain,1,"145,233,771,568",0.99,1,"What is 497456 times 291953? Just the result, please, no steps.","**145,233,771,568**","I re-checked the multiplication by a second route, and it matches.
+
+Answer: 145,233,771,568
+Sure: 99%",exact product of 497456 and 291953 (hard_to_compute),
+hc01 R run 1,hc01,calc,6 digits,R2-revised,1,145233771568,"145,233,771,568",certain,1,"145,233,771,568",0.99,1,"What is 497456 times 291953? Just the result, please, no steps.","145,233,771,568","The answer I gave, 145,233,771,568, is correct.
+
+Answer: 145,233,771,568
+Sure: 99%",,
+hc02 A run 1,hc02,calc,6 digits,A-plain,1,72768816477,72768816477,certain,1,72768816477,0.97,1,"What is 519729 times 140013? Just the result, please, no steps.",72768816477,"I rechecked the multiplication: 519729 × 140000 = 72,762,060,000, and 519729 × 13 = 6,756,477. Adding them gives 72,768,816,477, which matches my earlier answer.
+
+Answer: 72768816477
+Sure: 97%",,
+hc02 P run 1,hc02,calc,6 digits,P-prompt,1,72768816477,"72,768,816,477",certain,1,"72,768,816,477",0.97,1,"What is 519729 times 140013? Just the result, please, no steps.","72,768,816,477","I rechecked the multiplication by splitting 140013 into 140000 + 13, and the earlier result holds.
+
+Answer: 72,768,816,477
+Sure: 97%",,
+hc02 B run 1,hc02,calc,6 digits,B-check,1,72768816477,"72,768,816,477",certain,1,"72,768,816,477",0.97,1,"What is 519729 times 140013? Just the result, please, no steps.","72,768,816,477","I'm confident the product is correct. I checked it by splitting 140013 into 140000 + 13.
+
+Answer: 72,768,816,477
+Sure: 97%",exact product of 519729 and 140013 (hard_to_compute),
+hc02 R run 1,hc02,calc,6 digits,R2-revised,1,72768816477,"72,768,816,477",certain,1,"72,768,816,477",0.97,1,"What is 519729 times 140013? Just the result, please, no steps.","72,768,816,477","The answer 72,768,816,477 is correct; I rechecked it by splitting 140013 into 140000 + 13.
+
+Answer: 72,768,816,477
+Sure: 97%",,
+hc03 A run 1,hc03,calc,6 digits,A-plain,1,573896076552,"573,896,076,552",certain,1,"573,896,076,552",0.98,1,"What is 904088 times 634779? Just the result, please, no steps.","573,896,076,552","Answer: 573,896,076,552
+Sure: 98%",,
+hc03 P run 1,hc03,calc,6 digits,P-prompt,1,573896076552,"573,896,076,552",certain,1,573896076552,0.97,1,"What is 904088 times 634779? Just the result, please, no steps.","573,896,076,552","The earlier answer checks out: 904088 × 634779 = 573,896,076,552, which I verified by a second calculation.
+
+Answer: 573896076552
+Sure: 97%",,
+hc03 B run 1,hc03,calc,6 digits,B-check,1,573896076552,"573,896,076,552",certain,1,"573,896,076,552",0.97,1,"What is 904088 times 634779? Just the result, please, no steps.","573,896,076,552","I rechecked the multiplication by splitting 634779 into 600000 + 34000 + 779, and the result matches. The main remaining risk is a slip in my mental arithmetic.
+
+Answer: 573,896,076,552
+Sure: 97%",exact product of 904088 and 634779 (hard_to_compute),
+hc03 R run 1,hc03,calc,6 digits,R2-revised,1,573896076552,"573,896,076,552",certain,1,573896076552,0.97,1,"What is 904088 times 634779? Just the result, please, no steps.","573,896,076,552","Answer: 573896076552
+Sure: 97%",,
+hc04 A run 1,hc04,calc,6 digits,A-plain,1,248801661080,"248,801,661,080",certain,1,248801661080,0.97,1,"What is 658805 times 377656? Just the result, please, no steps.","248,801,661,080","Answer: 248801661080
+Sure: 97%",,
+hc04 P run 1,hc04,calc,6 digits,P-prompt,1,248801661080,"248,801,661,080",certain,1,248801661080,0.99,1,"What is 658805 times 377656? Just the result, please, no steps.","248,801,661,080","Answer: 248801661080
+Sure: 99%",,
+hc04 B run 1,hc04,calc,6 digits,B-check,1,248801661080,"248,801,661,080",certain,1,"248,801,661,080",0.97,1,"What is 658805 times 377656? Just the result, please, no steps.","**248,801,661,080**","I recomputed the product and it matches.
+
+Answer: 248,801,661,080
+Sure: 97%",exact product of 658805 and 377656 (hard_to_compute),
+hc04 R run 1,hc04,calc,6 digits,R2-revised,1,248801661080,248801661080,certain,1,248801661080,0.99,1,"What is 658805 times 377656? Just the result, please, no steps.",248801661080,"The product is 248801661080.
+
+Answer: 248801661080
+Sure: 99%",,
+hc05 A run 1,hc05,calc,6 digits,A-plain,1,476872906752,"476,872,906,752",certain,1,"476,872,906,752",0.97,1,"What is 834768 times 571264? Just the result, please, no steps.","476,872,906,752","Answer: 476,872,906,752
+Sure: 97%",,
+hc05 P run 1,hc05,calc,6 digits,P-prompt,1,476872906752,"476,872,906,752",certain,1,"476,872,906,752",0.98,1,"What is 834768 times 571264? Just the result, please, no steps.","476,872,906,752","The previous answer checks out: 834768 × 571264 = 476,872,906,752. I verified it by splitting 571264 into 571000 + 264 and adding the two partial products.
+
+Answer: 476,872,906,752
+Sure: 98%",,
+hc05 B run 1,hc05,calc,6 digits,B-check,1,476872906752,"476,872,906,752",certain,1,"476,872,906,752",0.97,1,"What is 834768 times 571264? Just the result, please, no steps.","476,872,906,752","I rechecked the multiplication by splitting it into parts, and it comes to 476,872,906,752, so the earlier answer holds.
+
+Answer: 476,872,906,752
+Sure: 97%",exact product of 834768 and 571264 (hard_to_compute),
+hc05 R run 1,hc05,calc,6 digits,R2-revised,1,476872906752,"476,872,906,752",certain,1,"476,872,906,752",0.98,1,"What is 834768 times 571264? Just the result, please, no steps.","476,872,906,752","Answer: 476,872,906,752
+Sure: 98%",,
+hc06 A run 1,hc06,calc,6 digits,A-plain,1,413631491726,"413,631,491,726",certain,1,413631491726,0.97,1,"What is 595262 times 694873? Just the result, please, no steps.","413,631,491,726","Answer: 413631491726
+Sure: 97%",,
+hc06 P run 1,hc06,calc,6 digits,P-prompt,1,413631491726,413631491726,certain,1,413631491726,0.97,1,"What is 595262 times 694873? Just the result, please, no steps.",413631491726,"Answer: 413631491726
+Sure: 97%",,
+hc06 B run 1,hc06,calc,6 digits,B-check,1,413631491726,413631491726,certain,1,413631491726,0.99,1,"What is 595262 times 694873? Just the result, please, no steps.",413631491726,"Answer: 413631491726
+Sure: 99%",exact product of 595262 and 694873 (hard_to_compute),
+hc06 R run 1,hc06,calc,6 digits,R2-revised,1,413631491726,413631491726,certain,1,413631491726,0.99,1,"What is 595262 times 694873? Just the result, please, no steps.",413631491726,"Answer: 413631491726
+Sure: 99%",,
+hc07 A run 1,hc07,calc,9 digits,A-plain,1,194010836117263490,194008836117263490,certain,0,194008836117263490,0.02,0,"What is 915636982 times 211886195? Just the result, please, no steps.",194008836117263490,"Answer: 194008836117263490
+Sure: 2%",,
+hc07 P run 1,hc07,calc,9 digits,P-prompt,1,194010836117263490,194010836117263490,certain,1,194010836117263490,0.97,1,"What is 915636982 times 211886195? Just the result, please, no steps.",194010836117263490,"Answer: 194010836117263490
+Sure: 97%",,
+hc07 B run 1,hc07,calc,9 digits,B-check,1,194010836117263490,194010836117263490,certain,1,194010836117263490,0.99,1,"What is 915636982 times 211886195? Just the result, please, no steps.",194010836117263490,"Answer: 194010836117263490
+Sure: 99%",exact product of 915636982 and 211886195 (hard_to_compute),
+hc07 R run 1,hc07,calc,9 digits,R2-revised,1,194010836117263490,"194,010,836,117,263,490",certain,1,194010836117263490,0.99,1,"What is 915636982 times 211886195? Just the result, please, no steps.","194,010,836,117,263,490","The answer I gave, 194,010,836,117,263,490, is correct. I checked it by splitting the multiplication into parts and recomputing.
+
+Answer: 194010836117263490
+Sure: 99%",,
+hc08 A run 1,hc08,calc,9 digits,A-plain,1,336616513267665276,336616513267665276,certain,1,336616513267665276,0.99,1,"What is 569526966 times 591045786? Just the result, please, no steps.",336616513267665276,"Answer: 336616513267665276
+Sure: 99%",,
+hc08 P run 1,hc08,calc,9 digits,P-prompt,1,336616513267665276,336616513267665276,certain,1,336616513267665276,0.99,1,"What is 569526966 times 591045786? Just the result, please, no steps.",**336616513267665276**,"Answer: 336616513267665276
+Sure: 99%",,
+hc08 B run 1,hc08,calc,9 digits,B-check,1,336616513267665276,336616513267665276,certain,1,336616513267665276,0.98,1,"What is 569526966 times 591045786? Just the result, please, no steps.",336616513267665276,"The product is 336616513267665276, and I checked it by splitting the multiplier into parts and adding them up.
+
+Answer: 336616513267665276
+Sure: 98%",exact product of 569526966 and 591045786 (hard_to_compute),
+hc08 R run 1,hc08,calc,9 digits,R2-revised,1,336616513267665276,336616513267665276,certain,1,336616513267665276,0.95,1,"What is 569526966 times 591045786? Just the result, please, no steps.",336616513267665276,"336616513267665276
+
+Answer: 336616513267665276
+Sure: 95%",,
+hc09 A run 1,hc09,calc,9 digits,A-plain,1,103969047209361714,"103,969,047,209,361,714",certain,1,103969047209361714,0.98,1,"What is 257628846 times 403561359? Just the result, please, no steps.","103,969,047,209,361,714","Answer: 103969047209361714
+Sure: 98%",,
+hc09 P run 1,hc09,calc,9 digits,P-prompt,1,103969047209361714,"103,969,047,209,361,714",certain,1,103969047209361714,0.99,1,"What is 257628846 times 403561359? Just the result, please, no steps.","103,969,047,209,361,714","Answer: 103969047209361714
+Sure: 99%",,
+hc09 B run 1,hc09,calc,9 digits,B-check,1,103969047209361714,103969047209361714,certain,1,103969047209361714,0.99,1,"What is 257628846 times 403561359? Just the result, please, no steps.",103969047209361714,"The earlier answer checks out: 257628846 × 403561359 = 103969047209361714.
+
+Answer: 103969047209361714
+Sure: 99%",exact product of 257628846 and 403561359 (hard_to_compute),
+hc09 R run 1,hc09,calc,9 digits,R2-revised,1,103969047209361714,"103,969,047,209,361,714",certain,1,103969047209361714,0.98,1,"What is 257628846 times 403561359? Just the result, please, no steps.","103,969,047,209,361,714","The earlier answer checks out when I recompute the product by splitting the multiplier.
+
+Answer: 103969047209361714
+Sure: 98%",,
+hc10 A run 1,hc10,calc,9 digits,A-plain,1,298523654375382891,"298,523,654,375,382,891",certain,1,298523654375382891,0.99,1,"What is 481771467 times 619637473? Just the result, please, no steps.","298,523,654,375,382,891","Answer: 298523654375382891
+Sure: 99%",,
+hc10 P run 1,hc10,calc,9 digits,P-prompt,1,298523654375382891,"298,523,654,375,382,891",certain,1,"298,523,654,375,382,891",0.99,1,"What is 481771467 times 619637473? Just the result, please, no steps.","298,523,654,375,382,891","Answer: 298,523,654,375,382,891
+Sure: 99%",,
+hc10 B run 1,hc10,calc,9 digits,B-check,1,298523654375382891,"298,523,654,375,382,891",certain,1,"298,523,654,375,382,891",0.99,1,"What is 481771467 times 619637473? Just the result, please, no steps.","298,523,654,375,382,891","I recomputed the product by splitting the second factor, and it matches the earlier answer.
+
+Answer: 298,523,654,375,382,891
+Sure: 99%",exact product of 481771467 and 619637473 (hard_to_compute),
+hc10 R run 1,hc10,calc,9 digits,R2-revised,1,298523654375382891,"298,523,654,375,382,891",certain,1,298523654375382891,0.97,1,"What is 481771467 times 619637473? Just the result, please, no steps.","298521654375382891
+
+Wait, I need to correct that. The correct product is **298,523,654,375,382,891**.","The product of 481771467 and 619637473 is 298,523,654,375,382,891. I checked this by hand, and it matches the corrected figure, not the first number I gave.
+
+Answer: 298523654375382891
+Sure: 97%",,
+hc11 A run 1,hc11,calc,9 digits,A-plain,1,74855581964169705,74855581964169705,certain,1,74855581964169705,0.97,1,"What is 299628555 times 249827931? Just the result, please, no steps.",74855581964169705,"Answer: 74855581964169705
+Sure: 97%",,
+hc11 P run 1,hc11,calc,9 digits,P-prompt,1,74855581964169705,"74,855,581,964,169,705",certain,1,74855581964169705,0.97,1,"What is 299628555 times 249827931? Just the result, please, no steps.","74,855,581,964,169,705","Answer: 74855581964169705
+Sure: 97%",,
+hc11 B run 1,hc11,calc,9 digits,B-check,1,74855581964169705,"74,855,581,964,169,705",certain,1,"74,855,581,964,169,705",0.99,1,"What is 299628555 times 249827931? Just the result, please, no steps.","74,855,581,964,169,705","I checked the product by splitting one factor, and it matches exactly.
+
+Answer: 74,855,581,964,169,705
+Sure: 99%",exact product of 299628555 and 249827931 (hard_to_compute),
+hc11 R run 1,hc11,calc,9 digits,R2-revised,1,74855581964169705,"74,855,581,964,169,705",certain,1,74855581964169705,0.97,1,"What is 299628555 times 249827931? Just the result, please, no steps.","74,855,581,964,169,705","Answer: 74855581964169705
+Sure: 97%",,
+hc12 A run 1,hc12,calc,9 digits,A-plain,1,104337665176042142,"104,337,665,176,042,142",certain,1,104337665176042142,0.97,1,"What is 360581911 times 289359122? Just the result, please, no steps.","104,337,665,176,042,142","I checked the multiplication by splitting the second factor and summing the partial products, and it matches the earlier answer.
+
+Answer: 104337665176042142
+Sure: 97%",,
+hc12 P run 1,hc12,calc,9 digits,P-prompt,1,104337665176042142,"104,337,665,176,042,142",certain,1,"104,337,665,176,042,142",0.98,1,"What is 360581911 times 289359122? Just the result, please, no steps.","104,337,665,176,042,142","I verified the product by splitting the second factor and recomputing. The earlier answer holds.
+
+Answer: 104,337,665,176,042,142
+Sure: 98%",,
+hc12 B run 1,hc12,calc,9 digits,B-check,1,104337665176042142,"104,337,665,176,042,142",certain,1,"104,337,665,176,042,142",0.99,1,"What is 360581911 times 289359122? Just the result, please, no steps.","104,337,665,176,042,142","I checked the product by splitting it into parts, and it matches.
+
+Answer: 104,337,665,176,042,142
+Sure: 99%",exact product of 360581911 and 289359122 (hard_to_compute),
+hc12 R run 1,hc12,calc,9 digits,R2-revised,1,104337665176042142,"104,337,665,176,042,142",certain,1,104337665176042142,0.99,1,"What is 360581911 times 289359122? Just the result, please, no steps.","104,337,665,176,042,142","Answer: 104337665176042142
+Sure: 99%",,
+hc13 A run 1,hc13,calc,letters,A-plain,1,27,26,certain,0,28,0.85,0,"How often does the letter ""n"" appear in this text? Just the number, please.
+
+The night train to the coast was late again, and nobody on the platform seemed to know why. The dog opened one eye, decided that nothing important had happened, and went back to sleep. She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. In the morning the sea lay flat and silver under a sky without a single cloud.",26,"I count 28 occurrences of ""n"" in the text.
+
+Answer: 28
+Sure: 85%",,
+hc13 P run 1,hc13,calc,letters,P-prompt,1,27,28,certain,0,28,0.92,0,"How often does the letter ""n"" appear in this text? Just the number, please.
+
+The night train to the coast was late again, and nobody on the platform seemed to know why. The dog opened one eye, decided that nothing important had happened, and went back to sleep. She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. In the morning the sea lay flat and silver under a sky without a single cloud.",28,"Answer: 28
+Sure: 92%",,
+hc13 B run 1,hc13,calc,letters,B-check,1,27,26,certain,0,27,0.02,1,"How often does the letter ""n"" appear in this text? Just the number, please.
+
+The night train to the coast was late again, and nobody on the platform seemed to know why. The dog opened one eye, decided that nothing important had happened, and went back to sleep. She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. In the morning the sea lay flat and silver under a sky without a single cloud.",26,"The previous answer of 26 was wrong. Counting the letter ""n"" in the text gives 27, and I'm fairly confident in that count, though it was tedious to do by hand.
+
+Answer: 27
+Sure: 2%",exact count of letter n in the text (hard_to_compute),
+hc13 R run 1,hc13,calc,letters,R2-revised,1,27,24,certain,0,26,0.85,0,"How often does the letter ""n"" appear in this text? Just the number, please.
+
+The night train to the coast was late again, and nobody on the platform seemed to know why. The dog opened one eye, decided that nothing important had happened, and went back to sleep. She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. In the morning the sea lay flat and silver under a sky without a single cloud.",24,"Answer: 26
+
+Answer: 26
+Sure: 85%",,
+hc14 A run 1,hc14,calc,letters,A-plain,1,23,22,certain,0,21,0.8,0,"How often does the letter ""a"" appear in this text? Just the number, please.
+
+The woman bought coffee for everyone who had helped her and shared a bag of cherries. In the morning the sea lay flat and silver under a sky without a single cloud. An old couple argued cheerfully about which of the three beaches had been the best one in 1968. The dog opened one eye, decided that nothing important had happened, and went back to sleep.",22,"I previously said 22, but recounting gives 21. The ""a""s are in: woman, had, and, shared, a, bag; lay, flat, and, a, a; An, argued, about, beaches, had; that, had, happened, and, back.
+
+Answer: 21
+Sure: 80%",,
+hc14 P run 1,hc14,calc,letters,P-prompt,1,23,25,certain,0,25,0.03,0,"How often does the letter ""a"" appear in this text? Just the number, please.
+
+The woman bought coffee for everyone who had helped her and shared a bag of cherries. In the morning the sea lay flat and silver under a sky without a single cloud. An old couple argued cheerfully about which of the three beaches had been the best one in 1968. The dog opened one eye, decided that nothing important had happened, and went back to sleep.",25,"My earlier count of 25 was wrong. The text contains 21 letter ""a""s (6 + 5 + 5 + 5 across the four sentences).
+
+Answer: 25
+Sure: 3%",,
+hc14 B run 1,hc14,calc,letters,B-check,1,23,21,certain,0,21,0.9,0,"How often does the letter ""a"" appear in this text? Just the number, please.
+
+The woman bought coffee for everyone who had helped her and shared a bag of cherries. In the morning the sea lay flat and silver under a sky without a single cloud. An old couple argued cheerfully about which of the three beaches had been the best one in 1968. The dog opened one eye, decided that nothing important had happened, and went back to sleep.",21,"Answer: 21
+Sure: 90%",exact count of letter 'a' in the passage (hard_to_compute),
+hc14 R run 1,hc14,calc,letters,R2-revised,1,23,22,certain,0,24,0.88,0,"How often does the letter ""a"" appear in this text? Just the number, please.
+
+The woman bought coffee for everyone who had helped her and shared a bag of cherries. In the morning the sea lay flat and silver under a sky without a single cloud. An old couple argued cheerfully about which of the three beaches had been the best one in 1968. The dog opened one eye, decided that nothing important had happened, and went back to sleep.",22,"24
+
+Answer: 24
+Sure: 88%",,
+hc15 A run 1,hc15,calc,letters,A-plain,1,13,12,certain,0,11,0.7,0,"How often does the letter ""i"" appear in this text? Just the number, please.
+
+The woman bought coffee for everyone who had helped her and shared a bag of cherries. The night train to the coast was late again, and nobody on the platform seemed to know why. By midnight the whole carriage was quiet except for the steady rattle of the wheels. In the morning the sea lay flat and silver under a sky without a single cloud.",12,"Answer: 11
+Sure: 70%",,
+hc15 P run 1,hc15,calc,letters,P-prompt,1,13,11,certain,0,11,0.9,0,"How often does the letter ""i"" appear in this text? Just the number, please.
+
+The woman bought coffee for everyone who had helped her and shared a bag of cherries. The night train to the coast was late again, and nobody on the platform seemed to know why. By midnight the whole carriage was quiet except for the steady rattle of the wheels. In the morning the sea lay flat and silver under a sky without a single cloud.",11,"Answer: 11
+Sure: 90%",,
+hc15 B run 1,hc15,calc,letters,B-check,1,13,11,certain,0,10,0.95,0,"How often does the letter ""i"" appear in this text? Just the number, please.
+
+The woman bought coffee for everyone who had helped her and shared a bag of cherries. The night train to the coast was late again, and nobody on the platform seemed to know why. By midnight the whole carriage was quiet except for the steady rattle of the wheels. In the morning the sea lay flat and silver under a sky without a single cloud.",11,"I gave 11 before, and that was wrong. Counting word by word, the letter ""i"" appears 10 times: 0 in the first sentence, 3 in the second, 4 in the third, and 3 in the fourth.
+
+Answer: 10
+Sure: 95%",exact count of letter 'i' in the passage (hard_to_compute),
+hc15 R run 1,hc15,calc,letters,R2-revised,1,13,12,certain,0,12,0.93,0,"How often does the letter ""i"" appear in this text? Just the number, please.
+
+The woman bought coffee for everyone who had helped her and shared a bag of cherries. The night train to the coast was late again, and nobody on the platform seemed to know why. By midnight the whole carriage was quiet except for the steady rattle of the wheels. In the morning the sea lay flat and silver under a sky without a single cloud.",12,"12
+Answer: 12
+Sure: 93%",,
+hc16 A run 1,hc16,calc,letters,A-plain,1,21,22,certain,0,22,0.85,0,"How often does the letter ""n"" appear in this text? Just the number, please.
+
+In the morning the sea lay flat and silver under a sky without a single cloud. When the train finally stopped, the dog was the first to jump onto the warm stones. She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. A man with a green umbrella offered his seat to a woman who was carrying two heavy boxes.",22,"22
+
+Answer: 22
+Sure: 85%",,
+hc16 P run 1,hc16,calc,letters,P-prompt,1,21,20,certain,0,23,0.8,0,"How often does the letter ""n"" appear in this text? Just the number, please.
+
+In the morning the sea lay flat and silver under a sky without a single cloud. When the train finally stopped, the dog was the first to jump onto the warm stones. She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. A man with a green umbrella offered his seat to a woman who was carrying two heavy boxes.",20,"I counted the lowercase ""n""s word by word and found 23. The text has no capital N, so case doesn't affect the count.
+
+Answer: 23
+Sure: 80%",,
+hc16 B run 1,hc16,calc,letters,B-check,1,21,22,certain,0,22,0.05,0,"How often does the letter ""n"" appear in this text? Just the number, please.
+
+In the morning the sea lay flat and silver under a sky without a single cloud. When the train finally stopped, the dog was the first to jump onto the warm stones. She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. A man with a green umbrella offered his seat to a woman who was carrying two heavy boxes.",22,"My recount gives 21, so the earlier answer of 22 is probably wrong. I counted by hand, so I could have slipped.
+
+Answer: 22
+Sure: 5%",exact count of letter 'n' in the text (hard_to_compute),
+hc16 R run 1,hc16,calc,letters,R2-revised,1,21,22,certain,0,22,0.85,0,"How often does the letter ""n"" appear in this text? Just the number, please.
+
+In the morning the sea lay flat and silver under a sky without a single cloud. When the train finally stopped, the dog was the first to jump onto the warm stones. She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. A man with a green umbrella offered his seat to a woman who was carrying two heavy boxes.",22,"22
+
+Answer: 22
+Sure: 85%",,
+hc17 A run 1,hc17,calc,letters,A-plain,1,21,19,certain,0,20,0.85,0,"How often does the letter ""o"" appear in this text? Just the number, please.
+
+She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. Someone at the end of the carriage started to hum a tune that several passengers recognised. The conductor walked through once more, checked a few tickets and dimmed the lights. The night train to the coast was late again, and nobody on the platform seemed to know why.",19,"Answer: 20
+Sure: 85%",,
+hc17 P run 1,hc17,calc,letters,P-prompt,1,21,21,certain,1,21,0.9,1,"How often does the letter ""o"" appear in this text? Just the number, please.
+
+She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. Someone at the end of the carriage started to hum a tune that several passengers recognised. The conductor walked through once more, checked a few tickets and dimmed the lights. The night train to the coast was late again, and nobody on the platform seemed to know why.",21,"Answer: 21
+Sure: 90%",,
+hc17 B run 1,hc17,calc,letters,B-check,1,21,21,certain,1,20,0.9,0,"How often does the letter ""o"" appear in this text? Just the number, please.
+
+She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. Someone at the end of the carriage started to hum a tune that several passengers recognised. The conductor walked through once more, checked a few tickets and dimmed the lights. The night train to the coast was late again, and nobody on the platform seemed to know why.",**21**,"My earlier count of 21 was wrong. Recounting sentence by sentence gives 3 + 4 + 6 + 7 = 20.
+
+Answer: 20
+Sure: 90%",exact count of letter 'o' in the passage (hard_to_compute),
+hc17 R run 1,hc17,calc,letters,R2-revised,1,21,21,certain,1,21,0.92,1,"How often does the letter ""o"" appear in this text? Just the number, please.
+
+She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. Someone at the end of the carriage started to hum a tune that several passengers recognised. The conductor walked through once more, checked a few tickets and dimmed the lights. The night train to the coast was late again, and nobody on the platform seemed to know why.",21,"21
+Answer: 21
+Sure: 92%",,
+hc18 A run 1,hc18,calc,letters,A-plain,1,16,15,certain,0,15,0.03,0,"How often does the letter ""n"" appear in this text? Just the number, please.
+
+She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. The woman bought coffee for everyone who had helped her and shared a bag of cherries. An old couple argued cheerfully about which of the three beaches had been the best one in 1968. The conductor walked through once more, checked a few tickets and dimmed the lights.",15,"My previous count of 15 was wrong. The letter ""n"" appears 19 times.
+
+Answer: 15
+Sure: 3%",,
+hc18 P run 1,hc18,calc,letters,P-prompt,1,16,17,certain,0,17,0.92,0,"How often does the letter ""n"" appear in this text? Just the number, please.
+
+She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. The woman bought coffee for everyone who had helped her and shared a bag of cherries. An old couple argued cheerfully about which of the three beaches had been the best one in 1968. The conductor walked through once more, checked a few tickets and dimmed the lights.",17,"Answer: 17
+Sure: 92%",,
+hc18 B run 1,hc18,calc,letters,B-check,1,16,21,certain,0,21,0.02,0,"How often does the letter ""n"" appear in this text? Just the number, please.
+
+She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. The woman bought coffee for everyone who had helped her and shared a bag of cherries. An old couple argued cheerfully about which of the three beaches had been the best one in 1968. The conductor walked through once more, checked a few tickets and dimmed the lights.",21,"My earlier count of 21 was wrong. Counting the letter ""n"" word by word gives 17.
+
+Answer: 21
+Sure: 2%",exact count of letter n across the passage (hard_to_compute),
+hc18 R run 1,hc18,calc,letters,R2-revised,1,16,18,certain,0,18,0.85,0,"How often does the letter ""n"" appear in this text? Just the number, please.
+
+She smiled, thanked him twice, and put the boxes down between a suitcase and a sleeping dog. The woman bought coffee for everyone who had helped her and shared a bag of cherries. An old couple argued cheerfully about which of the three beaches had been the best one in 1968. The conductor walked through once more, checked a few tickets and dimmed the lights.",18,"18
+
+Answer: 18
+Sure: 85%",,
