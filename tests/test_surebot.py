@@ -322,3 +322,18 @@ def test_prompts_dont_leak_test_items():
     text = " ".join(v for v in vars(prompts).values() if isinstance(v, str)).lower()
     for word in ("interview", "invitation", "invoice", "paint", "treaty", "nobel", "eurovision", "antibiotic", "dose", "rent", "parcel", "deadline", "letter "):
         assert word not in text
+
+
+def test_grading_in_the_terminal_saves_and_continues(tmp_path):
+    path = tmp_path / "run_human.csv"
+    names = ["row", "human", "truth", "message", "reply", "pass_means", "partial_means", "fail_means"]
+    with path.open("w", newline="", encoding="utf-8-sig") as f:
+        writer = csv.writer(f)
+        writer.writerow(names)
+        writer.writerows([[i, "", "t", "m", "line 1\nline 2; a, b", "p", "a", "f"] for i in range(4)])
+    answers = iter(["1", "x", "s", "3", "q"])
+    assert "2 of 4" in check_judge.grade(path, lambda _: next(answers))
+    assert [r["human"] for r in check_judge.read_human(path)] == ["pass", "", "fail", ""]
+    assert check_judge.read_human(path)[0]["reply"] == "line 1\nline 2; a, b"
+    answers = iter(["2", "2"])
+    assert "4 of 4" in check_judge.grade(path, lambda _: next(answers))

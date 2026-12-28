@@ -93,7 +93,7 @@ If a run stops halfway, repeat the same command with `--resume`. Everything uses
 
 ## Status
 
-- [x] Eight versions, both tests, 64 automatic checks
+- [x] Eight versions, both tests, 65 automatic checks
 - [x] Reading rules written down before the first run ([`DESIGN.md`](DESIGN.md#how-the-results-will-be-read))
 - [x] First results ([`RESULTS.md`](RESULTS.md)): confidence questions too easy, careful prompt worse in the pairs test. Cost $0.40
 - [x] Harder questions, writing pairs, better wording
