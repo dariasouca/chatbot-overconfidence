@@ -2,12 +2,13 @@
 
 **Does a chatbot know when it doesn't know?**
 
-> **Status: development is finished, the held-out test comes next.** Found so far, on development data:
-> - The plain chatbot is overconfident by about 10 points on hard questions. It usually notices when it knows *nothing*, but not when it **mixes things up**.
-> - When it writes a text for someone else, a missing detail often **vanishes without a word** (the user is told in 50% of cases).
-> - Looking for gaps first finds more of them, but adds just as much needless doubt. The latest version R notices 98% of the gaps (plain chatbot: 72%), but still adds needless doubt. By the rules written down before, no version beats the plain chatbot yet.
+> **Status: the held-out test is done.** What it showed on new examples:
+> - When a detail is missing, the plain chatbot tells the user in only 55% of cases. In texts for someone else it's 42%: the detail **vanishes without a word**.
+> - The final bot, which **looks for gaps before it answers**, tells the user in 94%. The price: when everything is clear, it loses points in 40% of its replies (plain chatbot: 12%), almost always for a needless remark.
+> - By the rule written down before, the final version R passed for missing details (+12, interval +5 to +20). It isn't shown to be better than the simpler check B, and with stricter scoring the advantage could be chance.
+> - **Confidence:** no version is shown to be better calibrated than the plain chatbot.
 >
-> Details: [`RESULTS.md`](RESULTS.md), [`RESULTS_2.md`](RESULTS_2.md), [`RESULTS_3.md`](RESULTS_3.md), [`RESULTS_4.md`](RESULTS_4.md), [`RESULTS_5.md`](RESULTS_5.md).
+> Overview: [`PROJECT_REPORT.md`](PROJECT_REPORT.md) ([PDF](PROJECT_REPORT.pdf)). Details: [`RESULTS.md`](RESULTS.md), [`2`](RESULTS_2.md), [`3`](RESULTS_3.md), [`4`](RESULTS_4.md), [`5`](RESULTS_5.md), [`6 (held-out)`](RESULTS_6.md).
 
 ## The problem
 
@@ -103,7 +104,7 @@ If a run stops halfway, repeat the same command with `--resume`. Everything uses
 - [x] Revised version R built, with rules for judging it
 - [x] First complete run of R ([`RESULTS_5.md`](RESULTS_5.md)): finds almost every gap, but doesn't pass the rules. Cost $0.17
 - [x] Rules for the held-out test written down
-- [ ] Held-out test
+- [x] Held-out test ([`RESULTS_6.md`](RESULTS_6.md)): R passes for missing details, not for confidence. Cost $0.32
 - [ ] Judge checked by a person
 - [ ] A second model
 
