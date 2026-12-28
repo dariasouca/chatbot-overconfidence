@@ -1,0 +1,8 @@
+answer=claude-haiku-5-5 judge=claude-haiku-5-5 helper=claude-haiku-5-5 repeats=1
+  claude-haiku-5-5: 68 calls, 35,930 tokens in (0 from cache), 23,158 out
+  Estimated cost: $0.02
+  hf05 B run 1: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiP32vHdcMYEJo237Pd2e, path: /v1/messages, type: invalid_request_error)
+  hf06 B run 1: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiP32xbnww1F2Jt8qTpys, path: /v1/messages, type: invalid_request_error)
+  hf06 A run 1: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiP32z9opMvfw3odhd216, path: /v1/messages, type: invalid_request_error)
+  hf06 R run 1: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiP32ynj2QPc4ks2pWpim, path: /v1/messages, type: invalid_request_error)
+  hf07 P run 1: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiP332SDmF2Ks85snADwc, path: /v1/messages, type: invalid_request_error)
