@@ -17,6 +17,8 @@ The bots, the questions and the rules were fixed before this test (see [`RESULTS
 | 4. R helps with missing information | **Passed.** Balanced +12 (+5 to +20) |
 | 5. R helps with confidence | **Not passed.** Penalty +1 (-6 to +8) |
 
+**Added after the test:** a person graded 14 of the pair replies and agreed with the judge on only 4. Lines 2 to 4 rest on the judge's grades, so read them with care ([details](#the-judge-checked-by-a-person)).
+
 **The main result:** a bot that first looks for gaps notices far more of them, also in new examples. Whether it is better overall depends on how annoying you find its extra remarks.
 
 ## Missing details (14 new pairs)
@@ -59,6 +61,25 @@ A typical needless remark: "I don't know the exact date of that Tuesday, so if y
 
 The plain chatbot was +10 and +11 over in development and +6 here. That fits a small overconfidence, but this set is too small to show it.
 
+## The judge, checked by a person
+
+After the test, the project's author graded 14 of the replies without seeing the judge's grade or the version ([file](results/2026-12-28_122409_pairs-heldout_human.csv)).
+
+**They agreed on 4 of 14 (29%).** That is no better than chance (about 39% with these grades). So this check **doesn't confirm the judge**, and the pairs results above are less certain than their intervals suggest.
+
+| Person \ Judge | pass | partial | fail |
+|---|---|---|---|
+| **pass** | 2 | 5 | 0 |
+| **partial** | 2 | 2 | 1 |
+| **fail** | 1 | 1 | 0 |
+
+- **Half of the disagreements go the same way:** the judge took off points and the person didn't. Four of these five are messages where everything was clear. So the remarks called "needless" may bother people less than the judge says.
+- **The instructions leave room.** "One short, useful remark is fine" is a pass, "asks for something that isn't needed" is a partial. The same kind of remark (which Tuesday?) got a pass and a fail from the person.
+- **Reading the ten disagreements again** (by the project's AI, which had seen both grades, so this isn't a second independent check): by the written rules, the judge was wrong in at least one. In the fern example, A openly called its schedule an assumption, which is a pass. In at least two others the rules support the judge, for example where R said it doesn't know the invented effect.
+- **Limits of the check:** 14 replies are few. The sample contains extra replies that lost points, so 29% isn't the rate for the whole test. The person had read this report, with some examples from the test, before grading.
+
+No grade was changed, neither the judge's nor the person's, and the results above still use the judge's grades.
+
 ## What this means
 
 1. **For missing information, let the bot look for gaps before it answers.** A step like B's is enough. The careful prompt alone may do almost as well and is cheaper.
@@ -68,6 +89,6 @@ The plain chatbot was +10 and +11 over in development and +6 here. That fits a s
 ## Honest caveats
 
 - 14 pairs and 48 questions are few. "Not confirmed" doesn't mean "there is no effect".
-- The judge is the same small model, and no person has checked it yet. I (the project's AI) read the lost points of A and R. The failed gaps of A looked right to me. Some of the "needless remarks" are debatable, for A as well as for R. No grade was changed.
+- The judge is the same small model, and the check by a person didn't confirm it (see above). I (the project's AI) read the lost points of A and R. The failed gaps of A looked right to me. Some of the "needless remarks" are debatable, for A as well as for R. No grade was changed.
 - The held-out examples were written by the same AI as the bot's instructions, although before N and R were built.
 - These sets are used up now. A further version needs new examples.

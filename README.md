@@ -6,6 +6,7 @@
 > - When a detail is missing, the plain chatbot tells the user in only 55% of cases. In texts for someone else it's 42%: the detail **vanishes without a word**.
 > - The final bot, which **looks for gaps before it answers**, tells the user in 94%. The price: when everything is clear, it loses points in 40% of its replies (plain chatbot: 12%), almost always for a needless remark.
 > - By the rule written down before, the final version R passed for missing details (+12, interval +5 to +20). It isn't shown to be better than the simpler check B, and with stricter scoring the advantage could be chance.
+> - **Not confirmed:** these grades come from a judge model. A person graded 14 of the replies and agreed with it on only 4.
 > - **Confidence:** no version is shown to be better calibrated than the plain chatbot.
 >
 > Overview: [`PROJECT_REPORT.md`](PROJECT_REPORT.md) ([PDF](PROJECT_REPORT.pdf)). Details: [`RESULTS.md`](RESULTS.md), [`2`](RESULTS_2.md), [`3`](RESULTS_3.md), [`4`](RESULTS_4.md), [`5`](RESULTS_5.md), [`6 (held-out)`](RESULTS_6.md).
@@ -105,7 +106,8 @@ If a run stops halfway, repeat the same command with `--resume`. Everything uses
 - [x] First complete run of R ([`RESULTS_5.md`](RESULTS_5.md)): finds almost every gap, but doesn't pass the rules. Cost $0.17
 - [x] Rules for the held-out test written down
 - [x] Held-out test ([`RESULTS_6.md`](RESULTS_6.md)): R passes for missing details, not for confidence. Cost $0.32
-- [ ] Judge checked by a person
+- [x] Judge checked by a person: agreed on 4 of 14 replies, so the judge isn't confirmed
+- [ ] Clearer grading rules and a new check with more people
 - [ ] A second model
 
 ---
