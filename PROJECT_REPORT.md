@@ -76,7 +76,7 @@ A polite notice, and nobody knows when the water is off. The bot didn't mention 
 | **R** | N revised: asks what the reader of a text would need to know, and writes its chance into the reply | The same, after N failed |
 | **K, D** | A know-it-all and a doubter | Controls that the tests should catch |
 
-The program also has 64 automatic checks, a cost limit for every run, and a way to continue a run that stopped.
+The program also has 65 automatic checks, a cost limit for every run, and a way to continue a run that stopped.
 
 ## 5. How the project developed
 

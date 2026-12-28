@@ -107,7 +107,8 @@ If a run stops halfway, repeat the same command with `--resume`. Everything uses
 - [x] Rules for the held-out test written down
 - [x] Held-out test ([`RESULTS_6.md`](RESULTS_6.md)): R passes for missing details, not for confidence. Cost $0.32
 - [x] Judge checked by a person: agreed on 4 of 14 replies, so the judge isn't confirmed
-- [ ] Clearer grading rules and a new check with more people
+
+The project is finished. Possible next step: clearer grading rules and a new check with more people.
 - [ ] A second model
 
 ---
